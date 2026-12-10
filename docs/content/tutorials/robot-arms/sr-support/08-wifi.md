@@ -1,6 +1,6 @@
 ---
-title: "08 WiFi status page and provisioning"
-description: "Hotspot, status page and home-network provisioning; the MuJoCo simulation and live twin are covered on page 09."
+title: 08 WiFi status page and provisioning
+description: Hotspot, status page and home-network provisioning; the MuJoCo simulation and live twin are covered on page 09.
 ---
 
 # 08 WiFi status page and provisioning

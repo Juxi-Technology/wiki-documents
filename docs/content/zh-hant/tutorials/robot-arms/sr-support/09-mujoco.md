@@ -1,6 +1,6 @@
 ---
-title: "09 MuJoCo 模擬與實機即時鏡像"
-description: "本地 MuJoCo 模擬視窗（四姿態扶正回放）、實機 WiFi 即時鏡像與遙測落盤。"
+title: 09 MuJoCo 模擬與實機即時鏡像
+description: 本地 MuJoCo 模擬視窗（四姿態扶正回放）、實機 WiFi 即時鏡像與遙測落盤。
 ---
 
 # 09 MuJoCo 模擬與實機即時鏡像

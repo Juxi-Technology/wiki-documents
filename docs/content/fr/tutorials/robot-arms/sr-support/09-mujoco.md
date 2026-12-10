@@ -1,6 +1,6 @@
 ---
-title: "09 Simulation MuJoCo et jumeau en direct"
-description: "La fenêtre de simulation MuJoCo locale (relecture du redressement sur quatre poses), le jumeau en direct WiFi du robot réel et la journalisation de la télémétrie."
+title: 09 Simulation MuJoCo et jumeau en direct
+description: La fenêtre de simulation MuJoCo locale (relecture du redressement sur quatre poses), le jumeau en direct WiFi du robot réel et la journalisation de la télémétrie.
 ---
 
 # 09 Simulation MuJoCo et jumeau en direct

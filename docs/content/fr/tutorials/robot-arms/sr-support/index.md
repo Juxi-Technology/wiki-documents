@@ -1,6 +1,6 @@
 ---
-title: "Tutoriel du robot auto-redresseur SR-Support"
-description: "Tutoriel complet du dispositif d'auto-redressement SR-Support à 2 DDL, des bases et de la préparation de l'environnement au flashage, à l'assemblage, à la mise à zéro, à la calibration, à l'utilisation de l'auto-redressement et au dépannage."
+title: Tutoriel du robot auto-redresseur SR-Support
+description: Tutoriel complet du dispositif d'auto-redressement SR-Support à 2 DDL, des bases et de la préparation de l'environnement au flashage, à l'assemblage, à la mise à zéro, à la calibration, à l'utilisation de l'auto-redressement et au dépannage.
 ---
 
 # Tutoriel du robot auto-redresseur SR-Support
@@ -46,19 +46,21 @@ Ce tutoriel s'adresse à deux publics — choisissez le parcours qui vous corres
 ## Prérequis
 
 - Pièces mécaniques SR-Support (plaque inférieure, support du servomoteur d'épaule, support du servomoteur de coude, entretoise supérieure ; impression et assemblage sur [la page 04](./04-assembly.md)) ;
-- Carte ESP32-S3, IMU Juxi ICM42670P, carte adaptatrice de servomoteur à entraînement direct passif ;
-- 2 servomoteurs PTK7452MG (PWM 180°) ;
+- ESP32-S3 SuperMini (4 Mo de flash) + IMU LSM6DS3 + carte porteuse de servomoteurs ;
+- 2 × MG90S (micro servomoteurs PWM 180°) ;
 - Une alimentation de servomoteurs (5 V / ≥5 A) et un câble de données USB-C ;
-- Un ordinateur avec l'environnement de [la page 02](./02-environment.md).
+- Un ordinateur avec PlatformIO et les outils côté ordinateur installés selon [la page 02](./02-environment.md).
 
-## État vérifié (2026-11-06)
+## État vérifié (2026-12-09)
 
-Les quatre directions de chute ont été vérifiées sur le robot réel, chacune sous la forme d'un
-**redressement direct** (sans culbute nécessaire), en 1 à 6 s environ ; aucune violation
-d'enveloppe de servomoteur n'a été enregistrée. Le kit fournit également un outil de calibration du
-point zéro aux flèches ([page 05](./05-zero-tool.md)), une page d'état WiFi avec provisionnement
-sur le réseau domestique ([page 08](./08-wifi.md)), et la simulation MuJoCo
-avec son jumeau en direct sans fil ([page 09](./09-mujoco.md)).
+Le cycle chute → redressement a réussi sur le robot réel dans les quatre directions
+(SuperMini + LSM6DS3 + MG90S) : la plupart des redressements sont **directs** (environ 3 s) ;
+quand le corps bascule parfois au-delà de la verticale vers l'autre côté, le repli de replan de
+pose termine le mouvement ; lors du retest du 2026-12-09, les 6 basculements se sont tous
+terminés debout (2 du premier coup, le plus long environ 28 s). La calibration du point zéro
+aux flèches avec persistance en NVS hors tension ([page 05](./05-zero-tool.md)), la page d'état
+WiFi avec provisionnement sur le réseau domestique ([page 08](./08-wifi.md)) et le jumeau en
+direct de MuJoCo ([page 09](./09-mujoco.md)) ont aussi été vérifiés sur matériel.
 
 ## Sécurité
 

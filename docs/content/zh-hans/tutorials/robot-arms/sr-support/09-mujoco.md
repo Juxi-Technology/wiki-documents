@@ -1,6 +1,6 @@
 ---
-title: "09 MuJoCo 仿真与实机实时镜像"
-description: "本地 MuJoCo 仿真窗口（四姿态扶正回放）、实机 WiFi 实时镜像与遥测落盘。"
+title: 09 MuJoCo 仿真与实机实时镜像
+description: 本地 MuJoCo 仿真窗口（四姿态扶正回放）、实机 WiFi 实时镜像与遥测落盘。
 ---
 
 # 09 MuJoCo 仿真与实机实时镜像

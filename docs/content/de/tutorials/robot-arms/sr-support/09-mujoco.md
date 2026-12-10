@@ -1,6 +1,6 @@
 ---
-title: "09 MuJoCo-Simulation und der Live-Zwilling"
-description: "Das lokale MuJoCo-Simulationsfenster (Aufricht-Wiedergabe in vier Posen), der WLAN-Live-Zwilling des realen Roboters und die Telemetrie-Protokollierung."
+title: 09 MuJoCo-Simulation und der Live-Zwilling
+description: Das lokale MuJoCo-Simulationsfenster (Aufricht-Wiedergabe in vier Posen), der WLAN-Live-Zwilling des realen Roboters und die Telemetrie-Protokollierung.
 ---
 
 # 09 MuJoCo-Simulation und der Live-Zwilling

@@ -1,6 +1,6 @@
 ---
-title: "09 Simulação MuJoCo e o gémeo ao vivo"
-description: "A janela de simulação MuJoCo local (repetição do levantamento nas quatro posturas), o gémeo ao vivo por WiFi do robô real e o registo de telemetria."
+title: 09 Simulação MuJoCo e o gémeo ao vivo
+description: A janela de simulação MuJoCo local (repetição do levantamento nas quatro posturas), o gémeo ao vivo por WiFi do robô real e o registo de telemetria.
 ---
 
 # 09 Simulação MuJoCo e o gémeo ao vivo

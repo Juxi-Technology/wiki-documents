@@ -1,6 +1,6 @@
 ---
-title: "08 WiFi 状态页与配网"
-description: "热点、状态页与家庭网络配网；MuJoCo 仿真与实机实时镜像见 09 页。"
+title: 08 WiFi 状态页与配网
+description: 热点、状态页与家庭网络配网；MuJoCo 仿真与实机实时镜像见 09 页。
 ---
 
 # 08 WiFi 状态页与配网

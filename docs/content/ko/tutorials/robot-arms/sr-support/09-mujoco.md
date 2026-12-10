@@ -1,6 +1,6 @@
 ---
-title: "09 MuJoCo 시뮬레이션과 라이브 트윈"
-description: "로컬 MuJoCo 시뮬레이션 창(네 자세 기립 리플레이), 실제 로봇의 WiFi 라이브 트윈 및 텔레메트리 로깅."
+title: 09 MuJoCo 시뮬레이션과 라이브 트윈
+description: 로컬 MuJoCo 시뮬레이션 창(네 자세 기립 리플레이), 실제 로봇의 WiFi 라이브 트윈 및 텔레메트리 로깅.
 ---
 
 # 09 MuJoCo 시뮬레이션과 라이브 트윈

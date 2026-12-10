@@ -1,6 +1,6 @@
 ---
-title: "08 Página de estado WiFi e aprovisionamento"
-description: "Hotspot, página de estado e aprovisionamento da rede doméstica; a simulação MuJoCo e o gémeo ao vivo são abordados na página 09."
+title: 08 Página de estado WiFi e aprovisionamento
+description: Hotspot, página de estado e aprovisionamento da rede doméstica; a simulação MuJoCo e o gémeo ao vivo são abordados na página 09.
 ---
 
 # 08 Página de estado WiFi e aprovisionamento

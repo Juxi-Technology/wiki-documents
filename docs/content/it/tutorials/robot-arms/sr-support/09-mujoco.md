@@ -1,6 +1,6 @@
 ---
-title: "09 Simulazione MuJoCo e il gemello in tempo reale"
-description: "La finestra di simulazione MuJoCo locale (replay della rialzata sulle quattro pose), il gemello in tempo reale via WiFi del robot reale e il logging della telemetria."
+title: 09 Simulazione MuJoCo e il gemello in tempo reale
+description: La finestra di simulazione MuJoCo locale (replay della rialzata sulle quattro pose), il gemello in tempo reale via WiFi del robot reale e il logging della telemetria.
 ---
 
 # 09 Simulazione MuJoCo e il gemello in tempo reale

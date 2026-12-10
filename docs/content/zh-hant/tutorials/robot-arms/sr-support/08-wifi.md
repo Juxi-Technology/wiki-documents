@@ -1,6 +1,6 @@
 ---
-title: "08 WiFi 狀態頁與配網"
-description: "熱點、狀態頁與家庭網路配網；MuJoCo 模擬與實機即時鏡像見 09 頁。"
+title: 08 WiFi 狀態頁與配網
+description: 熱點、狀態頁與家庭網路配網；MuJoCo 模擬與實機即時鏡像見 09 頁。
 ---
 
 # 08 WiFi 狀態頁與配網

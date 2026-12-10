@@ -1,6 +1,6 @@
 ---
 title: "07 Selbstaufrichtung: Anwendung und Überwachung"
-description: "Bedienung des SR-Support in jeder Liegerichtung, erwartete Bewegungszeiten, serielle Ereignisse und Überwachungsprotokolle."
+description: Bedienung des SR-Support in jeder Liegerichtung, erwartete Bewegungszeiten, serielle Ereignisse und Überwachungsprotokolle.
 ---
 
 # 07 Selbstaufrichtung: Anwendung und Überwachung
@@ -29,11 +29,10 @@ description: "Bedienung des SR-Support in jeder Liegerichtung, erwartete Bewegun
 | `roll_pos` (Oberseite → −Y) | Direkter Schulterhebel über die Seite mit dem langen Verfahrweg | ~3 s |
 | `roll_neg` (Oberseite → +Y) | **Direkter Druck über den vollen Verfahrweg → Ellenbogen-Keilpumpen ×2 → bei Bedarf Whip-Slam-Wiederholung**; kein Überrollen | ~2–6 s |
 
-> Frühere Firmware rollte `roll_neg` über die Oberseite und plante auf einen Pitch-Hub um
-> (5–14 s); der aktuelle Build verwendet das Spiegelbild des +Y-Drucks, sodass alle vier
-> Richtungen symmetrisch und in der Geschwindigkeit vergleichbar sind. Ein gelegentliches
-> `executor re-plan roll_neg -> ...` bedeutet nur, dass dieser Druck fehlgeschlagen ist und die
-> Fallback-Wiederholung gegriffen hat – das ist das normale Sicherheitsnetz.
+> Frühere Firmware rollte `roll_neg` über die Senkrechte und plante neu (5–14 s); der aktuelle
+> Build drückt direkt, gespiegelt zum +Y-Mechanismus. Ein `executor re-plan A -> B` (z. B. Rollen
+> über die Senkrechte auf die andere Seite) bedeutet nur, dass dieser Versuch in die
+> Fallback-Wiederholung gegangen ist – das normale Sicherheitsnetz, meist in 30 s erledigt.
 
 ## 7.3 Ausführer-Logik (in der Firmware)
 
@@ -62,8 +61,7 @@ Download stehen auf [Seite 03, Abschnitt 3.3](./03-build-flash.md).)
 
 - Hängt Ereignisse und Telemetrie-Zusammenfassungen im 5-Sekunden-Takt an `logs/hw_monitor.log` an;
 - Zeichnet `getup start`, `executor re-plan`, `standing`, `executor timeout`, `IMU lost` usw. auf;
-- Prüft die Servo-Grenzwerte (Schulter `[-1.85,+1.82]`, Ellenbogen `±1.55`) und schreibt
-  `!! VIOLATION`;
+- Prüft die Gelenkwinkel automatisch auf Grenzverletzungen und schreibt `!! VIOLATION`;
 - Während der Ausführer läuft, gibt es alle 0,2 s einen Trace aus:
 
 ```text

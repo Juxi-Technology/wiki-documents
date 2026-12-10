@@ -1,6 +1,6 @@
 ---
-title: "Tutorial do robô auto-endireitador SR-Support"
-description: "Tutorial completo do dispositivo de auto-endireitamento SR-Support de 2 GDL, desde os fundamentos e a preparação do ambiente até à gravação, montagem, ponto zero, calibração, utilização do auto-endireitamento e resolução de problemas."
+title: Tutorial do robô auto-endireitador SR-Support
+description: Tutorial completo do dispositivo de auto-endireitamento SR-Support de 2 GDL, desde os fundamentos e a preparação do ambiente até à gravação, montagem, ponto zero, calibração, utilização do auto-endireitamento e resolução de problemas.
 ---
 
 # Tutorial do robô auto-endireitador SR-Support
@@ -20,7 +20,7 @@ leitura que cobre todo o percurso, do zero até uma montagem verificada.
 | 01 | [Fundamentos](./01-basics.md) | Princípio de funcionamento, especificações, lista de materiais | ler primeiro |
 | 02 | [Preparação do ambiente](./02-environment.md) | Criar/ativar o `.venv`, firmware pré-compilado + ferramentas de gravação (Flash Download Tool / esptool), ferramentas do lado do computador e ambiente MuJoCo, PlatformIO opcional, porta série | **fazer isto primeiro** |
 | 03 | [Gravar o firmware principal](./03-build-flash.md) | Bin pré-compilado (recomendado para clientes) ou compilação a partir do código-fonte com PlatformIO, comandos série, comportamento no arranque | pode saltar-se em unidades prontas |
-| 04 | [Montagem: imprimir, montar, ligar](./04-assembly.md) | Peças impressas, índice do horn, tabela de ligações, montagem da IMU | pode saltar-se em unidades prontas |
+| 04 | [Montagem: imprimir, montar, ligar](./04-assembly.md) | Peças impressas, posição dos dentes e centro do horn, tabela de ligações, montagem da IMU | pode saltar-se em unidades prontas |
 | 05 | [Calibração do ponto zero](./05-zero-tool.md) | Jog com teclas de seta + ponto zero com `z` (após reindexação/remontagem) | **obrigatório para montagens DIY**; pode saltar-se em unidades prontas |
 | 06 | [Depuração e calibração](./06-debug-and-calibrate.md) | Verificação e calibração do robô completo: telemetria, IMU, servos, verificação do centro, quatro posturas deitadas, condição de queda | |
 | 07 | [Utilização e monitorização do auto-endireitamento](./07-self-righting.md) | As quatro direções de queda, movimento esperado, monitorização e registos | |
@@ -46,19 +46,22 @@ Este tutorial serve dois públicos — escolha o percurso que se aplica ao seu c
 
 - Peças mecânicas do SR-Support (placa inferior, suporte do servo do ombro, suporte do servo do
   cotovelo, montante superior; impressão e montagem na [página 04](./04-assembly.md));
-- Placa ESP32-S3, IMU Juxi ICM42670P, placa adaptadora passiva para servos de acionamento direto;
-- 2× servos PTK7452MG (PWM de 180°);
+- ESP32-S3 SuperMini (4 MB de flash) + IMU LSM6DS3 + placa portadora de servos;
+- 2× MG90S (micro servos PWM de 180°);
 - Uma fonte de alimentação dos servos (5 V / ≥5 A) e um cabo de dados USB-C;
-- Um computador com o ambiente da [página 02](./02-environment.md).
+- Um computador com o PlatformIO e as ferramentas do lado do computador instalados conforme a
+  [página 02](./02-environment.md).
 
-## Estado verificado (2026-11-06)
+## Estado verificado (2026-12-09)
 
-As quatro direções de queda foram verificadas no robô real, cada uma como um **levantamento
-direto** (sem necessidade de rolamento), demorando cerca de 1–6 s; não foi registada qualquer
-violação do envelope dos servos. O kit inclui também uma ferramenta de calibração do ponto zero
-com teclas de seta ([página 05](./05-zero-tool.md)), uma página de estado WiFi com
-aprovisionamento da rede doméstica ([página 08](./08-wifi.md)) e a simulação MuJoCo com o seu
-gémeo ao vivo sem fios ([página 09](./09-mujoco.md)).
+As quatro direções de queda e levantamento foram verificadas no robô real
+(SuperMini + LSM6DS3 + MG90S): na maioria das vezes o levantamento é **direto** (cerca de 3 s);
+quando o corpo ocasionalmente rola além da vertical para o outro lado, o recurso de
+replaneamento de pose conclui; no reteste de 2026-12-09, os 6 tombamentos terminaram todos de pé
+(2 à primeira, o mais longo cerca de 28 s). A calibração do ponto zero com teclas de seta e a
+persistência na NVS após corte de energia ([página 05](./05-zero-tool.md)), a página de estado
+WiFi com aprovisionamento da rede doméstica ([página 08](./08-wifi.md)) e a simulação MuJoCo com
+o gémeo ao vivo ([página 09](./09-mujoco.md)) também foram verificadas no hardware.
 
 ## Segurança
 

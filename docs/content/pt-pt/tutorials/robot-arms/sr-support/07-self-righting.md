@@ -1,6 +1,6 @@
 ---
-title: "07 Utilização e monitorização do auto-endireitamento"
-description: "Como operar o SR-Support em cada direção de queda, tempos de movimento esperados, eventos série e registos de monitorização."
+title: 07 Utilização e monitorização do auto-endireitamento
+description: Como operar o SR-Support em cada direção de queda, tempos de movimento esperados, eventos série e registos de monitorização.
 ---
 
 # 07 Utilização e monitorização do auto-endireitamento
@@ -28,11 +28,10 @@ description: "Como operar o SR-Support em cada direção de queda, tempos de mov
 | `roll_pos` (topo → −Y) | Alavanca direta do ombro usando o lado de maior curso | ~3 s |
 | `roll_neg` (topo → +Y) | **Pressão direta a todo o curso → bombeamentos de cunha do cotovelo ×2 → nova tentativa whip-slam se necessário**; sem rolamento | ~2–6 s |
 
-> O firmware anterior rolava o `roll_neg` por cima e replaneava para um levantamento de pitch
-> (5–14 s); a compilação atual usa o espelho da pressão de +Y, pelo que as quatro direções são
-> simétricas e de velocidade comparável. Um `executor re-plan roll_neg -> ...` ocasional
-> significa apenas que essa pressão falhou e que o mecanismo de recurso entrou em ação — é a
-> rede de segurança normal.
+> O firmware anterior rolava o `roll_neg` por cima da vertical e replaneava (5–14 s); a versão
+> atual pressiona diretamente, espelhando o mecanismo de +Y. Um `executor re-plan A -> B` ocasional
+> (por exemplo, após rolar além da vertical para o outro lado) significa apenas que essa tentativa
+> entrou no mecanismo de recurso — é a rede de segurança normal, e costuma concluir em 30 s ou menos.
 
 ## 7.3 Lógica do executor (no firmware)
 
@@ -58,10 +57,11 @@ python tools/hw_monitor.py COM27
 primeiro qualquer assistente/monitor série; as ferramentas de série / a transferência do
 UartAssist para Windows estão na [página 03, secção 3.3](./03-build-flash.md).)
 
-- Acrescenta eventos e resumos de telemetria de 5 segundos a `logs/hw_monitor.log`;
+- Lê a porta série em contínuo; a cada 5 segundos resume a telemetria e acrescenta eventos e
+  resumos a `logs/hw_monitor.log`;
 - Regista `getup start`, `executor re-plan`, `standing`, `executor timeout`, `IMU lost`, etc.;
-- Verifica o envelope dos servos (ombro `[-1.85,+1.82]`, cotovelo `±1.55`) e escreve
-  `!! VIOLATION`;
+- Verifica automaticamente os ângulos das juntas e escreve `!! VIOLATION` quando saem dos
+  limites;
 - Enquanto o executor corre, imprime uma linha de traço a cada 0.2 s:
 
 ```text

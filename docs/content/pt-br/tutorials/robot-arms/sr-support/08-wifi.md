@@ -1,6 +1,6 @@
 ---
-title: "08 Página de status WiFi e provisionamento"
-description: "Hotspot, página de status e provisionamento de WiFi doméstico; a simulação MuJoCo e o gêmeo ao vivo são abordados na página 09."
+title: 08 Página de status WiFi e provisionamento
+description: Hotspot, página de status e provisionamento de WiFi doméstico; a simulação MuJoCo e o gêmeo ao vivo são abordados na página 09.
 ---
 
 # 08 Página de status WiFi e provisionamento

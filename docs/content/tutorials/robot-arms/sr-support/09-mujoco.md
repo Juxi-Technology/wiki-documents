@@ -1,6 +1,6 @@
 ---
-title: "09 MuJoCo simulation and the live twin"
-description: "The local MuJoCo simulation window (four-pose get-up replay), the WiFi live twin of the real robot and telemetry logging."
+title: 09 MuJoCo simulation and the live twin
+description: The local MuJoCo simulation window (four-pose get-up replay), the WiFi live twin of the real robot and telemetry logging.
 ---
 
 # 09 MuJoCo simulation and the live twin

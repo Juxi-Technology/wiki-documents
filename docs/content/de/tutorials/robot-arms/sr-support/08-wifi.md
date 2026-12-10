@@ -1,6 +1,6 @@
 ---
-title: "08 WLAN-Statusseite und Einrichtung im Heimnetz"
-description: "Hotspot, Statusseite und Einrichtung im Heimnetz; die MuJoCo-Simulation und der Live-Zwilling werden auf Seite 09 behandelt."
+title: 08 WLAN-Statusseite und Einrichtung im Heimnetz
+description: Hotspot, Statusseite und Einrichtung im Heimnetz; die MuJoCo-Simulation und der Live-Zwilling werden auf Seite 09 behandelt.
 ---
 
 # 08 WLAN-Statusseite und Einrichtung im Heimnetz

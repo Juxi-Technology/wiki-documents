@@ -1,6 +1,6 @@
 ---
-title: "08 Page d'état WiFi et provisionnement"
-description: "Point d'accès, page d'état et provisionnement sur le réseau domestique ; la simulation MuJoCo et le jumeau en direct sont couverts à la page 09."
+title: 08 Page d'état WiFi et provisionnement
+description: Point d'accès, page d'état et provisionnement sur le réseau domestique ; la simulation MuJoCo et le jumeau en direct sont couverts à la page 09.
 ---
 
 # 08 Page d'état WiFi et provisionnement

@@ -1,6 +1,6 @@
 ---
-title: "08 Pagina di stato WiFi e provisioning"
-description: "Hotspot, pagina di stato e provisioning della rete domestica; la simulazione MuJoCo e il gemello in tempo reale sono trattati alla pagina 09."
+title: 08 Pagina di stato WiFi e provisioning
+description: Hotspot, pagina di stato e provisioning della rete domestica; la simulazione MuJoCo e il gemello in tempo reale sono trattati alla pagina 09.
 ---
 
 # 08 Pagina di stato WiFi e provisioning

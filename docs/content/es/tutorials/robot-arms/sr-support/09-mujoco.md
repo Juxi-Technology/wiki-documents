@@ -1,6 +1,6 @@
 ---
-title: "09 Simulación MuJoCo y el gemelo en vivo"
-description: "La ventana de simulación MuJoCo local (repetición de incorporación de las cuatro posturas), el gemelo en vivo WiFi del robot real y el registro de telemetría."
+title: 09 Simulación MuJoCo y el gemelo en vivo
+description: La ventana de simulación MuJoCo local (repetición de incorporación de las cuatro posturas), el gemelo en vivo WiFi del robot real y el registro de telemetría.
 ---
 
 # 09 Simulación MuJoCo y el gemelo en vivo

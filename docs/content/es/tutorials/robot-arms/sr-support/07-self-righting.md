@@ -1,6 +1,6 @@
 ---
-title: "07 Uso y monitorización del auto-enderezamiento"
-description: "Cómo operar el SR-Support en cada dirección de caída, tiempos de movimiento esperados, eventos por puerto serie y registros de monitorización."
+title: 07 Uso y monitorización del auto-enderezamiento
+description: Cómo operar el SR-Support en cada dirección de caída, tiempos de movimiento esperados, eventos por puerto serie y registros de monitorización.
 ---
 
 # 07 Uso y monitorización del auto-enderezamiento
@@ -27,11 +27,11 @@ description: "Cómo operar el SR-Support en cada dirección de caída, tiempos d
 | `roll_pos` (arriba → −Y) | Palanca directa del hombro usando el lado de recorrido largo | ~3 s |
 | `roll_neg` (arriba → +Y) | **Presión directa a recorrido completo → bombeos de cuña de codo ×2 → reintento de latigazo si hace falta**; sin volcar por encima | ~2–6 s |
 
-> El firmware anterior volcaba `roll_neg` por encima y replanificaba a un levantamiento de pitch
-> (5–14 s); la compilación actual usa el espejo de la presión de +Y, así que las cuatro
-> direcciones son simétricas y comparables en velocidad. Un ocasional
-> `executor re-plan roll_neg -> ...` solo significa que esa presión falló y entró el reintento de
-> respaldo: es la red de seguridad normal.
+> El firmware anterior rodaba `roll_neg` por encima de la vertical y lo replanificaba (5–14 s);
+> la versión actual presiona directamente, en espejo del mecanismo de +Y. Un `executor re-plan
+> A -> B` (por ejemplo, tras rodar más allá de la vertical hacia el otro lado) solo significa que
+> ese intento entró en el reintento de respaldo: es la red de seguridad normal, y suele
+> completarse en 30 s o menos.
 
 ## 7.3 Lógica del ejecutor (en el firmware)
 
@@ -59,7 +59,7 @@ UartAssist para Windows están en la [página 03, sección 3.3](./03-build-flash
 
 - Añade eventos y resúmenes de telemetría cada 5 segundos a `logs/hw_monitor.log`;
 - Registra `getup start`, `executor re-plan`, `standing`, `executor timeout`, `IMU lost`, etc.;
-- Comprueba la envolvente de los servos (hombro `[-1.85,+1.82]`, codo `±1.55`) y escribe `!! VIOLATION`;
+- Comprueba automáticamente si los ángulos articulares se salen de rango y escribe `!! VIOLATION` si ocurre;
 - Mientras el ejecutor funciona, imprime una traza cada 0.2 s:
 
 ```text

@@ -1,6 +1,6 @@
 ---
-title: "07 Uso e monitoramento do auto-endireitamento"
-description: "Como operar o SR-Support em cada direção de queda, tempos de movimento esperados, eventos seriais e logs de monitoramento."
+title: 07 Uso e monitoramento do auto-endireitamento
+description: Como operar o SR-Support em cada direção de queda, tempos de movimento esperados, eventos seriais e logs de monitoramento.
 ---
 
 # 07 Uso e monitoramento do auto-endireitamento
@@ -28,11 +28,10 @@ description: "Como operar o SR-Support em cada direção de queda, tempos de mov
 | `roll_pos` (topo → −Y) | Alavanca direta do ombro usando o lado de curso longo | ~3 s |
 | `roll_neg` (topo → +Y) | **Pressão direta de curso total → bombeamentos de cunha com o cotovelo ×2 → nova tentativa de whip-slam se necessário**; sem rolar | ~2–6 s |
 
-> Firmware anteriores rolavam `roll_neg` por cima e replanejavam para uma elevação por pitch
-> (5–14 s); o build atual usa o espelhamento da pressão +Y, então as quatro direções são
-> simétricas e comparáveis em velocidade. Um eventual `executor re-plan roll_neg -> ...` significa
-> apenas que aquela pressão falhou e a nova tentativa de fallback entrou em ação — essa é a rede
-> de segurança normal.
+> O firmware anterior rolava o `roll_neg` por cima da vertical e replanejava (5–14 s); a versão
+> atual pressiona diretamente, espelhando o mecanismo de +Y. Um eventual `executor re-plan A -> B`
+> (por exemplo, após rolar além da vertical para o outro lado) significa apenas que aquela
+> tentativa entrou no fallback — essa é a rede de segurança normal, e costuma concluir em até 30 s.
 
 ## 7.3 Lógica do executor (no firmware)
 
@@ -60,7 +59,7 @@ para Windows estão na [página 03, seção 3.3](./03-build-flash.md).)
 
 - Anexa eventos e resumos de telemetria de 5 segundos a `logs/hw_monitor.log`;
 - Registra `getup start`, `executor re-plan`, `standing`, `executor timeout`, `IMU lost`, etc.;
-- Verifica o envelope dos servos (ombro `[-1.85,+1.82]`, cotovelo `±1.55`) e grava `!! VIOLATION`;
+- Verifica automaticamente se os ângulos das juntas saem dos limites e grava `!! VIOLATION`;
 - Enquanto o executor roda, imprime uma trilha a cada 0.2 s:
 
 ```text

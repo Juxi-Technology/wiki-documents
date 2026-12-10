@@ -1,6 +1,6 @@
 ---
-title: "07 Uso dell'auto-raddrizzamento e monitoraggio"
-description: "Come usare SR-Support in ciascuna direzione di caduta, tempi di movimento previsti, eventi seriali e log di monitoraggio."
+title: 07 Uso dell'auto-raddrizzamento e monitoraggio
+description: Come usare SR-Support in ciascuna direzione di caduta, tempi di movimento previsti, eventi seriali e log di monitoraggio.
 ---
 
 # 07 Uso dell'auto-raddrizzamento e monitoraggio
@@ -27,11 +27,11 @@ description: "Come usare SR-Support in ciascuna direzione di caduta, tempi di mo
 | `roll_pos` (sommità → −Y) | Leva diretta della spalla usando il lato a corsa lunga | ~3 s |
 | `roll_neg` (sommità → +Y) | **Pressione diretta a corsa completa → pompaggi a cuneo del gomito ×2 → nuovo tentativo a colpo di frusta se necessario**; nessun ribaltamento | ~2–6 s |
 
-> Il firmware precedente ribaltava `roll_neg` sopra la sommità e ri-pianificava su una sollevata
-> pitch (5–14 s); la build attuale usa lo specchio della pressione +Y, quindi tutte e quattro le
-> direzioni sono simmetriche e confrontabili in velocità. Un occasionale
-> `executor re-plan roll_neg -> ...` significa solo che quella pressione è fallita ed è scattato
-> il nuovo tentativo di fallback - è la normale rete di sicurezza.
+> Il firmware precedente faceva rotolare `roll_neg` oltre la verticale con replan (5–14 s); la
+> versione attuale preme direttamente, come specchio del meccanismo +Y. Un `executor re-plan
+> A -> B` (ad esempio dopo un rotolamento oltre la verticale verso l'altro lato) significa solo che
+> quel tentativo è entrato nel fallback: è la normale rete di sicurezza e di solito si completa
+> entro 30 s.
 
 ## 7.3 Logica dell'esecutore (nel firmware)
 
@@ -59,7 +59,8 @@ UartAssist per Windows sono alla [pagina 03, sezione 3.3](./03-build-flash.md).)
 
 - Aggiunge eventi e riepiloghi di telemetria ogni 5 secondi a `logs/hw_monitor.log`;
 - registra `getup start`, `executor re-plan`, `standing`, `executor timeout`, `IMU lost`, ecc.;
-- controlla l'inviluppo dei servomotori (spalla `[-1.85,+1.82]`, gomito `±1.55`) e scrive `!! VIOLATION`;
+- controlla automaticamente che gli angoli dei giunti non escano dai limiti e scrive
+  `!! VIOLATION` in caso di violazione;
 - mentre l'esecutore gira stampa una traccia ogni 0.2 s:
 
 ```text
