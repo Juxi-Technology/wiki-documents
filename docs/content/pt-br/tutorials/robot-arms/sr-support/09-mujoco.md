@@ -93,6 +93,8 @@ python tools/tcp_log.py <Robot IP> 3333
 idênticos, valor a valor, aos do firmware — para reprodução, validação e ajuste de parâmetros;
 os arquivos do modelo são descritos na [página 11](./11-reference.md) 11.1.
 
+Há um tutorial de treinamento por aprendizado por reforço (passos de treino, avaliação e referência) no repositório em `training/TRAINING.md`.
+
 ---
 
 [← Voltar ao índice do tutorial](./index.md)

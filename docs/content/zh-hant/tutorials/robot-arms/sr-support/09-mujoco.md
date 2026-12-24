@@ -81,6 +81,8 @@ python tools/tcp_log.py <Robot IP> 3333
 `training/b_line/` 提供與韌體逐參數一致的執行器、參考序列與模擬環境，用於回放、驗證
 和參數調整；模型檔案說明見 [11 參考頁](./11-reference.md) 11.1。
 
+強化學習訓練教學（訓練步驟、評估與參考）見倉庫 `training/TRAINING.md`。
+
 ---
 
 [← 返回教程目錄](./index.md)

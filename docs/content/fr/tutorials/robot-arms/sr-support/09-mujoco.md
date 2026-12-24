@@ -96,6 +96,8 @@ python tools/tcp_log.py <Robot IP> 3333
 simulation - identiques valeur pour valeur au firmware - pour la relecture, la validation et le
 réglage des paramètres ; les fichiers du modèle sont décrits sur [page 11](./11-reference.md) 11.1.
 
+Un tutoriel d'entraînement par renforcement (étapes d'entraînement, évaluation et référence) se trouve dans le dépôt sous `training/TRAINING.md`.
+
 ---
 
 [← Retour au sommaire du tutoriel](./index.md)

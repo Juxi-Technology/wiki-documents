@@ -93,6 +93,8 @@ python tools/tcp_log.py <Robot IP> 3333
 environment - value-for-value identical to the firmware - for replay, validation and
 parameter tuning; the model files are described on [page 11](./11-reference.md) 11.1.
 
+A reinforcement-learning training guide (training steps, evaluation and reference) is in the repository at `training/TRAINING.md`.
+
 ---
 
 [← Back to the tutorial contents](./index.md)

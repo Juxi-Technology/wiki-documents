@@ -97,6 +97,8 @@ python tools/tcp_log.py <Robot IP> 3333
 wertgleich mit der Firmware – für Wiedergabe, Validierung und Parametertuning; die Modelldateien
 sind auf [Seite 11](./11-reference.md) 11.1 beschrieben.
 
+Eine Trainingsanleitung für Reinforcement Learning (Trainingsschritte, Evaluation und Referenz) liegt im Repository unter `training/TRAINING.md`.
+
 ---
 
 [← Zurück zum Tutorial-Inhalt](./index.md)
