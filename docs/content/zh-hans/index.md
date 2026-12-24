@@ -73,13 +73,13 @@ lastUpdated: false
     <img :src="withBase('/images/categories/GPS.png')" alt="GPS 北斗定位">
     <span>GPS 北斗定位</span>
   </a>
-  <a :href="withBase('/zh-hans/tutorials/sensors/eflesh/eFlesh_User_Guide')" class="home-category-card">
-    <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 磁感应模块">
-    <span>eFlesh 磁感应模块</span>
-  </a>
   <a :href="withBase('/zh-hans/products/imx219-csi-camera')" class="home-category-card">
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="CSI 摄像头">
     <span>CSI 摄像头</span>
+  </a>
+  <a :href="withBase('/zh-hans/tutorials/sensors/eflesh/eFlesh_User_Guide')" class="home-category-card">
+    <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 磁感应模块">
+    <span>eFlesh 磁感应模块</span>
   </a>
 </div>
 

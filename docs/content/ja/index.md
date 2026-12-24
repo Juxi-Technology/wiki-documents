@@ -72,13 +72,13 @@ lastUpdated: false
     <img :src="withBase('/images/categories/GPS.png')" alt="GPS 北斗測位モジュール">
     <span>GPS 北斗測位モジュール</span>
   </a>
-  <a :href="withBase('/ja/tutorials/sensors/eflesh/README')" class="home-category-card">
-    <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 磁気センサーモジュール">
-    <span>eFlesh 磁気センサーモジュール</span>
-  </a>
   <a :href="withBase('/ja/products/imx219-csi-camera')" class="home-category-card">
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="IMX219 CSI カメラ">
     <span>IMX219 CSI カメラ</span>
+  </a>
+  <a :href="withBase('/ja/tutorials/sensors/eflesh/README')" class="home-category-card">
+    <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 磁気センサーモジュール">
+    <span>eFlesh 磁気センサーモジュール</span>
   </a>
 </div>
 
