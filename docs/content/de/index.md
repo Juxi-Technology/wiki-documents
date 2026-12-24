@@ -72,6 +72,10 @@ lastUpdated: false
     <img :src="withBase('/images/categories/GPS.png')" alt="GPS- & BeiDou-GNSS-Modul">
     <span>GPS- & BeiDou-GNSS-Modul</span>
   </a>
+  <a :href="withBase('/de/tutorials/sensors/eflesh/README')" class="home-category-card">
+    <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh Magnetfeldsensor-Modul">
+    <span>eFlesh Magnetfeldsensor-Modul</span>
+  </a>
   <a :href="withBase('/de/products/imx219-csi-camera')" class="home-category-card">
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="IMX219 CSI-Kamera">
     <span>IMX219 CSI-Kamera</span>

@@ -72,6 +72,10 @@ lastUpdated: false
     <img :src="withBase('/images/categories/GPS.png')" alt="Módulo GPS e BeiDou">
     <span>Módulo GPS e BeiDou</span>
   </a>
+  <a :href="withBase('/pt-pt/tutorials/sensors/eflesh/README')" class="home-category-card">
+    <img :src="withBase('/images/categories/eFlesh.png')" alt="Módulo sensor magnético eFlesh">
+    <span>Módulo sensor magnético eFlesh</span>
+  </a>
   <a :href="withBase('/pt-pt/products/imx219-csi-camera')" class="home-category-card">
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="Câmara CSI IMX219">
     <span>Câmara CSI IMX219</span>

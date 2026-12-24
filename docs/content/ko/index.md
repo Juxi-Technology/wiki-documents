@@ -72,6 +72,10 @@ lastUpdated: false
     <img :src="withBase('/images/categories/GPS.png')" alt="GPS 北斗 측위 모듈">
     <span>GPS 北斗 측위 모듈</span>
   </a>
+  <a :href="withBase('/ko/tutorials/sensors/eflesh/README')" class="home-category-card">
+    <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 자기 센서 모듈">
+    <span>eFlesh 자기 센서 모듈</span>
+  </a>
   <a :href="withBase('/ko/products/imx219-csi-camera')" class="home-category-card">
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="CSI 카메라">
     <span>CSI 카메라</span>

@@ -73,6 +73,10 @@ lastUpdated: false
     <img :src="withBase('/images/categories/GPS.png')" alt="GPS 北斗定位">
     <span>GPS 北斗定位</span>
   </a>
+  <a :href="withBase('/zh-hant/tutorials/sensors/eflesh/README')" class="home-category-card">
+    <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 磁感應模組">
+    <span>eFlesh 磁感應模組</span>
+  </a>
   <a :href="withBase('/zh-hant/products/imx219-csi-camera')" class="home-category-card">
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="CSI 攝像頭">
     <span>CSI 攝像頭</span>
