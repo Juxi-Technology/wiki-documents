@@ -1,0 +1,12 @@
+---
+title: "eFlesh 使用教程（繁體中文）"
+---
+
+# eFlesh 使用教程（繁體中文）
+
+本語系的教程尚未翻譯。目前可先閱讀以下版本：
+
+- [English User Guide](/tutorials/sensors/eflesh/eFlesh_User_Guide)
+- [English Step-by-Step Tutorials (14 steps)](/tutorials/sensors/eflesh/tutorials/README)
+- [简体中文完整教程](/zh-hans/tutorials/sensors/eflesh/eFlesh_User_Guide)
+- [简体中文分步教程（14 步）](/zh-hans/tutorials/sensors/eflesh/tutorials/README)

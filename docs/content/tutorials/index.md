@@ -406,6 +406,24 @@ Welcome to the Tutorials page! Here, you can find all product usage tutorials, c
     - [ROS: Drawing GPS Tracks](/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [Map Location Error](/tutorials/sensors/gps/Map-Location-Error)
 
+  - **eFlesh Magnetic Sensing Module**
+    - [eFlesh User Guide](/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [Step-by-Step Tutorials](/tutorials/sensors/eflesh/tutorials/README)
+    - [01 System and Usage Scope](/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [02 Environment and Safety](/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [03 Hardware Connections](/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [04 Build and Flash](/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [05 Data Reading and Visualization](/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [06 CSV Capture](/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [07 Empty-Load Calibration and Current Mapping](/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [08 Zero-Field Comparison When Replacing a Board](/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [09 Normal and Spatial Responses](/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [10 Slip Notification](/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [11 Model Training](/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [12 Research and Structure Development Resources](/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [13 Structure and Microstructure Tools](/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [14 Common Issues and Command Reference](/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
+
 ## How to Use
 
 1. **Select Topic Category**: Choose the corresponding topic category based on your interests or needs

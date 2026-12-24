@@ -65,6 +65,27 @@ GPS & 北斗定位模块全平台教程:51 单片机、Arduino、STM32、Jetson�
 - [ROS:绘制 GPS 轨迹](./gps/ROS-Draw-GPS-Track.md)
 - [地图定位误差排查](./gps/Map-Location-Error.md)
 
+### eFlesh 磁感应模块
+
+eFlesh 磁感应模块：包含完整使用教程与 14 步分步教程，覆盖硬件连接、固件烧录、数据采集、校准、模型推理和滑移提示。
+
+- [eFlesh 使用教程](./eflesh/eFlesh_User_Guide.md)
+- [分步教程](./eflesh/tutorials/README.md)
+- [01 认识系统与使用范围](./eflesh/tutorials/01_project_overview.md)
+- [02 准备环境与安全](./eflesh/tutorials/02_environment_and_safety.md)
+- [03 硬件连接](./eflesh/tutorials/03_hardware_connections.md)
+- [04 编译与烧录](./eflesh/tutorials/04_build_and_flash.md)
+- [05 读取数据与可视化](./eflesh/tutorials/05_stream_and_visualize.md)
+- [06 采集 CSV](./eflesh/tutorials/06_capture_csv.md)
+- [07 空载校准与当前映射](./eflesh/tutorials/07_calibration_and_mapping.md)
+- [08 更换板卡时的零场对比](./eflesh/tutorials/08_compare_boards.md)
+- [09 法向与空间响应](./eflesh/tutorials/09_model_inference.md)
+- [10 滑移提示](./eflesh/tutorials/10_slip_detection.md)
+- [11 模型训练](./eflesh/tutorials/11_characterization_training.md)
+- [12 研究与结构开发资源](./eflesh/tutorials/12_upstream_research.md)
+- [13 结构与微结构工具](./eflesh/tutorials/13_structure_and_microstructure.md)
+- [14 常见问题与命令速查](./eflesh/tutorials/14_troubleshooting_reference.md)
+
 ---
 
 ## 技术支持

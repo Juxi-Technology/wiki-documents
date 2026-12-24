@@ -65,6 +65,27 @@ Cross-platform tutorials for the GPS & BeiDou module: 51 MCU, Arduino, STM32, Je
 - [ROS: Drawing GPS Tracks](./gps/ROS-Draw-GPS-Track.md)
 - [Map Location Error](./gps/Map-Location-Error.md)
 
+### eFlesh Magnetic Sensing Module
+
+eFlesh magnetic tactile sensor module — complete user guide and a 14-step tutorial series covering hardware connections, firmware flashing, data capture, calibration, model inference, and slip notifications.
+
+- [eFlesh User Guide](./eflesh/eFlesh_User_Guide.md)
+- [Step-by-Step Tutorials](./eflesh/tutorials/README.md)
+- [01 System and Usage Scope](./eflesh/tutorials/01_project_overview.md)
+- [02 Environment and Safety](./eflesh/tutorials/02_environment_and_safety.md)
+- [03 Hardware Connections](./eflesh/tutorials/03_hardware_connections.md)
+- [04 Build and Flash](./eflesh/tutorials/04_build_and_flash.md)
+- [05 Data Reading and Visualization](./eflesh/tutorials/05_stream_and_visualize.md)
+- [06 CSV Capture](./eflesh/tutorials/06_capture_csv.md)
+- [07 Empty-Load Calibration and Current Mapping](./eflesh/tutorials/07_calibration_and_mapping.md)
+- [08 Zero-Field Comparison When Replacing a Board](./eflesh/tutorials/08_compare_boards.md)
+- [09 Normal and Spatial Responses](./eflesh/tutorials/09_model_inference.md)
+- [10 Slip Notification](./eflesh/tutorials/10_slip_detection.md)
+- [11 Model Training](./eflesh/tutorials/11_characterization_training.md)
+- [12 Research and Structure Development Resources](./eflesh/tutorials/12_upstream_research.md)
+- [13 Structure and Microstructure Tools](./eflesh/tutorials/13_structure_and_microstructure.md)
+- [14 Common Issues and Command Reference](./eflesh/tutorials/14_troubleshooting_reference.md)
+
 ---
 
 ## Technical Support

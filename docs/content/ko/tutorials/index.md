@@ -332,6 +332,9 @@ description: "Juxi Technology 튜토리얼 — 로봇 암과 액세서리, 센�
     - [ROS: GPS 궤적 그리기](/ko/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [지도 위치 오차](/ko/tutorials/sensors/gps/Map-Location-Error)
 
+  - **eFlesh 튜토리얼**
+    - [eFlesh 튜토리얼](/ko/tutorials/sensors/eflesh/README)
+
 ### 액세서리
 
 - [로봇 액세서리](/ko/tutorials/accessories/)

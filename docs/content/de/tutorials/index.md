@@ -332,6 +332,9 @@ Willkommen auf der Tutorials-Seite! Hier finden Sie alle Tutorials zur Produktnu
     - [ROS: GPS-Spur zeichnen](/de/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [Kartenpositionsfehler](/de/tutorials/sensors/gps/Map-Location-Error)
 
+  - **eFlesh Tutorials**
+    - [eFlesh Tutorials](/de/tutorials/sensors/eflesh/README)
+
 ### Zubehör
 
 - [Roboter-Accessoires](/de/tutorials/accessories/)

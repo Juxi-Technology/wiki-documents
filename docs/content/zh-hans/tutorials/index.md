@@ -406,6 +406,24 @@ head:
     - [ROS:绘制 GPS 轨迹](/zh-hans/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [地图定位误差排查](/zh-hans/tutorials/sensors/gps/Map-Location-Error)
 
+  - **eFlesh 磁感应模块**
+    - [eFlesh 使用教程](/zh-hans/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [分步教程](/zh-hans/tutorials/sensors/eflesh/tutorials/README)
+    - [01 认识系统与使用范围](/zh-hans/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [02 准备环境与安全](/zh-hans/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [03 硬件连接](/zh-hans/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [04 编译与烧录](/zh-hans/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [05 读取数据与可视化](/zh-hans/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [06 采集 CSV](/zh-hans/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [07 空载校准与当前映射](/zh-hans/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [08 更换板卡时的零场对比](/zh-hans/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [09 法向与空间响应](/zh-hans/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [10 滑移提示](/zh-hans/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [11 模型训练](/zh-hans/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [12 研究与结构开发资源](/zh-hans/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [13 结构与微结构工具](/zh-hans/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [14 常见问题与命令速查](/zh-hans/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
+
 ## 如何使用
 
 1. **选择主题分类**：根据您的兴趣或需求，选择相应的主题分类

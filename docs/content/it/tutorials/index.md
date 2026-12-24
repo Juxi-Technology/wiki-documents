@@ -332,6 +332,9 @@ Benvenuto nella pagina dei tutorial! Qui puoi trovare tutti i tutorial d'uso dei
     - [ROS: tracciare il percorso GPS](/it/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [Errore di posizione sulla mappa](/it/tutorials/sensors/gps/Map-Location-Error)
 
+  - **Tutorial eFlesh**
+    - [Tutorial eFlesh](/it/tutorials/sensors/eflesh/README)
+
 ### Accessori
 
 - [Accessori robotici](/it/tutorials/accessories/)

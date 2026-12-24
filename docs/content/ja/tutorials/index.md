@@ -332,6 +332,9 @@ description: "Juxi Technology Wiki のチュートリアル一覧。ロボット
     - [ROS:GPS 軌跡の描画](/ja/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [地図の位置誤差](/ja/tutorials/sensors/gps/Map-Location-Error)
 
+  - **eFlesh チュートリアル**
+    - [eFlesh チュートリアル](/ja/tutorials/sensors/eflesh/README)
+
 ### アクセサリー
 
 - [ロボットアクセサリ](/ja/tutorials/accessories/)

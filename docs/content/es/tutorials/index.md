@@ -336,6 +336,9 @@ head:
     - [ROS: dibujar trayectoria GPS](/es/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [Error de ubicación en el mapa](/es/tutorials/sensors/gps/Map-Location-Error)
 
+  - **Tutoriales de eFlesh**
+    - [Tutoriales de eFlesh](/es/tutorials/sensors/eflesh/README)
+
 ### Accesorios
 
 - [Accesorios robóticos](/es/tutorials/accessories/)

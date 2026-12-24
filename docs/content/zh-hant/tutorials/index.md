@@ -406,6 +406,9 @@ head:
     - [ROS:繪製 GPS 軌跡](/zh-hant/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [地圖定位誤差排查](/zh-hant/tutorials/sensors/gps/Map-Location-Error)
 
+  - **eFlesh 使用教程**
+    - [eFlesh 使用教程](/zh-hant/tutorials/sensors/eflesh/README)
+
 ## 如何使用
 
 1. **選擇主題分類**：根據您的興趣或需求，選擇相應的主題分類

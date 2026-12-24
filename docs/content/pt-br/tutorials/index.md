@@ -406,6 +406,9 @@ Bem-vindo à página de Tutoriais! Aqui você encontra todos os tutoriais de uso
     - [ROS: desenhar trajeto GPS](/pt-br/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [Erro de localização no mapa](/pt-br/tutorials/sensors/gps/Map-Location-Error)
 
+  - **Tutoriais eFlesh**
+    - [Tutoriais eFlesh](/pt-br/tutorials/sensors/eflesh/README)
+
 ## Como Usar
 
 1. **Selecione a Categoria de Tópico**: Escolha a categoria correspondente com base nos seus interesses ou necessidades

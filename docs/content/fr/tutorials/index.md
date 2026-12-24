@@ -332,6 +332,9 @@ Bienvenue sur la page Tutoriels ! Vous y trouverez tous les tutoriels d'utilisat
     - [ROS : tracer la trace GPS](/fr/tutorials/sensors/gps/ROS-Draw-GPS-Track)
     - [Erreur de localisation sur la carte](/fr/tutorials/sensors/gps/Map-Location-Error)
 
+  - **Tutoriels eFlesh**
+    - [Tutoriels eFlesh](/fr/tutorials/sensors/eflesh/README)
+
 ### Accessoires
 
 - [Accessoires robotiques](/fr/tutorials/accessories/)
