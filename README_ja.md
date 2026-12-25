@@ -37,6 +37,8 @@ npm run docs:dev      # http://localhost:5173
 
 ```bash
 npm run check:links   # sidebar/本文内リンクを検証
+npm run check:hreflang  # verify all 11 language hreflang targets + x-default exist
+npm run check         # run all checks (the same command CI runs)
 npm run docs:build    # 本番ビルド → docs/.vitepress/dist
 npm run docs:preview  # 本番ビルドのプレビュー
 npm run gen:llms     # llms-full.txt を再生成
@@ -53,9 +55,7 @@ npm run deploy
 このコマンドは `gen:llms` を実行し、VitePress と Pagefind でサイトをビルドして `docs/.vitepress/dist` を Cloudflare Pages にデプロイし、IndexNow で URL を送信します。事前に Wrangler の認証を済ませてください（`npx wrangler login` または `CLOUDFLARE_API_TOKEN`）。
 
 - **`main` への push ではデプロイされません**：push による自動デプロイはありません。`npm run deploy` を手動で実行してください。
-- **GitHub Actions は手動起動のみ**：`.github/workflows/deploy.yml` は `workflow_dispatch` からのみ起動できます。GitHub Pages 用の旧ワークフローで、本番のデプロイ経路ではありません。
-- **完全な git 履歴が必要**：この手動 workflow は `fetch-depth: 0` を使うため、ホームの「最終更新」日付が実際のコミット日時になります。
-- **チェックは自動実行されません**：ローカルで `npm run check` を実行してください。手動 workflow もビルド前に実行します。
+- **CI チェック**：`.github/workflows/ci.yml` が push・プルリクエスト・手動実行時に `npm ci` + `npm run check` を実行します。デプロイはしません。
 
 ## コントリビュート
 
@@ -65,7 +65,7 @@ npm run deploy
 
 - [VitePress](https://vitepress.dev/) — 静的サイトジェネレーター
 - [Cloudflare Pages](https://developers.cloudflare.com/pages/) — ホスティング
-- [GitHub Actions](https://github.com/features/actions) — 手動の GitHub Pages ワークフロー
+- [GitHub Actions](https://github.com/features/actions) — CI チェック（npm ci + npm run check）
 
 ## お問い合わせ
 

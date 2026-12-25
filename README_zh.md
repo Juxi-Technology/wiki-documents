@@ -37,6 +37,8 @@ npm run docs:dev      # http://localhost:5173
 
 ```bash
 npm run check:links   # 校验站内 sidebar/正文链接
+npm run check:hreflang  # verify all 11 language hreflang targets + x-default exist
+npm run check         # run all checks (the same command CI runs)
 npm run docs:build    # 生产构建到 docs/.vitepress/dist
 npm run docs:preview  # 预览生产构建
 npm run gen:llms     # 重新生成 llms-full.txt
@@ -53,9 +55,7 @@ npm run deploy
 该命令会运行 `gen:llms`，用 VitePress + Pagefind 构建站点，将 `docs/.vitepress/dist` 部署到 Cloudflare Pages，然后通过 IndexNow 提交 URL。请先完成 Wrangler 登录（`npx wrangler login`，或设置 `CLOUDFLARE_API_TOKEN`）。
 
 - **推送到 `main` 不会部署**：站点没有 push 自动部署。请手动运行 `npm run deploy`。
-- **GitHub Actions 仅手动触发**：`.github/workflows/deploy.yml` 只能用 `workflow_dispatch` 启动。它是 GitHub Pages 的旧工作流，不是生产部署路径。
-- **需要完整 git 历史**：该手动 workflow 使用 `fetch-depth: 0`，让首页的“最后更新”日期来自真实提交时间。
-- **检查不会自动运行**：请在本地运行 `npm run check`；手动 workflow 在构建前也会运行它。
+- **CI 检查**：`.github/workflows/ci.yml` 会在 push、Pull Request 和手动触发时运行 `npm ci` + `npm run check`；不会部署。
 
 ## 贡献
 
@@ -65,7 +65,7 @@ npm run deploy
 
 - [VitePress](https://vitepress.dev/) — 静态网站生成器
 - [Cloudflare Pages](https://developers.cloudflare.com/pages/) — 托管服务
-- [GitHub Actions](https://github.com/features/actions) — 手动 GitHub Pages 工作流
+- [GitHub Actions](https://github.com/features/actions) — CI 检查（npm ci + npm run check）
 
 ## 联系我们
 

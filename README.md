@@ -27,6 +27,8 @@ docs/
 
 ## Local Development
 
+Requires Node 24 (see `.nvmrc`).
+
 ```bash
 npm ci
 npm run docs:dev      # http://localhost:5173 (search index is built only by docs:build)
@@ -36,6 +38,8 @@ npm run docs:dev      # http://localhost:5173 (search index is built only by doc
 
 ```bash
 npm run check:links   # verify all internal sidebar/body links resolve
+npm run check:hreflang  # verify all 11 language hreflang targets + x-default exist
+npm run check         # run all checks (the same command CI runs)
 npm run check:descriptions  # verify every content page has a non-empty description
 npm run docs:build    # production build + Pagefind search index (docs/.vitepress/dist)
 npm run docs:preview  # preview production build
@@ -62,9 +66,7 @@ npm run deploy
 This runs `gen:llms`, builds the site with VitePress and Pagefind, deploys `docs/.vitepress/dist` to Cloudflare Pages, and submits URLs through IndexNow. Sign in to Wrangler first (`npx wrangler login` or set `CLOUDFLARE_API_TOKEN`).
 
 - **Pushing to `main` does not deploy**: the site has no automatic deployment on push. Run `npm run deploy` manually.
-- **Manual GitHub Pages workflow**: `.github/workflows/deploy.yml` can only be started with `workflow_dispatch`. It is the legacy GitHub Pages path, not the production deployment route.
-- **Full git history required**: the manual workflow uses `fetch-depth: 0` so the homepage “last updated” dates come from real commit dates.
-- **Checks are not automatic**: run `npm run check` locally; the manual workflow runs it before building.
+- **CI checks**: `.github/workflows/ci.yml` runs `npm ci` + `npm run check` on push, pull requests, and manual dispatch. It does not deploy.
 
 ## Contributing
 
@@ -75,7 +77,7 @@ See [Contributing Guide](https://wiki.juxitech.com/community/contributing) and [
 - [VitePress](https://vitepress.dev/) — Static site generator
 - [Pagefind](https://pagefind.app/) — on-demand static search (generated after `docs:build`)
 - [Cloudflare Pages](https://developers.cloudflare.com/pages/) — Hosting
-- [GitHub Actions](https://github.com/features/actions) — manual GitHub Pages workflow
+- [GitHub Actions](https://github.com/features/actions) — CI checks (npm ci + npm run check)
 
 ## Contact
 

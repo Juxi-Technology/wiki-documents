@@ -37,6 +37,8 @@ npm run docs:dev      # http://localhost:5173
 
 ```bash
 npm run check:links   # Alle internen Sidebar-/Body-Links prüfen
+npm run check:hreflang  # verify all 11 language hreflang targets + x-default exist
+npm run check         # run all checks (the same command CI runs)
 npm run docs:build    # Produktions-Build nach docs/.vitepress/dist
 npm run docs:preview  # Produktions-Build ansehen
 npm run gen:llms     # llms-full.txt neu generieren
@@ -53,9 +55,7 @@ npm run deploy
 Der Befehl führt `gen:llms` aus, baut die Seite mit VitePress und Pagefind, veröffentlicht `docs/.vitepress/dist` auf Cloudflare Pages und meldet die URLs über IndexNow. Vorher bei Wrangler anmelden (`npx wrangler login` oder `CLOUDFLARE_API_TOKEN` setzen).
 
 - **Kein Deployment bei Push**: Ein Push auf `main` löst weder Build noch Deployment aus. Führen Sie `npm run deploy` manuell aus.
-- **GitHub-Actions-Workflow nur manuell**: `.github/workflows/deploy.yml` lässt sich nur per `workflow_dispatch` starten. Er ist der alte GitHub-Pages-Workflow und nicht der Produktionsweg.
-- **Vollständiger Git-Verlauf erforderlich**: Der manuelle Workflow nutzt `fetch-depth: 0`, damit die „Zuletzt aktualisiert“-Daten der Startseite aus echten Commit-Daten stammen.
-- **Keine automatischen Prüfungen**: `npm run check` lokal ausführen; der manuelle Workflow führt es vor dem Build ebenfalls aus.
+- **CI-Prüfungen**: `.github/workflows/ci.yml` führt `npm ci` + `npm run check` bei Push, Pull Requests und manueller Auslösung aus. Es wird nicht deployt.
 
 ## Mitwirken
 
@@ -65,7 +65,7 @@ Siehe [Mitwirkungsleitfaden](https://wiki.juxitech.com/de/community/contributing
 
 - [VitePress](https://vitepress.dev/) — Static Site Generator
 - [Cloudflare Pages](https://developers.cloudflare.com/pages/) — Hosting
-- [GitHub Actions](https://github.com/features/actions) — manueller GitHub-Pages-Workflow
+- [GitHub Actions](https://github.com/features/actions) — CI-Prüfungen (npm ci + npm run check)
 
 ## Kontakt
 

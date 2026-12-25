@@ -37,6 +37,8 @@ npm run docs:dev      # http://localhost:5173
 
 ```bash
 npm run check:links   # sidebar/본문 내부 링크 검증
+npm run check:hreflang  # verify all 11 language hreflang targets + x-default exist
+npm run check         # run all checks (the same command CI runs)
 npm run docs:build    # 프로덕션 빌드 → docs/.vitepress/dist
 npm run docs:preview  # 프로덕션 빌드 미리보기
 npm run gen:llms     # llms-full.txt 재생성
@@ -53,9 +55,7 @@ npm run deploy
 이 명령은 `gen:llms`를 실행하고 VitePress와 Pagefind로 사이트를 빌드한 뒤 `docs/.vitepress/dist`를 Cloudflare Pages에 배포하고 IndexNow로 URL을 제출합니다. 먼저 Wrangler에 로그인하세요(`npx wrangler login` 또는 `CLOUDFLARE_API_TOKEN` 설정).
 
 - **`main`에 push해도 배포되지 않습니다**: push 시 자동 배포가 없습니다. `npm run deploy`를 수동으로 실행하세요.
-- **GitHub Actions는 수동 실행만 가능**: `.github/workflows/deploy.yml`은 `workflow_dispatch`로만 시작할 수 있습니다. GitHub Pages용 기존 workflow이며 프로덕션 배포 경로가 아닙니다.
-- **전체 git 기록 필요**: 이 수동 workflow는 `fetch-depth: 0`을 사용해 홈의 “마지막 업데이트” 날짜가 실제 커밋 시간을 따릅니다.
-- **검사는 자동 실행되지 않습니다**: 로컬에서 `npm run check`를 실행하세요. 수동 workflow도 빌드 전에 실행합니다.
+- **CI 검사**: `.github/workflows/ci.yml`가 push, pull request, 수동 실행 시 `npm ci` + `npm run check`를 실행합니다. 배포는 하지 않습니다.
 
 ## 기여
 
@@ -65,7 +65,7 @@ npm run deploy
 
 - [VitePress](https://vitepress.dev/) — 정적 사이트 생성기
 - [Cloudflare Pages](https://developers.cloudflare.com/pages/) — 호스팅
-- [GitHub Actions](https://github.com/features/actions) — 수동 GitHub Pages 워크플로
+- [GitHub Actions](https://github.com/features/actions) — CI 검사 (npm ci + npm run check)
 
 ## 문의
 

@@ -37,6 +37,8 @@ npm run docs:dev      # http://localhost:5173
 
 ```bash
 npm run check:links   # Vérifie tous les liens internes (sidebar + corps)
+npm run check:hreflang  # verify all 11 language hreflang targets + x-default exist
+npm run check         # run all checks (the same command CI runs)
 npm run docs:build    # Build de production vers docs/.vitepress/dist
 npm run docs:preview  # Prévisualisation du build de production
 npm run gen:llms     # régénérer llms-full.txt
@@ -53,9 +55,7 @@ npm run deploy
 La commande exécute `gen:llms`, construit le site avec VitePress et Pagefind, déploie `docs/.vitepress/dist` sur Cloudflare Pages, puis soumet les URL via IndexNow. Connectez-vous d’abord à Wrangler (`npx wrangler login` ou variable `CLOUDFLARE_API_TOKEN`).
 
 - **Pas de déploiement sur push** : un push sur `main` ne déclenche ni build ni déploiement. Lancez `npm run deploy` manuellement.
-- **Workflow GitHub Actions manuel uniquement** : `.github/workflows/deploy.yml` ne peut être lancé que par `workflow_dispatch`. C’est l’ancien workflow GitHub Pages, pas la voie de déploiement de production.
-- **Historique git complet requis** : le workflow manuel utilise `fetch-depth: 0` pour que les dates « dernière mise à jour » de l’accueil proviennent des vrais commits.
-- **Pas de vérifications automatiques** : exécutez `npm run check` en local ; le workflow manuel l’exécute aussi avant le build.
+- **Vérifications CI** : `.github/workflows/ci.yml` exécute `npm ci` + `npm run check` sur push, pull requests et déclenchement manuel. Il ne déploie pas.
 
 ## Contribuer
 
@@ -65,7 +65,7 @@ Voir le [Guide de contribution](https://wiki.juxitech.com/fr/community/contribut
 
 - [VitePress](https://vitepress.dev/) — générateur de site statique
 - [Cloudflare Pages](https://developers.cloudflare.com/pages/) — hébergement
-- [GitHub Actions](https://github.com/features/actions) — workflow GitHub Pages manuel
+- [GitHub Actions](https://github.com/features/actions) — vérifications CI (npm ci + npm run check)
 
 ## Contact
 
