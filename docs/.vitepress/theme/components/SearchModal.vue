@@ -1,8 +1,6 @@
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useData } from 'vitepress'
-import FlexSearch from 'flexsearch'
-import { data as searchData } from '../../search.data'
 
 const { site, localeIndex } = useData()
 const showModal = ref(false)
@@ -10,128 +8,116 @@ const query = ref('')
 const selectedIndex = ref(0)
 const results = ref([])
 const inputRef = ref(null)
+const loading = ref(false)
+const loadFailed = ref(false)
 
-// 创建 flexsearch 索引
-let index = null
+let pagefind = null
+let pagefindLoad = null
+let searchTimer = null
+let searchSeq = 0
 
-// 去掉 base 前缀得到站点相对路径(如 /wiki-documents/ -> /)
-function stripBase(url) {
-  const base = site.value.base || '/'
-  if (url.startsWith(base) && base !== '/') {
-    return url.slice(base.length - 1) // 保留前导 /
+// Pagefind is imported only when the search UI is used, so its index never enters the initial page JS.
+async function getPagefind() {
+  if (pagefind) return pagefind
+  if (!pagefindLoad) {
+    pagefindLoad = (async () => {
+      const base = site.value.base || '/'
+      const url = `${base.replace(/\/$/, '')}/pagefind/pagefind.js`
+      const mod = await import(/* @vite-ignore */ url)
+      await mod.init()
+      return mod
+    })()
+    pagefindLoad.catch(() => { pagefindLoad = null })
   }
+  pagefind = await pagefindLoad
+  return pagefind
+}
+
+function preloadSearch() {
+  void getPagefind().catch((error) => {
+    console.warn('Pagefind preload failed', error)
+  })
+}
+
+function normalizeResultPath(url) {
+  if (url.endsWith('/index.html')) return url.slice(0, -10) || '/'
+  if (url.endsWith('.html')) return url.slice(0, -5)
   return url
 }
 
-// 当前 locale 的页面过滤(root=en;其余语言目录带各自前缀)
-const LANG_DIRS = ['zh-hans', 'zh-hant', 'ja', 'ko', 'de', 'fr', 'es', 'it', 'pt-br', 'pt-pt']
-function isInLocale(url) {
-  const rel = stripBase(url)
-  if (localeIndex.value === 'root') {
-    return !LANG_DIRS.some((d) => rel.startsWith(`/${d}/`))
+async function runSearch(seq) {
+  const q = query.value.trim()
+  if (!q) return
+  loading.value = true
+  loadFailed.value = false
+  try {
+    const pf = await getPagefind()
+    if (seq !== searchSeq) return
+    const search = await pf.debouncedSearch(q, {}, 200)
+    if (search === null || seq !== searchSeq) return
+    const top = search.results.slice(0, 10)
+    const data = await Promise.all(top.map((result) => result.data()))
+    if (seq !== searchSeq) return
+    results.value = data.map((result) => ({
+      id: result.url,
+      path: normalizeResultPath(result.url),
+      title: (result.meta?.title || result.url).replace(/\u200b/g, '').trim(),
+      excerpt: result.excerpt || '',
+    }))
+  } catch (error) {
+    if (seq !== searchSeq) return
+    console.warn('Pagefind search failed', error)
+    results.value = []
+    loadFailed.value = true
+  } finally {
+    if (seq === searchSeq) loading.value = false
   }
-  return rel.startsWith(`/${localeIndex.value}/`)
 }
-
-// CJK 分词:中文按"单字 + 双字词"切分(查询串经同一 encode),
-// 否则整段中文会被当成一个 token,搜索"机械"无法命中"机械臂"
-function encode(str) {
-  const cjk = str
-    .toLowerCase()
-    .replace(/[一-鿿]+/g, (s) => {
-      const grams = []
-      for (let i = 0; i < s.length; i++) {
-        grams.push(s[i])
-        if (i + 1 < s.length) grams.push(s.slice(i, i + 2))
-      }
-      return ' ' + grams.join(' ') + ' '
-    })
-  return cjk.split(/[^\p{L}\p{N}]+/u).filter(Boolean)
-}
-
-function buildIndex() {
-  index = new FlexSearch.Document({
-    document: {
-      id: 'id',
-      index: ['title', 'text'],
-      store: ['title', 'path'],
-    },
-    tokenize: 'forward',
-    encode,
-  })
-
-  searchData.forEach((page, i) => {
-    if (isInLocale(page.url)) {
-      index.add({
-        id: i,
-        title: page.title || '',
-        text: page.text || '',
-        path: page.url,
-      })
-    }
-  })
-}
-
-onMounted(() => {
-  buildIndex()
-})
-
-// 监听 locale 变化重建索引
-watch(localeIndex, () => {
-  buildIndex()
-})
 
 watch(query, () => {
   selectedIndex.value = 0
-  if (!query.value.trim() || !index) {
+  clearTimeout(searchTimer)
+  const seq = ++searchSeq
+  if (!query.value.trim()) {
     results.value = []
+    loading.value = false
+    loadFailed.value = false
     return
   }
-  // 分字段查询:标题优先,正文补全(去重)。
-  // 注意:Document.search 默认按字段返回分组数组,直接取 [0] 会丢正文命中
-  const byTitle = index.search(query.value, { index: 'title', limit: 10, enrich: true })
-  const byText = index.search(query.value, { index: 'text', limit: 10, enrich: true })
-  const seen = new Set()
-  const merged = []
-  for (const group of [byTitle, byText]) {
-    const items = group && group[0] && group[0].result
-    if (!items) continue
-    for (const r of items) {
-      if (seen.has(r.id)) continue
-      seen.add(r.id)
-      merged.push({ id: r.id, title: r.doc.title, path: r.doc.path })
-      if (merged.length >= 10) break
-    }
-    if (merged.length >= 10) break
-  }
-  results.value = merged
+  results.value = []
+  loading.value = true
+  loadFailed.value = false
+  searchTimer = setTimeout(() => { void runSearch(seq) }, 120)
 })
 
 function openSearch() {
   showModal.value = true
   query.value = ''
   results.value = []
+  loading.value = false
+  loadFailed.value = false
   selectedIndex.value = 0
-  // 等 DOM 更新后自动聚焦
-  setTimeout(() => {
-    inputRef.value?.focus()
-  }, 50)
+  void getPagefind().catch(() => { loadFailed.value = true })
+  setTimeout(() => { inputRef.value?.focus() }, 50)
 }
 
 function closeSearch() {
   showModal.value = false
   query.value = ''
   results.value = []
+  loading.value = false
+  loadFailed.value = false
+  selectedIndex.value = 0
 }
 
 function onKeyDown(e) {
   if (!showModal.value) return
   if (e.key === 'ArrowDown') {
     e.preventDefault()
-    selectedIndex.value = Math.min(selectedIndex.value + 1, results.value.length - 1)
+    if (results.value.length) selectedIndex.value = Math.min(selectedIndex.value + 1, results.value.length - 1)
   } else if (e.key === 'ArrowUp') {
     e.preventDefault()
-    selectedIndex.value = Math.max(selectedIndex.value - 1, 0)
+    if (results.value.length) selectedIndex.value = Math.max(selectedIndex.value - 1, 0)
   } else if (e.key === 'Enter') {
     e.preventDefault()
     if (results.value[selectedIndex.value]) {
@@ -143,7 +129,6 @@ function onKeyDown(e) {
   }
 }
 
-// 全局快捷键 /
 function onGlobalKeydown(e) {
   if (!showModal.value && !isEditing(e.target)) {
     if (e.key === '/' || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
@@ -162,6 +147,7 @@ onMounted(() => {
   document.addEventListener('keydown', onGlobalKeydown)
 })
 onUnmounted(() => {
+  clearTimeout(searchTimer)
   document.removeEventListener('keydown', onGlobalKeydown)
 })
 
@@ -189,14 +175,40 @@ const NO_RESULTS = {
   'pt-br': 'Nenhum resultado',
   'pt-pt': 'Nenhum resultado',
 }
+const SEARCHING = {
+  'zh-hans': '搜索中…',
+  'zh-hant': '搜尋中…',
+  ja: '検索中…',
+  ko: '검색 중…',
+  de: 'Suche läuft…',
+  fr: 'Recherche…',
+  es: 'Buscando…',
+  it: 'Ricerca in corso…',
+  'pt-br': 'Pesquisando…',
+  'pt-pt': 'Pesquisando…',
+}
+const SEARCH_ERROR = {
+  'zh-hans': '搜索暂时不可用，请刷新页面后重试。',
+  'zh-hant': '搜尋暫時無法使用，請重新整理後再試。',
+  ja: '検索を利用できません。ページを再読み込みして再試行してください。',
+  ko: '검색을 사용할 수 없습니다. 페이지를 새로고침한 후 다시 시도하세요.',
+  de: 'Die Suche ist derzeit nicht verfügbar. Bitte neu laden.',
+  fr: 'La recherche est indisponible. Veuillez recharger la page.',
+  es: 'La búsqueda no está disponible. Recarga la página.',
+  it: 'La ricerca non è disponibile. Ricarica la pagina.',
+  'pt-br': 'A pesquisa não está disponível. Recarregue a página.',
+  'pt-pt': 'A pesquisa não está disponível. Recarregue a página.',
+}
 
 const placeholder = computed(() => PLACEHOLDERS[localeIndex.value] || 'Search docs...')
 const noResultsText = computed(() => NO_RESULTS[localeIndex.value] || 'No results found')
+const searchingText = computed(() => SEARCHING[localeIndex.value] || 'Searching…')
+const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is currently unavailable. Please reload the page.')
 </script>
 
 <template>
   <!-- 导航栏搜索按钮 -->
-  <div class="search-trigger" @click="openSearch" title="Search ( / or Ctrl/Cmd+K )">
+  <div class="search-trigger" @click="openSearch" @mouseenter="preloadSearch" title="Search ( / or Ctrl/Cmd+K )">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
       <circle cx="11" cy="11" r="6" />
       <path d="M21 21l-4.35-4.35" />
@@ -236,8 +248,15 @@ const noResultsText = computed(() => NO_RESULTS[localeIndex.value] || 'No result
             @click="closeSearch"
           >
             <span class="result-title">{{ result.title || result.path }}</span>
+            <span class="result-excerpt" v-html="result.excerpt"></span>
             <span class="result-path">{{ result.path }}</span>
           </a>
+        </div>
+        <div class="search-empty" v-else-if="loading">
+          {{ searchingText }}
+        </div>
+        <div class="search-empty" v-else-if="loadFailed">
+          {{ errorText }}
         </div>
         <div class="search-empty" v-else-if="query">
           {{ noResultsText }}
@@ -376,6 +395,24 @@ const noResultsText = computed(() => NO_RESULTS[localeIndex.value] || 'No result
   font-weight: 500;
   font-size: 14px;
   color: var(--vp-c-text-1);
+}
+
+.result-excerpt {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.result-excerpt :deep(mark) {
+  background: var(--vp-c-brand-soft);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 2px;
 }
 
 .result-path {

@@ -21,7 +21,6 @@ docs/
 │   └── ja/  ko/  de/  fr/  es/  it/                     # remaining 6 locales
 ├── .vitepress/
 │   ├── config.ts             # all locales: nav / sidebar / SEO (hreflang, JSON-LD)
-│   ├── search.data.ts        # client search index (title + body text)
 │   └── theme/                # custom theme (Layout, search, language switcher, footer…)
 └── public/                   # static assets (images, llms.txt, robots.txt)
 ```
@@ -30,15 +29,16 @@ docs/
 
 ```bash
 npm ci
-npm run docs:dev      # http://localhost:5173
+npm run docs:dev      # http://localhost:5173 (search index is built only by docs:build)
 ```
 
 ## Build & Checks
 
 ```bash
 npm run check:links   # verify all internal sidebar/body links resolve (runs in CI too)
-npm run docs:build    # production build to docs/.vitepress/dist
+npm run docs:build    # production build + Pagefind search index (docs/.vitepress/dist)
 npm run docs:preview  # preview production build
+npm run search:index  # rebuild Pagefind index only (normally run by docs:build)
 npm run gen:llms     # regenerate llms-full.txt (done automatically in CI)
 ```
 
@@ -58,6 +58,7 @@ See [Contributing Guide](https://wiki.juxitech.com/community/contributing) and [
 ## Tech Stack
 
 - [VitePress](https://vitepress.dev/) — Static site generator
+- [Pagefind](https://pagefind.app/) — on-demand static search (generated after `docs:build`)
 - [GitHub Pages](https://pages.github.com/) — Hosting
 - [GitHub Actions](https://github.com/features/actions) — CI/CD
 
