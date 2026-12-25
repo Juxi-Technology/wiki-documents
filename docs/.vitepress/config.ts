@@ -94,17 +94,8 @@ const globalHead = [
   // og:image 逐页注入(产品页=产品卡图,产品中心=旗舰图,其余=品牌 logo),见 transformHead
   ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
   ['meta', { name: 'robots', content: 'index, follow' }],
-  // 百度统计:默认占位 ID 时 no-op(不发请求);替换 JUXI_BAIDU_ID 为真实统计 ID 后生效
-  ['script', {}, `(function(){
-    if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') return;
-    var JUXI_BAIDU_ID = 'YOUR_BAIDU_ID';
-    if (JUXI_BAIDU_ID === 'YOUR_BAIDU_ID') return;
-    var _hmt = _hmt || [];
-    var hm = document.createElement('script');
-    hm.src = 'https://hm.baidu.com/hm.js?' + JUXI_BAIDU_ID;
-    var s = document.getElementsByTagName('script')[0];
-    s.parentNode.insertBefore(hm, s);
-  })();`],
+  // Page views: Cloudflare Web Analytics (enabled on the Pages project, auto-injected on deploy).
+  // Custom events: /api/track -> Pages Function -> Workers Analytics Engine (juxi_wiki_events).
 ]
 
 // ---- 简体中文 (root) ----

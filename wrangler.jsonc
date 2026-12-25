@@ -1,5 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "juxi-wiki",
-  "pages_build_output_dir": "docs/.vitepress/dist"
+  "pages_build_output_dir": "docs/.vitepress/dist",
+  "analytics_engine_datasets": [
+    { "binding": "ANALYTICS_ENGINE", "dataset": "juxi_wiki_events" }
+  ]
 }

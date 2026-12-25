@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onMounted } from 'vue'
+import { trackWikiEvent } from '../analytics'
 
 // 9 语文案(未命中语言回退英文)
 const T: Record<string, { title: string; subtitle: string; cta: string; home: string; tutorials: string; search: string; report: string }> = {
@@ -40,6 +41,10 @@ const t = computed(() => {
 })
 
 const base = computed(() => (match ? '/' + match[1] + '/' : '/'))
+
+onMounted(() => {
+  trackWikiEvent('wiki_404')
+})
 </script>
 
 <template>

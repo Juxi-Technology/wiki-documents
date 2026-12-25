@@ -1,5 +1,5 @@
 <script setup>
-import { computed } from 'vue'
+import { computed, onMounted, onUnmounted } from 'vue'
 import { useData } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import SearchModal from './components/SearchModal.vue'
@@ -10,6 +10,7 @@ import Breadcrumb from './components/Breadcrumb.vue'
 import NotFound404 from './components/NotFound404.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import NavLinks from './components/NavLinks.vue'
+import { installCtaTracking } from './analytics'
 
 const { Layout } = DefaultTheme
 const { page } = useData()
@@ -18,6 +19,14 @@ const { page } = useData()
 const showPurchase = computed(() => !page.value.relativePath.endsWith('index.md'))
 // 404 页不显示面包屑/购买,并整页替换为品牌 404
 const is404 = computed(() => page.value.isNotFound === true || /404/.test(page.value.relativePath))
+
+let stopCtaTracking
+onMounted(() => {
+  stopCtaTracking = installCtaTracking()
+})
+onUnmounted(() => {
+  stopCtaTracking?.()
+})
 </script>
 
 <template>

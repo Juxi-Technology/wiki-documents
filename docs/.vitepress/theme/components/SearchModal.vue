@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useData } from 'vitepress'
+import { trackWikiEvent } from '../analytics'
 
 const { site, localeIndex } = useData()
 const showModal = ref(false)
@@ -14,6 +15,7 @@ const loadFailed = ref(false)
 let pagefind = null
 let pagefindLoad = null
 let searchTimer = null
+let searchTrackTimer = null
 let searchSeq = 0
 
 // Pagefind is imported only when the search UI is used, so its index never enters the initial page JS.
@@ -64,6 +66,10 @@ async function runSearch(seq) {
       title: (result.meta?.title || result.url).replace(/\u200b/g, '').trim(),
       excerpt: result.excerpt || '',
     }))
+    clearTimeout(searchTrackTimer)
+    searchTrackTimer = setTimeout(() => {
+      if (seq === searchSeq && query.value.trim() === q && !loading.value) logSearch()
+    }, 900)
   } catch (error) {
     if (seq !== searchSeq) return
     console.warn('Pagefind search failed', error)
@@ -77,6 +83,7 @@ async function runSearch(seq) {
 watch(query, () => {
   selectedIndex.value = 0
   clearTimeout(searchTimer)
+  clearTimeout(searchTrackTimer)
   const seq = ++searchSeq
   if (!query.value.trim()) {
     results.value = []
@@ -92,6 +99,7 @@ watch(query, () => {
 
 function openSearch() {
   showModal.value = true
+  clearTimeout(searchTrackTimer)
   query.value = ''
   results.value = []
   loading.value = false
@@ -103,11 +111,24 @@ function openSearch() {
 
 function closeSearch() {
   showModal.value = false
+  clearTimeout(searchTrackTimer)
   query.value = ''
   results.value = []
   loading.value = false
   loadFailed.value = false
   selectedIndex.value = 0
+}
+
+function logSearch() {
+  const q = query.value.trim()
+  if (!q) return
+  clearTimeout(searchTrackTimer)
+  trackWikiEvent('wiki_search', q, results.value.length)
+}
+
+function onSearchResultClick() {
+  logSearch()
+  closeSearch()
 }
 
 function onKeyDown(e) {
@@ -120,6 +141,7 @@ function onKeyDown(e) {
     if (results.value.length) selectedIndex.value = Math.max(selectedIndex.value - 1, 0)
   } else if (e.key === 'Enter') {
     e.preventDefault()
+    logSearch()
     if (results.value[selectedIndex.value]) {
       window.location.href = results.value[selectedIndex.value].path
       closeSearch()
@@ -148,6 +170,7 @@ onMounted(() => {
 })
 onUnmounted(() => {
   clearTimeout(searchTimer)
+  clearTimeout(searchTrackTimer)
   document.removeEventListener('keydown', onGlobalKeydown)
 })
 
@@ -245,7 +268,7 @@ const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is c
             :key="result.id"
             :href="result.path"
             :class="['search-result', { selected: i === selectedIndex }]"
-            @click="closeSearch"
+            @click="onSearchResultClick"
           >
             <span class="result-title">{{ result.title || result.path }}</span>
             <span class="result-excerpt" v-html="result.excerpt"></span>
