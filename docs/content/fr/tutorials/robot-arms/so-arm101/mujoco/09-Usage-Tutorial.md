@@ -1,5 +1,6 @@
 ---
 title: "09 · Tutoriel d'utilisation complet (démarrage du bras → jeu de données → visionnage des vidéos → entraînement → déploiement)"
+description: "Parcours complet SO-ARM101 MuJoCo : téléopération, enregistrement de données, inspection, visionnage vidéo, entraînement et déploiement d'une politique en simulation."
 ---
 
 # 09 · Tutoriel d'utilisation complet (démarrage du bras → jeu de données → visionnage des vidéos → entraînement → déploiement)

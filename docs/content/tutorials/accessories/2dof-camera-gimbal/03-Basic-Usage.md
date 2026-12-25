@@ -1,5 +1,6 @@
 ---
 title: Basic Usage
+description: "Learn the 2-DOF camera gimbal basics: connect over serial, pan and tilt with the keyboard, center the gimbal, and run camera-only and gimbal-only examples."
 ---
 
 # Basic Usage

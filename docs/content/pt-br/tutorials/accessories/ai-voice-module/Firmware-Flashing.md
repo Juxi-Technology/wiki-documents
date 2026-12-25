@@ -1,6 +1,6 @@
 ---
 title: "Gravação do firmware do módulo"
-description: "Abra a pasta \"Ferramenta de gravação de firmware do chip de voz\" nos anexos e clique em ”PACKUPDATETOOL.exe“"
+description: "Abra a pasta “Ferramenta de gravação de firmware do chip de voz” nos anexos e clique em “PACKUPDATETOOL.exe”"
 ---
 
 # Gravação do firmware do módulo

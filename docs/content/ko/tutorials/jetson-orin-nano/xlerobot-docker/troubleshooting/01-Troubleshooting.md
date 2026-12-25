@@ -1,5 +1,6 @@
 ---
 title: 문제 해결 및 빠른 참조
+description: "Jetson Orin Nano에서 XLeRobot Docker 문제 해결: 시리얼 포트, 이미지 다운로드, Hugging Face 접속, GPU 오류, 캘리브레이션, CLI 오류, 빠른 참조."
 ---
 
 # 문제 해결 및 빠른 참조

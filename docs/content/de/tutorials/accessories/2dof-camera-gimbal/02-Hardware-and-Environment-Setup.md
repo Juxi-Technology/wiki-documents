@@ -1,5 +1,6 @@
 ---
 title: Hardware und Umgebung
+description: "2-DOF-Kamera-Gimbal aufbauen: SCS009-Servos montieren, CH343-Platine und Stromversorgung verkabeln, seriellen Treiber und Python-Pakete installieren, Diagnose ausführen."
 ---
 
 # Hardware und Umgebung

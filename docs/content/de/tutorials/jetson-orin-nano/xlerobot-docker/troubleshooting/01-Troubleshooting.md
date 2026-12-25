@@ -1,5 +1,6 @@
 ---
 title: Fehlerbehebung und Schnellreferenz
+description: "XLeRobot-Docker-Probleme auf Jetson Orin Nano beheben: serielle Schnittstellen, Image-Downloads, Hugging Face, GPU-Fehler, Kalibrierung, CLI-Fehler und Schnellreferenz."
 ---
 
 # Fehlerbehebung und Schnellreferenz

@@ -1,5 +1,6 @@
 ---
 title: "06 · Data Recording and Replay"
+description: "Record and replay SO-ARM101 demonstrations in MuJoCo or on the real arm: LeRobot dataset commands, episode controls, video capture, inspection and replay."
 ---
 
 # 06 · Data Recording and Replay

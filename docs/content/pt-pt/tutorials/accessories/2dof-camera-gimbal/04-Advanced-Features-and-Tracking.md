@@ -1,5 +1,6 @@
 ---
 title: Funcionalidades avançadas e rastreio
+description: "Configure o rastreio automático de cores, rostos e códigos QR no gimbal de câmara 2-DOF, use o mecanismo de bloqueio de alvos e afine os parâmetros de controlo."
 ---
 
 # Funcionalidades avançadas e rastreio

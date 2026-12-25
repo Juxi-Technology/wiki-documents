@@ -1,5 +1,6 @@
 ---
 title: XLeRobot-Befehle
+description: "Den kompletten XLeRobot auf dem Jetson Orin Nano betreiben: kalibrieren, mit der Tastenbelegung teleoperieren, Demos aufzeichnen, eine Policy trainieren und einsetzen."
 ---
 
 # XLeRobot-Befehle

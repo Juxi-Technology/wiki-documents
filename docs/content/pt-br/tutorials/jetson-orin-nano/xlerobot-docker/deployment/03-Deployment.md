@@ -1,5 +1,6 @@
 ---
 title: 03 · Implantação
+description: "Baixe a imagem Docker do XLeRobot para Jetson Orin Nano, inicie o contêiner com acesso à GPU e confira os requisitos da plataforma e as ferramentas incluídas."
 ---
 
 # 03 · Implantação

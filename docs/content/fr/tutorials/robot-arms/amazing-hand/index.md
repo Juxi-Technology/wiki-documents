@@ -1,3 +1,7 @@
+---
+description: "L'ancienne page d'index AmazingHand redirige vers la vue d'ensemble actuelle du tutoriel, qui renvoie aux guides matériel, contrôle web, suivi et FAQ des deux versions."
+---
+
 # Vue d'ensemble du tutoriel AmazingHand
 
 Ce tutoriel a été déplacé vers [Vue d'ensemble du tutoriel AmazingHand](./README.md).

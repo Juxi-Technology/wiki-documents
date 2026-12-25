@@ -1,3 +1,7 @@
+---
+description: "旧版 AmazingHand 索引页面已跳转至最新教程总览，内含 SCS0009 与 PWM 两个版本的硬件、网页控制、手势追踪及 FAQ 指南链接。"
+---
+
 # AmazingHand 灵巧手教程总览
 
 本教程已迁移至 [AmazingHand 灵巧手教程总览](./README.md).

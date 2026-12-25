@@ -1,6 +1,6 @@
 ---
 title: "04 · Teleoperazione da tastiera"
-description: "Usa la tastiera per muovere \"a impulsi\" i giunti e controllare manualmente il braccio reale o simulato: è il modo di controllo più rapido quando non hai il b…"
+description: "Usa la tastiera per muovere “a impulsi” i giunti e controllare manualmente il braccio reale o simulato: è il modo di controllo più rapido quando non hai il b…"
 ---
 
 # 04 · Teleoperazione da tastiera

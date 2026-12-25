@@ -1,5 +1,6 @@
 ---
 title: Risoluzione dei problemi e riferimento rapido
+description: "Problemi Docker di XLeRobot su Jetson AGX Orin: porte seriali, download dell'immagine, accesso a Hugging Face, errori GPU e della CLI, calibrazione e riferimento rapido."
 ---
 
 # Risoluzione dei problemi e riferimento rapido

@@ -1,5 +1,6 @@
 ---
 title: Uso básico
+description: "Uso básico del cardán de cámara 2-DOF: conéctalo por puerto serie, controla giro e inclinación con el teclado, céntralo y ejecuta ejemplos de solo cámara y solo cardán."
 ---
 
 # Uso básico

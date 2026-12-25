@@ -1,5 +1,6 @@
 ---
 title: 03 · 배포
+description: "Jetson Orin Nano용 XLeRobot Docker 이미지를 받아 GPU에 접근할 수 있도록 컨테이너를 시작하고, 플랫폼 요구 사항과 이미지에 포함된 도구를 확인합니다."
 ---
 
 # 03 · 배포

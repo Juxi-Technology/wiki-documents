@@ -1,5 +1,6 @@
 ---
 title: 01 · 概要
+description: "Jetson AGX Orin で XLeRobot を Docker で動かす概要。4 ステップ、対応ハードウェア、JetPack 7.2、最短でコンテナを起動するルートを解説します。"
 ---
 
 # 01 · 概要

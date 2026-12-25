@@ -1,5 +1,6 @@
 ---
 title: "06 · Enregistrement et relecture de données"
+description: "Enregistrez et rejouez des démonstrations SO-ARM101 dans MuJoCo ou sur le bras réel : commandes du jeu de données LeRobot, gestion d'épisodes, capture vidéo, inspection."
 ---
 
 # 06 · Enregistrement et relecture de données

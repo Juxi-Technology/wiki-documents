@@ -1,5 +1,6 @@
 ---
 title: Uso básico
+description: "Uso básico do gimbal de câmera 2-DOF: conecte pela serial, mova o gimbal na horizontal e na vertical pelo teclado, centralize-o e rode exemplos de câmera e de gimbal."
 ---
 
 # Uso básico

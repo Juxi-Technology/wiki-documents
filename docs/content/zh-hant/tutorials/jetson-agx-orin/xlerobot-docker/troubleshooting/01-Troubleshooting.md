@@ -1,5 +1,6 @@
 ---
 title: 常見問題與速查
+description: "排解 Jetson AGX Orin 上的 XLeRobot Docker 問題，涵蓋序列埠、映像拉取、Hugging Face 連線、GPU 錯誤、校準、CLI 錯誤，並附速查表。"
 ---
 
 # 常見問題與速查

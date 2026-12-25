@@ -1,5 +1,6 @@
 ---
 title: Guida rapida
+description: "Avvio rapido del gimbal camera 2-DOF: trova la camera e la porta seriale, installa le dipendenze, esegui gli esempi e prova le scorciatoie da tastiera del programma."
 ---
 
 # Guida rapida

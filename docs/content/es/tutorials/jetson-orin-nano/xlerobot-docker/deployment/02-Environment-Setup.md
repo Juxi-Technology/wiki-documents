@@ -1,5 +1,6 @@
 ---
 title: 02 · Preparación del entorno
+description: "Antes de iniciar el contenedor de XLeRobot en Jetson Orin Nano, configura Docker, espejos de China y Hugging Face, el cableado del robot y los permisos del puerto serie."
 ---
 
 # 02 · Preparación del entorno

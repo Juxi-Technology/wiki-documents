@@ -1,3 +1,7 @@
+---
+description: "Die frühere AmazingHand-Übersichtsseite führt zur aktuellen Tutorial-Übersicht und verlinkt für beide Versionen Anleitungen zu Hardware, Websteuerung, Tracking und FAQ."
+---
+
 # AmazingHand-Dexterhand-Tutorial – Übersicht
 
 Dieses Tutorial wurde verschoben nach [AmazingHand-Dexterhand-Tutorial – Übersicht](./README.md).

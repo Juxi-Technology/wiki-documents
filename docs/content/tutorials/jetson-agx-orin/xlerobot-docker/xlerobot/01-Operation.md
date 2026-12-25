@@ -1,5 +1,6 @@
 ---
 title: XLeRobot Operation
+description: "Run the whole XLeRobot on Jetson AGX Orin: calibrate, teleoperate with the keymap, record demos, train and deploy a policy from the example scripts."
 ---
 
 # XLeRobot Operation

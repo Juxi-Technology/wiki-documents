@@ -1,5 +1,6 @@
 ---
 title: Produktinformationen
+description: "LeKiwi im Überblick: quelloffener Mobilroboter mit Leader-Follower-Arm, 12-V-Feetech-Servos, Raspberry-Pi-Steuerung und Unterstützung für Imitationslernen mit LeRobot."
 ---
 
 # Produktinformationen

@@ -1,3 +1,7 @@
+---
+description: "Página de índice antiga do AmazingHand redirecionada à visão geral atual dos tutoriais, com links para hardware, controle web, rastreamento e FAQ das duas versões."
+---
+
 # Visão geral dos tutoriais da mão dexterosa AmazingHand
 
 Este tutorial foi movido para [Visão geral dos tutoriais da mão dexterosa AmazingHand](./README.md).

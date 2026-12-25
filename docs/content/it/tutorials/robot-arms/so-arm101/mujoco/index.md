@@ -1,5 +1,6 @@
 ---
 title: "SO-ARM101 × MuJoCo — Tutorial completo del flusso di lavoro (indice)"
+description: "Indice del flusso SO-ARM101 MuJoCo: ambiente, verifica del modello, calibrazione, teleoperazione, registrazione, riproduzione, addestramento e deployment in simulazione."
 ---
 
 # SO-ARM101 × MuJoCo — Tutorial completo del flusso di lavoro (indice)

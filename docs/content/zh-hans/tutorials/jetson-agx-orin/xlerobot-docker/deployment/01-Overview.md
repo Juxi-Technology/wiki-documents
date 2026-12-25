@@ -1,5 +1,6 @@
 ---
 title: 01 · 总览
+description: "Jetson AGX Orin 上的 XLeRobot Docker 工作流指南：四步流程、硬件支持、JetPack 7.2 要求，以及最快的容器启动路径。"
 ---
 
 # 01 · 总览

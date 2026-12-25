@@ -1,5 +1,6 @@
 ---
 title: Téléchargements de code
+description: "Téléchargez le firmware et les outils ESP32-NanoCam depuis le dépôt GitHub Juxi-Technology, dans les dossiers sources nanocam_vision, nanocam_xiaozhi et nanocam_espclaw."
 ---
 
 # Téléchargements de code

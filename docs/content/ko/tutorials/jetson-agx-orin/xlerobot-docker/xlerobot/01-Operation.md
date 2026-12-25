@@ -1,5 +1,6 @@
 ---
 title: XLeRobot 실행 명령
+description: "Jetson AGX Orin에서 XLeRobot 일체형을 실행하는 방법: 캘리브레이션, 키 매핑으로 원격 조작, 시연 데이터 수집, 예제 스크립트로 정책 학습과 배포."
 ---
 
 # XLeRobot 실행 명령

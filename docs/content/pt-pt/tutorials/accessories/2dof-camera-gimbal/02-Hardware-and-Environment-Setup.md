@@ -1,5 +1,6 @@
 ---
 title: Hardware e preparação do ambiente
+description: "Monte o gimbal de câmara 2-DOF: instale os servos SCS009, ligue a placa CH343 e a alimentação, instale as dependências da porta série e do Python e execute o diagnóstico."
 ---
 
 # Hardware e preparação do ambiente

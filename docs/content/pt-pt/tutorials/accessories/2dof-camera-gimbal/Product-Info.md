@@ -1,5 +1,6 @@
 ---
 title: Informações do produto
+description: "Gimbal de câmara 2-DOF: servos SCS009 de rotação e inclinação, placa CH343, estrutura do projeto, controlo por teclado e rastreio de cores, rostos e códigos QR."
 ---
 
 # Informações do produto

@@ -1,5 +1,6 @@
 ---
 title: 02 · 環境準備
+description: "Jetson Orin Nano で XLeRobot のコンテナ起動前に、Docker、中国向けミラー、Hugging Face ミラー、ロボットの配線、シリアルポートの権限を設定します。"
 ---
 
 # 02 · 環境準備

@@ -1,5 +1,6 @@
 ---
 title: XLeRobot 執行指令
+description: "在 Jetson Orin Nano 上操作 XLeRobot 整機：校準、依按鍵表遙操作、錄製示範，並透過範例程式訓練與部署策略。"
 ---
 
 # XLeRobot 執行指令

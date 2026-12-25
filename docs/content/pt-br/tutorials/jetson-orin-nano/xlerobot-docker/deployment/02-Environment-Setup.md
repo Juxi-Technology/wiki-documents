@@ -1,5 +1,6 @@
 ---
 title: 02 · Preparação do ambiente
+description: "Configure Docker, espelhos de imagem da China continental e do Hugging Face, fiação do robô e permissões seriais antes de subir o contêiner XLeRobot no Jetson Orin Nano."
 ---
 
 # 02 · Preparação do ambiente

@@ -1,5 +1,6 @@
 ---
 title: 03 · Bereitstellung
+description: "Das XLeRobot-Docker-Image für den Jetson AGX Orin abrufen, den Container mit GPU-Zugriff starten und die Plattformanforderungen sowie die enthaltenen Werkzeuge prüfen."
 ---
 
 # 03 · Bereitstellung

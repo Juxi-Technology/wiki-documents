@@ -1,5 +1,6 @@
 ---
 title: Hardware and Environment Setup
+description: "Assemble the 2-DOF camera gimbal: mount the SCS009 servos, wire the CH343 board and power, install serial and Python dependencies, then run diagnostics."
 ---
 
 # Hardware and Environment Setup

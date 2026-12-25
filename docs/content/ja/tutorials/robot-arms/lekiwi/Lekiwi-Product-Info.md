@@ -1,5 +1,6 @@
 ---
 title: 製品情報
+description: "LeKiwi の製品情報。オープンソースの移動ロボットで、リーダー・フォロワーアーム、12V Feetech サーボ、Raspberry Pi 制御、LeRobot の模倣学習に対応します。"
 ---
 
 # 製品情報

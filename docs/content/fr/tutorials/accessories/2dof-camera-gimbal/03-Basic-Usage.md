@@ -1,5 +1,6 @@
 ---
 title: Utilisation de base
+description: "Découvrez les bases du cardan caméra 2-DOF : connexion via le port série, rotations et inclinaison au clavier, recentrage et exemples caméra seule et cardan seul."
 ---
 
 # Utilisation de base

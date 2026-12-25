@@ -1,5 +1,6 @@
 ---
 title: Guia de início rápido
+description: "Início rápido do gimbal de câmera 2-DOF: encontre a câmera e a porta serial, instale as dependências, rode os exemplos e teste as teclas de atalho do programa completo."
 ---
 
 # Guia de início rápido

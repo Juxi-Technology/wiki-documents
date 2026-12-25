@@ -1,5 +1,6 @@
 ---
 title: 02 · Environment Setup
+description: "Set up Docker, China registry and Hugging Face mirrors, robot wiring and serial permissions before starting the XLeRobot container on Jetson Orin Nano."
 ---
 
 # 02 · Environment Setup

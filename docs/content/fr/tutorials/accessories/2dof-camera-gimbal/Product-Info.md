@@ -1,5 +1,6 @@
 ---
 title: Informations produit
+description: "Cardan caméra 2-DOF : servos SCS009 de rotation et d'inclinaison, carte CH343, structure du projet, contrôle au clavier et suivi de couleur, de visage et de QR code."
 ---
 
 # Informations produit

@@ -1,5 +1,6 @@
 ---
 title: 原版 LeRobot の実行コマンド
+description: "AGX Orin の単腕 SO-101 / SO-100・LeKiwi 用 LeRobot CLI。サーボ ID、キャリブレーション、遠隔操作、録画・再生、学習、デプロイを解説します。"
 ---
 
 # 原版 LeRobot の実行コマンド

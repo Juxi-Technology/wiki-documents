@@ -1,5 +1,6 @@
 ---
 title: Utilização básica
+description: "Aprenda a usar o gimbal de câmara 2-DOF: ligue-o por porta série, controle rotação e inclinação pelo teclado, recentre-o e execute os exemplos só de câmara e de gimbal."
 ---
 
 # Utilização básica

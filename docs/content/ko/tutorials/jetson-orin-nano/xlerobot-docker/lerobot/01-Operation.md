@@ -1,5 +1,6 @@
 ---
 title: 원본 LeRobot 실행 명령
+description: "Jetson Orin Nano에서 단일 SO-101·SO-100 암 또는 LeKiwi를 조작하는 LeRobot CLI: 서보 ID 설정, 캘리브레이션, 원격 조작, 녹화, 재생, 학습, 배포."
 ---
 
 # 원본 LeRobot 실행 명령

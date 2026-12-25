@@ -1,5 +1,6 @@
 ---
 title: 01 · Overview
+description: "Plan the XLeRobot Docker workflow on Jetson Orin Nano: the four steps, hardware support, JetPack 7.2 and the quickest path to a running container."
 ---
 
 # 01 · Overview

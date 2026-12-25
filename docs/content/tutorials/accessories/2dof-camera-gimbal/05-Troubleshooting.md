@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+description: "Troubleshoot the 2-DOF camera gimbal: fix servo, serial and camera errors, tracking jitter, and use the diagnostic tool plus reset and recalibration steps."
 ---
 
 # Troubleshooting

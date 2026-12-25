@@ -1,5 +1,6 @@
 ---
 title: Comandos de XLeRobot
+description: "Usa el XLeRobot completo en Jetson Orin Nano: calibra, teleopera con el mapa de teclas, graba demostraciones, entrena y despliega una política con los scripts de ejemplo."
 ---
 
 # Comandos de XLeRobot

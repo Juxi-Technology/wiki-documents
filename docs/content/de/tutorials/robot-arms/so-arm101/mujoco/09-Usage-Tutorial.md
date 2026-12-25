@@ -1,5 +1,6 @@
 ---
 title: "09 · Vollständiges Nutzungstutorial (Arm starten → Dataset → Videos ansehen → Training → Deployment)"
+description: "Den kompletten SO-ARM101-MuJoCo-Workflow durchlaufen: Teleoperation, Dataset-Aufzeichnung, Inspektion, Videos ansehen, Training und Policy-Deployment in der Simulation."
 ---
 
 # 09 · Vollständiges Nutzungstutorial (Arm starten → Dataset → Videos ansehen → Training → Deployment)

@@ -1,5 +1,6 @@
 ---
 title: 01 · 總覽
+description: "規劃 Jetson Orin Nano 上的 XLeRobot Docker 工作流程：四個步驟、硬體支援、JetPack 7.2，以及最快啟動容器的路徑。"
 ---
 
 # 01 · 總覽

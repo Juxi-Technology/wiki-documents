@@ -1,5 +1,6 @@
 ---
 title: Product Information
+description: "LeKiwi overview: an open-source mobile robot with a leader-follower arm, 12V Feetech servos, Raspberry Pi control and LeRobot imitation-learning support."
 ---
 
 # Product Information

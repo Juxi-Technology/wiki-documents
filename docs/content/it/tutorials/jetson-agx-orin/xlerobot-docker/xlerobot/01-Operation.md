@@ -1,5 +1,6 @@
 ---
 title: Comandi XLeRobot
+description: "Esegui l'intero XLeRobot su Jetson AGX Orin: calibra, teleopera con la mappatura dei tasti, registra dimostrazioni, addestra e distribuisci una policy con gli esempi."
 ---
 
 # Comandi XLeRobot

@@ -1,5 +1,6 @@
 ---
 title: Commandes LeRobot d'origine
+description: "CLI LeRobot sur Jetson Orin Nano pour un bras SO-101/SO-100 ou un LeKiwi : ID des servos, calibration, téléopération, enregistrement, rejeu, entraînement et déploiement."
 ---
 
 # Commandes LeRobot d'origine

@@ -1,3 +1,7 @@
+---
+description: "구 AmazingHand 인덱스 페이지가 SCS0009·PWM 두 버전의 하드웨어, 웹 제어, 추적, FAQ 안내로 연결되는 최신 튜토리얼 개요로 이동합니다."
+---
+
 # AmazingHand 로봇 손 튜토리얼 개요
 
 이 튜토리얼은 다음으로 이동했습니다: [AmazingHand 로봇 손 튜토리얼 개요](./README.md).

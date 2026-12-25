@@ -1,5 +1,6 @@
 ---
 title: "SO-ARM101 × MuJoCo – Tutorial für den kompletten Workflow (Index)"
+description: "Index zum SO-ARM101-MuJoCo-Workflow: Umgebung einrichten, Modell prüfen, kalibrieren, teleoperieren, aufzeichnen, wiedergeben, trainieren und in der Simulation einsetzen."
 ---
 
 # SO-ARM101 × MuJoCo – Tutorial für den kompletten Workflow (Index)

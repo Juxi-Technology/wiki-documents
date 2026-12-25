@@ -1,5 +1,6 @@
 ---
 title: Schnellstart
+description: "2-DOF-Kamera-Gimbal-Schnellstart: Kamera und seriellen Port finden, Abhängigkeiten installieren, Beispielprogramme ausführen und Tastenkürzel des Hauptprogramms testen."
 ---
 
 # Schnellstart

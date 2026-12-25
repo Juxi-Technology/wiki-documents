@@ -1,5 +1,6 @@
 ---
 title: Commandes XLeRobot
+description: "Calibrez, téléopérez au clavier, enregistrez des démonstrations, entraînez et déployez une politique via les scripts d'exemple de l'XLeRobot complet sur Jetson AGX Orin."
 ---
 
 # Commandes XLeRobot

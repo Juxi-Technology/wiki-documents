@@ -1,5 +1,6 @@
 ---
 title: トラブルシューティングと早見表
+description: "AGX Orin の XLeRobot Docker で困ったら。シリアルポート、イメージ取得、Hugging Face、GPU・CLI エラー、キャリブレーションを早見表にまとめました。"
 ---
 
 # トラブルシューティングと早見表

@@ -1,5 +1,6 @@
 ---
 title: Code Downloads
+description: "Download di firmware e strumenti per ESP32-NanoCam: le directory dei sorgenti nanocam_vision, nanocam_xiaozhi e nanocam_espclaw nel repository GitHub di Juxi-Technology."
 ---
 
 # Code Downloads

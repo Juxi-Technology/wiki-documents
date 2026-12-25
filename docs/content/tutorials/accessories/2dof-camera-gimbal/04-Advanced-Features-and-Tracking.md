@@ -1,5 +1,6 @@
 ---
 title: Advanced Features and Tracking
+description: "Configure automatic color, face and QR code tracking on the 2-DOF camera gimbal, use the target lock mechanism and tune the tracking control parameters."
 ---
 
 # Advanced Features and Tracking

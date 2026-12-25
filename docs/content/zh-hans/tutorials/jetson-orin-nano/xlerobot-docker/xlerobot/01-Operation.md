@@ -1,5 +1,6 @@
 ---
 title: XLeRobot 运行指令
+description: "在 Jetson Orin Nano 上运行 XLeRobot 整机：用示例脚本完成校准、按按键映射遥操作、采集示教数据、训练并部署策略。"
 ---
 
 # XLeRobot 运行指令

@@ -1,5 +1,6 @@
 ---
 title: 02 · Preparazione dell'ambiente
+description: "Prepara Docker, i mirror per la Cina continentale e Hugging Face, il cablaggio del robot e le autorizzazioni seriali prima di avviare XLeRobot su Jetson Orin Nano."
 ---
 
 # 02 · Preparazione dell'ambiente

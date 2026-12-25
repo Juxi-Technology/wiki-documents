@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting and Quick Reference
+description: "Fix XLeRobot Docker problems on Jetson AGX Orin: serial ports, image pulls, Hugging Face access, GPU errors, calibration, CLI errors and quick reference."
 ---
 
 # Troubleshooting and Quick Reference

@@ -1,5 +1,6 @@
 ---
 title: "SO-ARM101 × MuJoCo Full Workflow Tutorial (Index)"
+description: "SO-ARM101 MuJoCo workflow index: environment setup, model checks, calibration, teleoperation, data recording, replay, training and simulation deployment."
 ---
 
 # SO-ARM101 × MuJoCo Full Workflow Tutorial (Index)

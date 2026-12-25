@@ -1,5 +1,6 @@
 ---
 title: 01 · Resumen
+description: "Planifica el flujo de Docker de XLeRobot en Jetson AGX Orin: los cuatro pasos, compatibilidad de hardware, JetPack 7.2 y el camino más corto para iniciar el contenedor."
 ---
 
 # 01 · Resumen

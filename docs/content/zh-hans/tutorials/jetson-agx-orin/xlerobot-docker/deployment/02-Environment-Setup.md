@@ -1,5 +1,6 @@
 ---
 title: 02 · 环境准备
+description: "在 Jetson AGX Orin 上启动 XLeRobot 容器前，装好 Docker，配置国内镜像源和 Hugging Face 镜像，完成机器人接线与串口权限设置。"
 ---
 
 # 02 · 环境准备

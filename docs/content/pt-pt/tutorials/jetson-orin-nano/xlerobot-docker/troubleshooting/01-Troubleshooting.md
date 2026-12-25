@@ -1,5 +1,6 @@
 ---
 title: Resolução de problemas e referência rápida
+description: "Resolva problemas do XLeRobot com Docker no Jetson Orin Nano: portas série, descarregamento de imagens, Hugging Face, erros de GPU, calibração, CLI e referência rápida."
 ---
 
 # Resolução de problemas e referência rápida

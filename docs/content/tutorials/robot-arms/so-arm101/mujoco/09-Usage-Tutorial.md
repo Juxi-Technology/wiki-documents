@@ -1,5 +1,6 @@
 ---
 title: "09 · Complete Usage Tutorial (Arm Bring-Up → Dataset → Watching Videos → Training → Deployment)"
+description: "Walk through the full SO-ARM101 MuJoCo pipeline: teleoperation, dataset recording, inspection, video review, training and deploying a policy in simulation."
 ---
 
 # 09 · Complete Usage Tutorial (Arm Bring-Up → Dataset → Watching Videos → Training → Deployment)

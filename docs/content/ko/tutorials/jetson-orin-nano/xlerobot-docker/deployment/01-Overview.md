@@ -1,5 +1,6 @@
 ---
 title: 01 · 개요
+description: "Jetson Orin Nano에서 XLeRobot Docker 워크플로를 살펴봅니다: 4단계 흐름, 하드웨어 지원, JetPack 7.2, 컨테이너를 가장 빠르게 실행하는 경로."
 ---
 
 # 01 · 개요

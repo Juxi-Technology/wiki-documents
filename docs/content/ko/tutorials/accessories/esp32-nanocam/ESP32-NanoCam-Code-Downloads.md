@@ -1,5 +1,6 @@
 ---
 title: 코드 압축 파일
+description: "ESP32-NanoCam 펌웨어·도구: Juxi-Technology GitHub 저장소에서 nanocam_vision·nanocam_xiaozhi·nanocam_espclaw 소스 폴더를 받습니다."
 ---
 
 # 코드 압축 파일

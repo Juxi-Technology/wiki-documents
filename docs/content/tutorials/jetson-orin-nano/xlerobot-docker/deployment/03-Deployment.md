@@ -1,5 +1,6 @@
 ---
 title: 03 · Deployment
+description: "Pull the XLeRobot Docker image for Jetson Orin Nano, start the container with GPU access, and check the platform requirements and included tools."
 ---
 
 # 03 · Deployment

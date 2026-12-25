@@ -1,5 +1,6 @@
 ---
 title: 02 · 環境準備
+description: "在 Jetson Orin Nano 上啟動 XLeRobot 容器前，先設定 Docker、中國大陸鏡像及 Hugging Face 鏡像，並完成機器人接線與序列埠權限設定。"
 ---
 
 # 02 · 環境準備

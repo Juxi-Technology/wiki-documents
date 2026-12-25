@@ -1,5 +1,6 @@
 ---
 title: 03 · Distribuzione
+description: "Scarica l'immagine Docker di XLeRobot per Jetson AGX Orin, avvia il container con accesso alla GPU e verifica i requisiti della piattaforma e gli strumenti inclusi."
 ---
 
 # 03 · Distribuzione

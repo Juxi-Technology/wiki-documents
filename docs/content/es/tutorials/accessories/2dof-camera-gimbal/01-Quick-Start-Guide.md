@@ -1,5 +1,6 @@
 ---
 title: Guía de inicio rápido
+description: "Inicio rápido del cardán de cámara 2-DOF: busca la cámara y el puerto serie, instala dependencias, ejecuta ejemplos y prueba los atajos de teclado del programa completo."
 ---
 
 # Guía de inicio rápido

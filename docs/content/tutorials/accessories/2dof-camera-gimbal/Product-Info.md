@@ -1,5 +1,6 @@
 ---
 title: Product Info
+description: "2-DOF camera gimbal specs: SCS009 pan and tilt servos, CH343 driver board, project structure, keyboard control and color, face and QR code tracking."
 ---
 
 # Product Info

@@ -1,5 +1,6 @@
 ---
 title: Comandos de LeRobot original
+description: "Usa la CLI de LeRobot en Jetson AGX Orin con un solo brazo SO-101 o SO-100, o LeKiwi: asigna ID a los servos, calibra, teleopera, graba, reproduce, entrena y despliega."
 ---
 
 # Comandos de LeRobot original

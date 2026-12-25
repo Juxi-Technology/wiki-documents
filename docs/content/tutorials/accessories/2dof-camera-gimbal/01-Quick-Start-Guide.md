@@ -1,5 +1,6 @@
 ---
 title: Quick Start Guide
+description: "2-DOF camera gimbal quick start: find the camera and serial port, install dependencies, run the example scripts, then try full-program keyboard shortcuts."
 ---
 
 # Quick Start Guide

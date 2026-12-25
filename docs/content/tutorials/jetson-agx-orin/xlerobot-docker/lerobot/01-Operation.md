@@ -1,5 +1,6 @@
 ---
 title: Original LeRobot Operation
+description: "LeRobot CLI on Jetson AGX Orin for a single SO-101 or SO-100 arm or LeKiwi: set servo IDs, calibrate, teleoperate, record, replay, train and deploy."
 ---
 
 # Original LeRobot Operation

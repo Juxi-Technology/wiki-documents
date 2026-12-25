@@ -1,5 +1,6 @@
 ---
 title: Dépannage
+description: "Corrigez les erreurs de servo, de port série et de caméra du cardan 2-DOF et les tremblements du suivi ; lancez le diagnostic, réinitialisez les réglages et recalibrez."
 ---
 
 # Dépannage

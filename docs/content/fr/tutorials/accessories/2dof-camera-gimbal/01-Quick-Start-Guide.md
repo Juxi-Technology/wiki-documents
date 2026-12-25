@@ -1,5 +1,6 @@
 ---
 title: Guide de démarrage rapide
+description: "Prise en main du cardan caméra 2-DOF : trouvez la caméra et le port série, installez les dépendances, lancez les exemples et testez les raccourcis clavier du programme."
 ---
 
 # Guide de démarrage rapide

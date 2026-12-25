@@ -1,6 +1,6 @@
 ---
 title: "04 · Teleoperación por teclado"
-description: "Controla manualmente con el teclado el brazo real o simulado \"moviendo\" sus articulaciones: es la forma de control más rápida cuando no se dispone del brazo …"
+description: "Controla manualmente con el teclado el brazo real o simulado “moviendo” sus articulaciones: es la forma de control más rápida cuando no se dispone del brazo …"
 ---
 
 # 04 · Teleoperación por teclado

@@ -1,5 +1,6 @@
 ---
 title: 01 · Panoramica
+description: "Pianifica il flusso di lavoro Docker di XLeRobot su Jetson AGX Orin: i quattro passi, il supporto hardware, JetPack 7.2 e il percorso più breve per avviare il container."
 ---
 
 # 01 · Panoramica

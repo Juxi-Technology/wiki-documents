@@ -1,5 +1,6 @@
 ---
 title: 03 · Implementação
+description: "Descarregue a imagem Docker do XLeRobot para o Jetson AGX Orin, inicie o contentor com acesso à GPU e verifique os requisitos da plataforma e as ferramentas incluídas."
 ---
 
 # 03 · Implementação

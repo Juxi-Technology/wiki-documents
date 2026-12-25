@@ -1,6 +1,6 @@
 ---
 title: "06 · Host ohne Monitor (Capture-Card + OBS)"
-description: "Einem „Monitor-losen Entwicklungsboard / Mainboard\" eine Tastatur und Maus geben — ohne einen eigenen Monitor bereitzustellen: Das Bild läuft über eine Captu…"
+description: "Einem „Monitor-losen Entwicklungsboard / Mainboard“ eine Tastatur und Maus geben — ohne einen eigenen Monitor bereitzustellen: Das Bild läuft über eine Captu…"
 ---
 
 # 06 · Host ohne Monitor (Capture-Card + OBS)

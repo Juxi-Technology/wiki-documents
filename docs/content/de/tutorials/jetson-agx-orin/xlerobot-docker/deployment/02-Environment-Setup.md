@@ -1,5 +1,6 @@
 ---
 title: 02 · Umgebung einrichten
+description: "Docker, Registry- und Hugging-Face-Mirror für Festlandchina, Verkabelung und serielle Zugriffsrechte einrichten, bevor der Container auf dem Jetson AGX Orin startet."
 ---
 
 # 02 · Umgebung einrichten

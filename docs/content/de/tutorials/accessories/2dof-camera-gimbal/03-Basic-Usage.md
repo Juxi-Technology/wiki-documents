@@ -1,5 +1,6 @@
 ---
 title: Grundlegende Nutzung
+description: "Grundlagen des 2-DOF-Kamera-Gimbals: seriell verbinden, per Tastatur schwenken und neigen, in die Mittelstellung bringen und die Kamera- sowie Gimbal-Beispiele ausführen."
 ---
 
 # Grundlegende Nutzung

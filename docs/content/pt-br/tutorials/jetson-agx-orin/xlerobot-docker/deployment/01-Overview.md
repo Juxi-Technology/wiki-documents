@@ -1,5 +1,6 @@
 ---
 title: 01 · Visão geral
+description: "Planeje o fluxo de trabalho do XLeRobot com Docker no Jetson AGX Orin: as quatro etapas, suporte de hardware, JetPack 7.2 e o caminho mais curto para rodar o contêiner."
 ---
 
 # 01 · Visão geral

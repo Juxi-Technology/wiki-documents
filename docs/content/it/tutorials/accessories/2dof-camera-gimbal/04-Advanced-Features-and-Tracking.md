@@ -1,5 +1,6 @@
 ---
 title: Funzioni avanzate e tracking
+description: "Configura il tracking automatico di colore, volto e QR code sul gimbal camera 2-DOF, usa il meccanismo di blocco del target e regola i parametri di controllo."
 ---
 
 # Funzioni avanzate e tracking

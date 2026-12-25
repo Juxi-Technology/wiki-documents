@@ -1,5 +1,6 @@
 ---
 title: Informazioni sul prodotto
+description: "Specifiche del gimbal camera 2-DOF: servo SCS009 di pan e tilt, scheda driver CH343, struttura del progetto, controllo da tastiera e tracking di colore, volto e QR code."
 ---
 
 # Informazioni sul prodotto

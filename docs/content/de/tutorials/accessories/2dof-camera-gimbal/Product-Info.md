@@ -1,5 +1,6 @@
 ---
 title: Produktinformationen
+description: "Technische Daten des 2-DOF-Kamera-Gimbals: SCS009-Servos für Schwenk/Neigung, CH343-Platine, Projektstruktur, Tastatursteuerung, Farb-, Gesichts- und QR-Code-Tracking."
 ---
 
 # Produktinformationen

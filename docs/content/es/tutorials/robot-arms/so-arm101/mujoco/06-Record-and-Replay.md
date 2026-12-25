@@ -1,5 +1,6 @@
 ---
 title: "06 · Grabación y reproducción de datos"
+description: "Graba y reproduce demostraciones de SO-ARM101 en MuJoCo o en el brazo real: comandos para datasets de LeRobot, control de episodios, captura de vídeo e inspección."
 ---
 
 # 06 · Grabación y reproducción de datos

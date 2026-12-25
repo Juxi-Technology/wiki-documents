@@ -36,6 +36,7 @@ npm run docs:dev      # http://localhost:5173 (search index is built only by doc
 
 ```bash
 npm run check:links   # verify all internal sidebar/body links resolve
+npm run check:descriptions  # verify every content page has a non-empty description
 npm run docs:build    # production build + Pagefind search index (docs/.vitepress/dist)
 npm run docs:preview  # preview production build
 npm run search:index  # rebuild Pagefind index only (normally run by docs:build)

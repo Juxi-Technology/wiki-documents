@@ -1,5 +1,6 @@
 ---
 title: Dépannage et aide-mémoire
+description: "Dépannez XLeRobot sous Docker sur Jetson Orin Nano : ports série, téléchargement des images, accès à Hugging Face, erreurs GPU, calibration, erreurs CLI et aide-mémoire."
 ---
 
 # Dépannage et aide-mémoire

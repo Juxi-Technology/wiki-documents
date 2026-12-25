@@ -1,6 +1,6 @@
 ---
 title: "Module Firmware Flashing"
-description: "Open the \"Voice Chip Firmware Flashing Tool\" folder in the attachments and click ”PACKUPDATETOOL.exe“"
+description: "Open the “Voice Chip Firmware Flashing Tool” folder in the attachments and click “PACKUPDATETOOL.exe”"
 ---
 
 # Module Firmware Flashing

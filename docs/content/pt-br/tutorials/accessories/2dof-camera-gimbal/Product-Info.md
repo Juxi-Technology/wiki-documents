@@ -1,5 +1,6 @@
 ---
 title: Informações do produto
+description: "Ficha técnica do gimbal de câmera 2-DOF: servos SCS009 de rotação e inclinação, placa CH343, estrutura do projeto, controle por teclado e rastreamento de cor, rosto e QR code."
 ---
 
 # Informações do produto

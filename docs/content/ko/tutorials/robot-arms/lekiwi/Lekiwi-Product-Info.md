@@ -1,5 +1,6 @@
 ---
 title: 제품 정보
+description: "LeKiwi 개요: 리더-팔로워 암과 12V Feetech 서보를 갖추고 Raspberry Pi로 제어하며, LeRobot 모방 학습을 지원하는 오픈소스 이동 로봇입니다."
 ---
 
 # 제품 정보

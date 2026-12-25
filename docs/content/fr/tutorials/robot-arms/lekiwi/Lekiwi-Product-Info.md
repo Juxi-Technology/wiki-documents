@@ -1,5 +1,6 @@
 ---
 title: Informations produit
+description: "Découvrez LeKiwi : robot mobile open source à bras meneur-suiveur, servos Feetech 12 V, piloté par Raspberry Pi et compatible avec l'apprentissage par imitation LeRobot."
 ---
 
 # Informations produit

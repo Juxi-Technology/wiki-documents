@@ -1,5 +1,6 @@
 ---
 title: 01 · Visão geral
+description: "Planeie o fluxo de trabalho do XLeRobot com Docker no Jetson Orin Nano: quatro etapas, suporte de hardware, JetPack 7.2 e o caminho mais curto até um contentor funcional."
 ---
 
 # 01 · Visão geral

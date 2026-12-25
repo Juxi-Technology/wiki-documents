@@ -1,5 +1,6 @@
 ---
 title: "SO-ARM101 × MuJoCo 全流程教學（索引）"
+description: "SO-ARM101 MuJoCo 工作流程索引：環境設定、模型檢查、校準、遙操作、資料錄製、回放、訓練與模擬部署。"
 ---
 
 # SO-ARM101 × MuJoCo 全流程教學（索引）

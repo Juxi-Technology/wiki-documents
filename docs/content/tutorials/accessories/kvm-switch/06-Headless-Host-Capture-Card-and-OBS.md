@@ -1,6 +1,6 @@
 ---
 title: "06 · Headless Host (Capture Card + OBS)"
-description: "Give a \"monitor-less dev board / motherboard\" a keyboard and mouse — no need to provide it with its own monitor: video goes through a capture card into your …"
+description: "Give a “monitor-less dev board / motherboard” a keyboard and mouse — no need to provide it with its own monitor: video goes through a capture card into your …"
 ---
 
 # 06 · Headless Host (Capture Card + OBS)

@@ -1,5 +1,6 @@
 ---
 title: "Tutorial completo SO-ARM101 × MuJoCo (índice)"
+description: "Índice do SO-ARM101 no MuJoCo: preparação do ambiente, verificação do modelo, calibração, teleoperação, gravação e reprodução de dados, treinamento e implantação na simulação."
 ---
 
 # Tutorial completo SO-ARM101 × MuJoCo (índice)

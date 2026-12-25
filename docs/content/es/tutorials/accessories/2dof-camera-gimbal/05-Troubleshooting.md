@@ -1,5 +1,6 @@
 ---
 title: Solución de problemas
+description: "Resuelve problemas del cardán de cámara 2-DOF: fallos de servo, puerto serie y cámara, vibración al seguir, herramienta de diagnóstico, restablecimiento y recalibración."
 ---
 
 # Solución de problemas

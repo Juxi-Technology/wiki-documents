@@ -1,5 +1,6 @@
 ---
 title: 03 · 部署
+description: "拉取 Jetson AGX Orin 的 XLeRobot Docker 镜像，以 GPU 访问方式启动容器，并查看平台要求与镜像包含的工具。"
 ---
 
 # 03 · 部署

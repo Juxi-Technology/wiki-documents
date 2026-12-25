@@ -1,5 +1,6 @@
 ---
 title: Fehlerbehebung
+description: "2-DOF-Kamera-Gimbal: Servo-, Schnittstellen- und Kamerafehler sowie Tracking-Zittern beheben, das Diagnosewerkzeug nutzen, Einstellungen zurücksetzen und neu kalibrieren."
 ---
 
 # Fehlerbehebung

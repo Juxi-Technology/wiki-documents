@@ -1,5 +1,6 @@
 ---
 title: Matériel et préparation de l'environnement
+description: "Montez le cardan caméra 2-DOF : fixez les servos SCS009, câblez la carte CH343 et l'alimentation, installez les dépendances série et Python, puis lancez le diagnostic."
 ---
 
 # Matériel et préparation de l'environnement

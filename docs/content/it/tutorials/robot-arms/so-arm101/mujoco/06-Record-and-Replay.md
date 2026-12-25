@@ -1,5 +1,6 @@
 ---
 title: "06 · Registrazione e riproduzione dei dati"
+description: "Registra e riproduci dimostrazioni SO-ARM101 in MuJoCo o sul braccio reale: comandi per dataset LeRobot, controllo episodi, acquisizione video, ispezione e riproduzione."
 ---
 
 # 06 · Registrazione e riproduzione dei dati

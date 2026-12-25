@@ -1,5 +1,6 @@
 ---
 title: "06 · Datenaufzeichnung und -wiedergabe"
+description: "SO-ARM101-Demonstrationen in MuJoCo oder am realen Arm aufzeichnen und wiedergeben: LeRobot-Dataset-Befehle, Episodensteuerung, Videoaufnahme, Inspektion und Wiedergabe."
 ---
 
 # 06 · Datenaufzeichnung und -wiedergabe

@@ -1,5 +1,6 @@
 ---
 title: "09 · Tutorial de uso completo (arrancar el brazo → dataset → ver vídeos → entrenar → desplegar)"
+description: "Recorre todo el flujo de SO-ARM101 en MuJoCo: teleoperación, grabación de datos, inspección, revisión de vídeos, entrenamiento y despliegue de una política en simulación."
 ---
 
 # 09 · Tutorial de uso completo (arrancar el brazo → dataset → ver vídeos → entrenar → desplegar)

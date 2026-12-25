@@ -1,5 +1,6 @@
 ---
 title: XLeRobot の実行コマンド
+description: "Jetson AGX Orin で XLeRobot を動かす実行ガイド。キャリブレーション、キーマップによる遠隔操作、デモ収集、学習、ポリシーのデプロイをサンプルスクリプトで解説します。"
 ---
 
 # XLeRobot の実行コマンド

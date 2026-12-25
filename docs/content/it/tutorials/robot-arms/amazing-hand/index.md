@@ -1,3 +1,7 @@
+---
+description: "Vecchia pagina indice di AmazingHand, reindirizzata alla panoramica dei tutorial, con link a guide hardware, controllo web, tracciamento e FAQ per entrambe le versioni."
+---
+
 # Panoramica del tutorial della mano robotica AmazingHand
 
 Questo tutorial è stato spostato in [Panoramica del tutorial della mano robotica AmazingHand](./README.md).

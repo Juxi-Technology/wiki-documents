@@ -1,5 +1,6 @@
 ---
 title: Información del producto
+description: "Ficha técnica del cardán de cámara 2-DOF: servos SCS009 de giro e inclinación, placa CH343, estructura, control por teclado y seguimiento de color, rostros y códigos QR."
 ---
 
 # Información del producto

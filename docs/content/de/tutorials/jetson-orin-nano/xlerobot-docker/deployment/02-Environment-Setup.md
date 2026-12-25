@@ -1,5 +1,6 @@
 ---
 title: 02 · Umgebung einrichten
+description: "Docker, Registry- und Hugging-Face-Mirror für Festlandchina, Verkabelung und serielle Zugriffsrechte einrichten, bevor der Container auf dem Jetson Orin Nano startet."
 ---
 
 # 02 · Umgebung einrichten

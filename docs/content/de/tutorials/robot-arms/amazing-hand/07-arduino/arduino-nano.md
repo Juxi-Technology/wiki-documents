@@ -1,6 +1,6 @@
 ---
 title: "Arduino Nano – Anleitung"
-description: "Das AmazingHand-„02-Demoprogramm" mit Arduino Nano (328P) und Servo-Treiberplatine ausführen: Verkabelung, Bibliotheksinstallation, Kompilieren/Hochladen und Ergebnis."
+description: "Das AmazingHand-„02-Demoprogramm“ mit Arduino Nano (328P) und Servo-Treiberplatine ausführen: Verkabelung, Bibliotheksinstallation, Kompilieren/Hochladen und Ergebnis."
 version: scs0009
 ---
 

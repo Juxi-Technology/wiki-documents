@@ -1,5 +1,6 @@
 ---
 title: Erweiterte Funktionen und Tracking
+description: "Automatisches Farb-, Gesichts- und QR-Code-Tracking am 2-DOF-Kamera-Gimbal konfigurieren, die Zielverriegelung nutzen und die Tracking-Parameter abstimmen."
 ---
 
 # Erweiterte Funktionen und Tracking

@@ -1,6 +1,6 @@
 ---
 title: "Arduino Nano Tutorial"
-description: "Run the AmazingHand \"02 演示程序\" with an Arduino Nano (328P) and a servo driver board: wiring, library installation, compiling/uploading and the result."
+description: "Run the AmazingHand “02 演示程序” with an Arduino Nano (328P) and a servo driver board: wiring, library installation, compiling/uploading and the result."
 version: scs0009
 ---
 

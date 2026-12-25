@@ -1,5 +1,6 @@
 ---
 title: 代码压缩包
+description: "ESP32-NanoCam 源码下载：通过 GitHub 链接获取 nanocam_vision、nanocam_xiaozhi 和 nanocam_espclaw 三个源码目录。"
 ---
 
 # 代码压缩包

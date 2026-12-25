@@ -1,3 +1,7 @@
+---
+description: "Índice antigo do AmazingHand, agora redirecionado para a visão geral dos tutoriais, com ligações para guias de hardware, controlo web, seguimento e FAQ das duas versões."
+---
+
 # Visão geral dos tutoriais AmazingHand
 
 Este tutorial foi movido para [Visão geral dos tutoriais AmazingHand](./README.md).

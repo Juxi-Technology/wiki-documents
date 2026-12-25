@@ -1,6 +1,6 @@
 ---
 title: "04 · Keyboard Teleoperation"
-description: "Use the keyboard to \"jog\" the joints and manually control the real or simulated arm—the fastest control method when no leader arm is available, and also one …"
+description: "Use the keyboard to “jog” the joints and manually control the real or simulated arm—the fastest control method when no leader arm is available, and also one …"
 ---
 
 # 04 · Keyboard Teleoperation

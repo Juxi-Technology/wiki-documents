@@ -1,5 +1,6 @@
 ---
 title: Recursos avançados e rastreamento
+description: "Configure o rastreamento automático de cor, rosto e QR code no gimbal de câmera 2-DOF, use o mecanismo de bloqueio de alvo e ajuste os parâmetros de rastreamento."
 ---
 
 # Recursos avançados e rastreamento

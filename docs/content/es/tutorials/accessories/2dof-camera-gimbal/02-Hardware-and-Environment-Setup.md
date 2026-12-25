@@ -1,5 +1,6 @@
 ---
 title: Hardware y preparación del entorno
+description: "Monta el cardán de cámara 2-DOF: fija los servos SCS009, conecta la placa CH343 y la alimentación, instala dependencias de puerto serie y Python y ejecuta un diagnóstico."
 ---
 
 # Hardware y preparación del entorno

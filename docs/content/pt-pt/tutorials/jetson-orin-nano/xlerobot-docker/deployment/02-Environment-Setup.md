@@ -1,5 +1,6 @@
 ---
 title: 02 · Preparação do ambiente
+description: "Antes de iniciar o XLeRobot no Jetson Orin Nano, prepare o Docker, os aceleradores de imagem da China e o espelho do Hugging Face, ligue o robô e autorize a porta série."
 ---
 
 # 02 · Preparação do ambiente

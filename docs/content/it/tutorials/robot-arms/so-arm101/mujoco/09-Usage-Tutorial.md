@@ -1,5 +1,6 @@
 ---
 title: "09 · Tutorial d'uso completo (avvio del braccio → dataset → visione dei video → addestramento → deployment)"
+description: "Tutorial completo SO-ARM101 MuJoCo: teleoperazione, registrazione del dataset, ispezione, visione dei video, addestramento e distribuzione di una policy in simulazione."
 ---
 
 # 09 · Tutorial d'uso completo (avvio del braccio → dataset → visione dei video → addestramento → deployment)

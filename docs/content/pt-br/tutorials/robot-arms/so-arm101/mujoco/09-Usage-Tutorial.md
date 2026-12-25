@@ -1,5 +1,6 @@
 ---
 title: "09 · Tutorial de uso completo (iniciar o braço → conjunto de dados → assistir aos vídeos → treinamento → implantação)"
+description: "Fluxo completo do SO-ARM101 no MuJoCo: teleoperação, gravação do conjunto de dados, inspeção, revisão dos vídeos, treinamento e implantação de uma política na simulação."
 ---
 
 # 09 · Tutorial de uso completo (iniciar o braço → conjunto de dados → assistir aos vídeos → treinamento → implantação)

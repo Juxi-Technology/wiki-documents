@@ -1,5 +1,6 @@
 ---
 title: 03 · デプロイ
+description: "Jetson Orin Nano 用の XLeRobot Docker イメージを取得し、GPU を有効にしてコンテナを起動。プラットフォームの要件とイメージに含まれるツールも確認できます。"
 ---
 
 # 03 · デプロイ

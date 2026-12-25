@@ -1,5 +1,6 @@
 ---
 title: Uso di base
+description: "Le basi del gimbal camera 2-DOF: connessione seriale, rotazione orizzontale e inclinazione con la tastiera, centratura del gimbal ed esempi di sola camera o solo gimbal."
 ---
 
 # Uso di base

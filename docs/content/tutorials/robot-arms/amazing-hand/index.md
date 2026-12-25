@@ -1,3 +1,7 @@
+---
+description: "Legacy AmazingHand index page redirects to the current tutorials overview, with links to hardware, web control, tracking and FAQ guides for both versions."
+---
+
 # AmazingHand Dexterous Hand Tutorials Overview
 
 This tutorial has moved to [AmazingHand Dexterous Hand Tutorials Overview](./README.md).

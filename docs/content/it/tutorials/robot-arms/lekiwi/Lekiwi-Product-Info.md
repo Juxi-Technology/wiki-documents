@@ -1,5 +1,6 @@
 ---
 title: Informazioni sul prodotto
+description: "Panoramica di LeKiwi: piattaforma mobile open source con braccio leader-follower, servo Feetech da 12V, controllo Raspberry Pi e apprendimento per imitazione con LeRobot."
 ---
 
 # Informazioni sul prodotto

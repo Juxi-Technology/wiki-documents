@@ -1,5 +1,6 @@
 ---
 title: 03 · 部署
+description: "下載 Jetson Orin Nano 的 XLeRobot Docker 映像，設定 GPU 存取並啟動容器，再確認平台需求與內附工具。"
 ---
 
 # 03 · 部署

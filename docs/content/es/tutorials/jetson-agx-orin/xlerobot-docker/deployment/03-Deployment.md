@@ -1,5 +1,6 @@
 ---
 title: 03 · Despliegue
+description: "Descarga la imagen Docker de XLeRobot para Jetson AGX Orin, inicia el contenedor con acceso a la GPU y consulta los requisitos de la plataforma y herramientas incluidas."
 ---
 
 # 03 · Despliegue

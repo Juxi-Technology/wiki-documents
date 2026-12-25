@@ -1,5 +1,6 @@
 ---
 title: Información del producto
+description: "LeKiwi es un robot móvil de código abierto con brazo líder-seguidor, servos Feetech de 12 V, control por Raspberry Pi y soporte de aprendizaje por imitación con LeRobot."
 ---
 
 # Información del producto

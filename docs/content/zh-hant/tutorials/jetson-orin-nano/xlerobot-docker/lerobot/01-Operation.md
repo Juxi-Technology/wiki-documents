@@ -1,5 +1,6 @@
 ---
 title: 原版 LeRobot 執行指令
+description: "在 Jetson Orin Nano 上透過 LeRobot CLI 操作 SO-101 或 SO-100 單臂，以及 LeKiwi：設定舵機 ID、校準、遙操作、錄製、回放、訓練與部署。"
 ---
 
 # 原版 LeRobot 執行指令

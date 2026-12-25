@@ -1,3 +1,7 @@
+---
+description: "舊版 AmazingHand 索引頁面已遷移至目前的教學總覽，並列出 SCS0009 與 PWM 兩版在硬體、網頁控制、追蹤及常見問題的指南連結。"
+---
+
 # AmazingHand 靈巧手教學總覽
 
 本教學已遷移至 [AmazingHand 靈巧手教學總覽](./README.md).

@@ -1,5 +1,6 @@
 ---
 title: "SO-ARM101 × MuJoCo — Tutoriel du parcours complet (index)"
+description: "Index SO-ARM101 MuJoCo : environnement, vérification des modèles, calibration, téléopération, enregistrement et relecture, entraînement et déploiement en simulation."
 ---
 
 # SO-ARM101 × MuJoCo — Tutoriel du parcours complet (index)

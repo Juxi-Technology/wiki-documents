@@ -1,5 +1,6 @@
 ---
 title: Risoluzione dei problemi
+description: "Risolvi i problemi del gimbal camera 2-DOF: errori di servo, seriale e camera, vibrazioni durante il tracking, strumento di diagnostica, ripristino e ricalibrazione."
 ---
 
 # Risoluzione dei problemi

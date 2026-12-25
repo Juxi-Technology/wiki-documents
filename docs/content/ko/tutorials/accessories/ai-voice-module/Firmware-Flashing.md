@@ -1,6 +1,6 @@
 ---
 title: "모듈 펌웨어 플래싱"
-description: "첨부 파일의 \"음성 칩 펌웨어 플래싱 도구\" 폴더를 열고 ”PACKUPDATETOOL.exe“ 를 클릭합니다"
+description: "첨부 파일의 “음성 칩 펌웨어 플래싱 도구” 폴더를 열고 “PACKUPDATETOOL.exe” 를 클릭합니다"
 ---
 
 # 모듈 펌웨어 플래싱

@@ -1,5 +1,6 @@
 ---
 title: 02 · 환경 준비
+description: "Jetson AGX Orin에서 XLeRobot 컨테이너를 시작하기 전에 Docker, 중국 본토 레지스트리·Hugging Face 미러, 로봇 연결, 시리얼 포트 권한을 설정합니다."
 ---
 
 # 02 · 환경 준비

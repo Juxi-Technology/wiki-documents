@@ -1,5 +1,6 @@
 ---
 title: Fonctions avancées et suivi
+description: "Configurez le suivi automatique de couleur, de visage et de QR code sur le cardan caméra 2-DOF, utilisez le verrouillage de cible et réglez les paramètres de contrôle."
 ---
 
 # Fonctions avancées et suivi

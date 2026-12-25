@@ -1,5 +1,6 @@
 ---
 title: 02 · Préparation de l'environnement
+description: "Préparez Docker, les miroirs de registre et Hugging Face pour la Chine, le câblage et les droits du port série avant de lancer le conteneur XLeRobot sur Jetson AGX Orin."
 ---
 
 # 02 · Préparation de l'environnement

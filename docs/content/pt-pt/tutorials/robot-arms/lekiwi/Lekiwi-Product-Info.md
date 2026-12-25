@@ -1,5 +1,6 @@
 ---
 title: Informações do produto
+description: "Visão geral do LeKiwi: robô móvel de código aberto com braço líder-seguidor, servos Feetech de 12V, controlo por Raspberry Pi e aprendizagem por imitação com LeRobot."
 ---
 
 # Informações do produto

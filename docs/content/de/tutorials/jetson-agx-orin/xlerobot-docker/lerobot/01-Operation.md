@@ -1,5 +1,6 @@
 ---
 title: Original-LeRobot-Befehle
+description: "LeRobot-CLI auf dem Jetson AGX Orin für SO-101-/SO-100-Arm oder LeKiwi: Servo-IDs setzen, kalibrieren, teleoperieren, aufzeichnen, wiedergeben, trainieren und einsetzen."
 ---
 
 # Original-LeRobot-Befehle

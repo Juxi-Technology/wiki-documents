@@ -1,3 +1,7 @@
+---
+description: "El antiguo índice de AmazingHand lleva a la descripción general de tutoriales, con enlaces a hardware, control web, seguimiento y preguntas frecuentes de ambas versiones."
+---
+
 # Descripción general de los tutoriales de AmazingHand
 
 Este tutorial se ha movido a [Descripción general de los tutoriales de AmazingHand](./README.md).

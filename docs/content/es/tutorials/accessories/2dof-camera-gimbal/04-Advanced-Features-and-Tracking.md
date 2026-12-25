@@ -1,5 +1,6 @@
 ---
 title: Funciones avanzadas y seguimiento
+description: "Configura el seguimiento automático de color, rostros y códigos QR del cardán de cámara 2-DOF, usa el bloqueo de objetivo y ajusta parámetros de control del seguimiento."
 ---
 
 # Funciones avanzadas y seguimiento
