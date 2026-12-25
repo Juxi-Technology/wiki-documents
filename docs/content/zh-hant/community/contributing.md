@@ -7,6 +7,9 @@ description: "鉅犀科技 Wiki 貢獻指南——從 Fork 倉庫、本地預覽
 
 感謝你考慮為鉅犀科技 Wiki 做貢獻！本文檔將引導你完成貢獻流程。
 
+> **發現文件錯誤？** [開一個 Doc Issue](https://github.com/Juxi-Technology/wiki-documents/issues/new?template=bug-report.md)。
+> **使用上有疑問或想法？** 歡迎到 [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions) 交流。
+
 ## 準備工作
 
 1. **Fork** [wiki-documents 倉庫](https://github.com/Juxi-Technology/wiki-documents)
@@ -36,7 +39,7 @@ npm run docs:dev
 
 如果你有使用鉅犀科技產品的教程想要分享：
 
-1. 先在 [GitHub Issues](https://github.com/Juxi-Technology/wiki-documents/issues) 中提一個 Proposal，說明教程主題和大致內容
+1. 先在 [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions) 中提一個 Proposal，說明教程主題和大致內容
 2. 待維護者確認後，參照現有教程結構編寫
 3. 提交 PR
 
@@ -75,7 +78,7 @@ npm run docs:dev
 1. 確保本地構建通過：`npm run docs:build`
 2. 填寫 Pull Request 模板中的所有內容
 3. CI 構建通過後，至少 1 位維護者批准方可合併
-4. PR 合併後，GitHub Actions 自動部署到線上
+4. CI 檢查（`.github/workflows/ci.yml`）必須通過；合併不會自動部署，需由維護者手動執行 `npm run deploy`。
 
 ## 行為準則
 

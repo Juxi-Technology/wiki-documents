@@ -26,9 +26,16 @@ description: "加入钜犀科技贡献者社区——Hugging Face、B站、邮�
 | 🛒 商城 | 购买产品 | [www.juxitech.com](https://www.juxitech.com/zh-hans) |
 | 📺 B站 | 产品演示与教程视频 | [space.bilibili.com/3546906737248821](https://space.bilibili.com/3546906737248821) |
 | 📚 Feishu Wiki | 开源资料(原理图/固件/CAD) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 即时社群 | QQ 群/微信群/Discord | 即将开放 |
+| 💬 GitHub Discussions | 提问、使用求助、想法与作品分享 | [加入讨论](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | 文档错误与内容问题 | [提交问题](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 即时社群(QQ 群/微信群/Discord)正在筹备中,开放后第一时间在此公布。
+### 社区规则
+
+- 互相尊重，保持话题相关。
+- 禁止广告、刷屏和发布个人隐私。
+- 求助时请提供页面 URL、产品型号及完整错误信息。
+
+**响应时间：** 尽力回复，不承诺 SLA。购买或紧急产品支持请联系 [support@juxitech.com](mailto:support@juxitech.com)。
 
 ---
 
@@ -47,7 +54,7 @@ description: "加入钜犀科技贡献者社区——Hugging Face、B站、邮�
 
 帮助我们将文档翻译成更多语言,让更多用户受益。
 
-**现有语言：** 简体中文 / 英文 / 繁体中文
+**现有语言（11）：** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. 提交案例
 
@@ -70,8 +77,8 @@ description: "加入钜犀科技贡献者社区——Hugging Face、B站、邮�
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>待公布</h4>
-    <p>我们正在收集贡献者名单</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">在 GitHub 查看最新名单</a></p>
   </div>
 </div>
 
@@ -98,7 +105,7 @@ description: "加入钜犀科技贡献者社区——Hugging Face、B站、邮�
 
 ### 联系方式
 
-- 💬 GitHub Issues：[讨论区](https://github.com/Juxi-Technology/wiki-documents/issues)
+- 💬 GitHub Discussions：[讨论区](https://github.com/Juxi-Technology/wiki-documents/discussions)
 - 📧 邮箱：support@juxitech.com
 - 📧 社区：pe@juxitech.com
 

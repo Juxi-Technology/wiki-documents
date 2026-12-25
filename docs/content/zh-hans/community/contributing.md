@@ -7,6 +7,9 @@ description: "为钜犀科技 Wiki 贡献内容的完整指南——从 Fork 仓
 
 感谢你考虑为钜犀科技 Wiki 做贡献！本文档将引导你完成贡献流程。
 
+> **发现文档错误？** [提交 Doc Issue](https://github.com/Juxi-Technology/wiki-documents/issues/new?template=bug-report.md)。
+> **使用上有疑问或想法？** 欢迎到 [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions) 交流。
+
 ## 准备工作
 
 1. **Fork** [wiki-documents 仓库](https://github.com/Juxi-Technology/wiki-documents)
@@ -36,7 +39,7 @@ npm run docs:dev
 
 如果你有使用钜犀科技产品的教程想要分享：
 
-1. 先在 [GitHub Issues](https://github.com/Juxi-Technology/wiki-documents/issues) 中提一个 Proposal，说明教程主题和大致内容
+1. 先在 [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions) 中提一个 Proposal，说明教程主题和大致内容
 2. 待维护者确认后，参照现有教程结构编写
 3. 提交 PR
 
@@ -75,7 +78,7 @@ npm run docs:dev
 1. 确保本地构建通过：`npm run docs:build`
 2. 填写 Pull Request 模板中的所有内容
 3. CI 构建通过后，至少 1 位维护者批准方可合并
-4. PR 合并后，GitHub Actions 自动部署到线上
+4. CI 检查（`.github/workflows/ci.yml`）必须通过；合并不会自动部署，需由维护者手动运行 `npm run deploy`。
 
 ## 行为准则
 

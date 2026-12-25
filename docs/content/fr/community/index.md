@@ -25,9 +25,16 @@ Bienvenue dans la communauté de contributeurs Juxi Technology ! Nous invitons c
 | 📧 E-mail | Support technique & commercial | [support@juxitech.com](mailto:support@juxitech.com) |
 | 🛒 Boutique | Acheter des produits | [www.juxitech.com](https://www.juxitech.com) |
 | 📚 Wiki Feishu | Ressources open source (schémas/firmware/CAO) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 Messagerie instantanée | Groupes Discord/WeChat/QQ | Bientôt disponible |
+| 💬 GitHub Discussions | Questions, entraide, idées et projets | [Participer](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | Erreurs de documentation et de contenu | [Ouvrir un ticket](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 Les communautés de messagerie instantanée (Discord/WeChat/QQ) sont en préparation — nous les annoncerons ici dès leur ouverture.
+### Règles de la communauté
+
+- Restez respectueux et dans le sujet.
+- Pas de spam, de publicité ni de données personnelles.
+- Pour demander de l’aide, indiquez l’URL de la page, le produit et le message d’erreur exact.
+
+**Délai de réponse :** au mieux, sans SLA garanti. Pour un achat ou un support urgent, écrivez à [support@juxitech.com](mailto:support@juxitech.com).
 
 ---
 
@@ -46,7 +53,7 @@ Partagez votre expérience avec SO-ARM101 en rédigeant des tutoriels pour aider
 
 Aidez-nous à traduire la documentation dans davantage de langues afin que plus d'utilisateurs en bénéficient.
 
-**Langues actuelles :** Chinois simplifié / Anglais / Chinois traditionnel
+**Langues actuelles (11) :** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. Soumettre des cas d'usage
 
@@ -69,8 +76,8 @@ Merci à tous nos contributeurs !
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>À définir</h4>
-    <p>Nous collectons la liste des contributeurs</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">Voir la liste à jour sur GitHub</a></p>
   </div>
 </div>
 
@@ -97,7 +104,7 @@ Consultez notre [guide de contribution](/fr/community/contributing) détaillé p
 
 ### Contact
 
-- 💬 GitHub Issues : [Discussions](https://github.com/Juxi-Technology/wiki-documents/issues)
+- 💬 GitHub Discussions : [Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions)
 - 📧 E-mail : support@juxitech.com
 - 📧 Communauté : pe@juxitech.com
 

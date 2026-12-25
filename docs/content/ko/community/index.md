@@ -27,9 +27,16 @@ Juxi Technology 커뮤니티에 오신 것을 환영합니다! [GitHub](https://
 | 📧 이메일 | 기술 지원 및 비즈니스 | [support@juxitech.com](mailto:support@juxitech.com) |
 | 🛒 스토어 | 제품 구매 | [www.juxitech.com](https://www.juxitech.com) |
 | 📚 Feishu Wiki | 오픈소스 자료(회로도/펌웨어/CAD) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 인스턴트 메시징 | Discord/WeChat/QQ 그룹 | 곧 공개 |
+| 💬 GitHub Discussions | 질문, 사용법 도움, 아이디어, 프로젝트 공유 | [참여하기](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | 문서 오류 및 콘텐츠 문제 | [이슈 열기](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 인스턴트 메시징 커뮤니티(Discord/WeChat/QQ)는 준비 중입니다 — 오픈되면 바로 이곳에서 알려드리겠습니다.
+### 커뮤니티 규칙
+
+- 서로 존중하고 주제에 맞게 작성해 주세요.
+- 스팸, 광고, 개인정보는 금지합니다.
+- 도움을 요청할 때는 페이지 URL, 제품, 정확한 오류 메시지를 포함해 주세요.
+
+**응답 시간:** 최선을 다해 대응하며 SLA는 보장하지 않습니다. 구매 또는 긴급한 제품 지원은 [support@juxitech.com](mailto:support@juxitech.com)으로 문의하세요.
 
 ---
 
@@ -48,7 +55,7 @@ SO-ARM101 사용 경험을 튜토리얼로 공유해 다른 사람들을 도와�
 
 더 많은 사용자가 혜택을 받을 수 있도록 문서를 여러 언어로 번역하는 데 도움을 주세요.
 
-**현재 언어:** 간체 중국어 / 영어 / 번체 중국어
+**현재 언어(11):** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. 사례 제출
 
@@ -71,8 +78,8 @@ LeRobot을 포함한 관련 오픈소스 프로젝트에 코드를 기여하세�
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>TBD</h4>
-    <p>기여자 목록을 수집 중입니다</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub에서 최신 목록 보기</a></p>
   </div>
 </div>
 
@@ -99,7 +106,7 @@ LeRobot을 포함한 관련 오픈소스 프로젝트에 코드를 기여하세�
 
 ### 연락처
 
-- 💬 GitHub Issues: [Discussions](https://github.com/Juxi-Technology/wiki-documents/issues)
+- 💬 GitHub Discussions: [Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions)
 - 📧 이메일: support@juxitech.com
 - 📧 커뮤니티: pe@juxitech.com
 

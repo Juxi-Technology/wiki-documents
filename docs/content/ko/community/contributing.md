@@ -7,6 +7,9 @@ description: "JUXI Wiki 기여 가이드 — 저장소 Fork와 로컬 클론, �
 
 JUXI Wiki에 기여해 주셔서 감사합니다! 본 문서가 기여 절차를 안내합니다.
 
+> **문서 오류를 발견했나요?** [Doc Issue 열기](https://github.com/Juxi-Technology/wiki-documents/issues/new?template=bug-report.md).
+> **사용법 질문이나 아이디어가 있나요?** [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions)에서 이야기해 주세요.
+
 ## 준비
 
 1. [wiki-documents 저장소](https://github.com/Juxi-Technology/wiki-documents) **Fork**
@@ -36,7 +39,7 @@ npm run docs:dev
 
 JUXI 제품 튜토리얼을 공유하고 싶다면:
 
-1. 먼저 [GitHub Issues](https://github.com/Juxi-Technology/wiki-documents/issues)에 튜토리얼 주제와 개요를 담은 Proposal 제출
+1. 먼저 [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions)에 튜토리얼 주제와 개요를 담은 Proposal 제출
 2. 관리자 확인 후 기존 튜토리얼 구조에 따라 작성
 3. PR 제출
 
@@ -75,7 +78,7 @@ JUXI 제품 튜토리얼을 공유하고 싶다면:
 1. 로컬 빌드 성공 확인: `npm run docs:build`
 2. Pull Request 템플릿의 모든 항목 작성
 3. CI 빌드 성공 후 최소 1명의 관리자 승인 시 병합
-4. PR 병합 후 GitHub Actions가 자동 배포
+4. CI 검사(`.github/workflows/ci.yml`)를 통과해야 하며, 병합해도 자동 배포되지 않습니다. 관리자가 `npm run deploy`를 수동으로 실행합니다.
 
 ## 행동 강령
 

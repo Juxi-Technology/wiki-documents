@@ -25,9 +25,16 @@ description: "Comunidad de Juxi Technology: canales oficiales, muro de colaborad
 | 📧 Correo electrónico | Soporte técnico y comercial | [support@juxitech.com](mailto:support@juxitech.com) |
 | 🛒 Tienda | Comprar productos | [www.juxitech.com](https://www.juxitech.com) |
 | 📚 Wiki Feishu | Recursos open source (esquemas/firmware/CAD) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 Mensajería instantánea | Grupo Discord/WeChat/QQ | Próximamente |
+| 💬 GitHub Discussions | Preguntas, ayuda de uso, ideas y proyectos | [Participa](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | Errores de documentación y contenido | [Abrir un issue](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 Las comunidades de mensajería instantánea (Discord/WeChat/QQ) están en preparación: anunciaremos su apertura aquí en cuanto estén disponibles.
+### Normas de la comunidad
+
+- Respeta a los demás y mantén el tema.
+- Sin spam, publicidad ni datos personales.
+- Al pedir ayuda, incluye la URL de la página, el producto y el mensaje de error exacto.
+
+**Tiempo de respuesta:** con la mejor intención, sin SLA garantizado. Para compras o soporte urgente, escribe a [support@juxitech.com](mailto:support@juxitech.com).
 
 ---
 
@@ -46,7 +53,7 @@ Comparte tu experiencia con SO-ARM101 escribiendo tutoriales para ayudar a otros
 
 Ayúdanos a traducir la documentación a más idiomas para que más usuarios se beneficien.
 
-**Idiomas actuales:** chino simplificado / inglés / chino tradicional
+**Idiomas actuales (11):** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. Enviar casos
 
@@ -69,8 +76,8 @@ Contribuye con código a los proyectos open source relacionados, incluido LeRobo
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>TBD</h4>
-    <p>Estamos recopilando la lista de colaboradores</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">Ver la lista actualizada en GitHub</a></p>
   </div>
 </div>
 

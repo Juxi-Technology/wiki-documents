@@ -7,6 +7,9 @@ description: "Guía de contribución al Wiki de Juxi Technology: preparación de
 
 ¡Gracias por considerar contribuir al Wiki de JUXI! Este documento le guía por el proceso.
 
+> **¿Error de documentación?** [Abre un Doc Issue](https://github.com/Juxi-Technology/wiki-documents/issues/new?template=bug-report.md).
+> **¿Duda de uso o una idea?** Pregunta en [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions).
+
 ## Preparación
 
 1. **Fork** del [repositorio wiki-documents](https://github.com/Juxi-Technology/wiki-documents)
@@ -36,7 +39,7 @@ Visite `http://localhost:5173` en el navegador para previsualizar sus cambios.
 
 Si quiere compartir un tutorial sobre productos de JUXI:
 
-1. Primero proponga un tema en [GitHub Issues](https://github.com/Juxi-Technology/wiki-documents/issues) explicando el tema y el contenido
+1. Primero proponga un tema en [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions) explicando el tema y el contenido
 2. Tras la confirmación de los mantenedores, redacte siguiendo la estructura existente
 3. Envíe un PR
 
@@ -75,7 +78,7 @@ El proyecto admite 11 idiomas. Las traducciones siguen estas reglas:
 1. Verificar la compilación local: `npm run docs:build`
 2. Rellenar todos los campos de la plantilla de Pull Request
 3. Tras un build de CI correcto, se requiere al menos 1 aprobación de mantenedor para fusionar
-4. Tras la fusión, GitHub Actions despliega automáticamente
+4. Las comprobaciones de CI (`.github/workflows/ci.yml`) deben pasar; la fusión no despliega automáticamente: un mantenedor ejecuta `npm run deploy` manualmente.
 
 ## Código de conducta
 

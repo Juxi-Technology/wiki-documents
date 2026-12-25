@@ -25,9 +25,16 @@ Willkommen in der Juxi Technology Community! [GitHub](https://github.com/Juxi-Te
 | 📧 E-Mail | Technischer Support & Vertrieb | [support@juxitech.com](mailto:support@juxitech.com) |
 | 🛒 Shop | Produkte kaufen | [www.juxitech.com](https://www.juxitech.com/de) |
 | 📚 Feishu Wiki | Open-Source-Ressourcen (Schaltpläne/Firmware/CAD) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 Sofortnachrichten | Discord-/WeChat-/QQ-Gruppe | Demnächst verfügbar |
+| 💬 GitHub Discussions | Fragen, Hilfestellung, Ideen und Projekte | [Mitdiskutieren](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | Dokumentationsfehler und Inhaltsfehler | [Issue öffnen](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 Die Sofortnachrichten-Communities (Discord/WeChat/QQ) sind in Vorbereitung — sobald sie geöffnet sind, kündigen wir es hier an.
+### Community-Regeln
+
+- Respektvoll bleiben und beim Thema bleiben.
+- Kein Spam, keine Werbung und keine personenbezogenen Daten.
+- Bei Hilfeanfragen bitte Seiten-URL, Produkt und die genaue Fehlermeldung angeben.
+
+**Antwortzeit:** nach bestem Bemühen, keine garantierte Antwortzeit. Für Kauf oder dringenden Produktsupport schreiben Sie an [support@juxitech.com](mailto:support@juxitech.com).
 
 ---
 
@@ -46,7 +53,7 @@ Teilen Sie Ihre Erfahrungen mit dem SO-ARM101, indem Sie Tutorials schreiben, di
 
 Helfen Sie uns, die Dokumentation in weitere Sprachen zu übersetzen, damit mehr Nutzer davon profitieren.
 
-**Aktuelle Sprachen:** Vereinfachtes Chinesisch / Englisch / Traditionelles Chinesisch
+**Aktuelle Sprachen (11):** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. Anwendungsfälle einreichen
 
@@ -69,8 +76,8 @@ Vielen Dank an alle Beitragenden!
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>Wird bekannt gegeben</h4>
-    <p>Wir sammeln gerade die Liste der Beitragenden</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">Live-Liste auf GitHub ansehen</a></p>
   </div>
 </div>
 

@@ -7,6 +7,9 @@ description: "Juxi Technology Wiki への貢献ガイド。Fork からプルリ�
 
 Juxi Technology Wiki へ貢献をご検討いただきありがとうございます！本ドキュメントが貢献フローを案内します。
 
+> **ドキュメントの誤りを見つけましたか？** [Doc Issue を作成](https://github.com/Juxi-Technology/wiki-documents/issues/new?template=bug-report.md)。
+> **使い方の質問やアイデアがありますか？** [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions) で相談してください。
+
 ## 準備
 
 1. [wiki-documents リポジトリ](https://github.com/Juxi-Technology/wiki-documents) を **Fork**
@@ -36,7 +39,7 @@ npm run docs:dev
 
 Juxi Technology製品のチュートリアルを共有したい場合：
 
-1. まず [GitHub Issues](https://github.com/Juxi-Technology/wiki-documents/issues) に Proposal を投稿し、チュートリアルのテーマと概要を説明
+1. まず [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions) に Proposal を投稿し、チュートリアルのテーマと概要を説明
 2. メンテナーが確認したら、既存のチュートリアル構成に沿って執筆
 3. PR を提出
 
@@ -75,7 +78,7 @@ Juxi Technology製品のチュートリアルを共有したい場合：
 1. ローカルビルドが成功することを確認：`npm run docs:build`
 2. Pull Request テンプレートの全項目を記入
 3. CI ビルド成功後、少なくとも1人のメンテナーの承認でマージ
-4. PR マージ後、GitHub Actions が自動デプロイ
+4. CI チェック（`.github/workflows/ci.yml`）を通過する必要があります。マージしても自動デプロイはされず、メンテナーが `npm run deploy` を手動で実行します。
 
 ## 行動規範
 

@@ -7,6 +7,9 @@ description: "Guida alla contribuzione al Wiki Juxi Technology: fork del reposit
 
 Grazie per voler contribuire al Wiki JUXI! Questo documento ti guida nel processo.
 
+> **Errore di documentazione?** [Apri una Doc Issue](https://github.com/Juxi-Technology/wiki-documents/issues/new?template=bug-report.md).
+> **Domanda sull’uso o un’idea?** Chiedi in [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions).
+
 ## Preparazione
 
 1. **Fork** del [repository wiki-documents](https://github.com/Juxi-Technology/wiki-documents)
@@ -36,7 +39,7 @@ Refusi, link rotti, informazioni obsolete? Invia direttamente una Pull Request a
 
 Se vuoi condividere un tutorial sui prodotti JUXI:
 
-1. Prima proponi un argomento in [GitHub Issues](https://github.com/Juxi-Technology/wiki-documents/issues) spiegando tema e contenuto
+1. Prima proponi un argomento in [GitHub Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions) spiegando tema e contenuto
 2. Dopo la conferma dei maintainer, scrivi seguendo la struttura esistente
 3. Invia un PR
 
@@ -75,7 +78,7 @@ Il progetto supporta 11 lingue. Le traduzioni seguono queste regole:
 1. Verificare la build locale: `npm run docs:build`
 2. Compilare tutti i campi del template di Pull Request
 3. Dopo il build CI riuscito, serve almeno 1 approvazione di un maintainer per il merge
-4. Dopo il merge, GitHub Actions esegue il deploy automatico
+4. I controlli CI (`.github/workflows/ci.yml`) devono passare; il merge non esegue il deploy automatico — un maintainer esegue `npm run deploy` manualmente.
 
 ## Codice di condotta
 

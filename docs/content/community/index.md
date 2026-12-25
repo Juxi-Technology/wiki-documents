@@ -25,9 +25,16 @@ Welcome to join the Juxi Technology Contributor Community! We warmly invite pass
 | 📧 Email | Technical support & business | [support@juxitech.com](mailto:support@juxitech.com) |
 | 🛒 Store | Buy products | [www.juxitech.com](https://www.juxitech.com) |
 | 📚 Feishu Wiki | Open-source resources (schematics/firmware/CAD) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 Instant Messaging | Discord/WeChat/QQ group | Coming soon |
+| 💬 GitHub Discussions | Questions, usage help, ideas and showcase | [Join the discussion](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | Documentation errors and content bugs | [Open an issue](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 Instant messaging communities (Discord/WeChat/QQ) are in preparation — we'll announce them here as soon as they're open.
+### Community rules
+
+- Be respectful and stay on topic.
+- No spam, advertising, or personal data.
+- When asking for help, include the page URL, product, and exact error output.
+
+**Response time:** best effort, no guaranteed SLA. For purchase or urgent product support, email [support@juxitech.com](mailto:support@juxitech.com).
 
 ---
 
@@ -46,7 +53,7 @@ Share your SO-ARM101 experience by writing tutorials to help others.
 
 Help us translate docs into more languages so more users benefit.
 
-**Current languages:** Simplified Chinese / English / Traditional Chinese
+**Current languages (11):** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. Submit Cases
 
@@ -69,8 +76,8 @@ Thank you to all our contributors!
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>TBD</h4>
-    <p>We are collecting the contributor list</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">See the live list on GitHub</a></p>
   </div>
 </div>
 
@@ -97,7 +104,7 @@ Check out our detailed [Contributing Guide](/community/contributing) to get star
 
 ### Contact
 
-- 💬 GitHub Issues: [Discussions](https://github.com/Juxi-Technology/wiki-documents/issues)
+- 💬 GitHub Discussions: [Discussions](https://github.com/Juxi-Technology/wiki-documents/discussions)
 - 📧 Email: support@juxitech.com
 - 📧 Community: pe@juxitech.com
 

@@ -25,9 +25,16 @@ Bem-vindo à Comunidade de Colaboradores da Juxi Technology! Convidamos calorosa
 | 📧 E-mail | Suporte técnico e comercial | [support@juxitech.com](mailto:support@juxitech.com) |
 | 🛒 Loja | Comprar produtos | [www.juxitech.com](https://www.juxitech.com) |
 | 📚 Wiki Feishu | Recursos open source (esquemáticos/firmware/CAD) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 Mensagens Instantâneas | Grupo Discord/WeChat/QQ | Em breve |
+| 💬 GitHub Discussions | Dúvidas, ajuda de uso, ideias e projetos | [Participar](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | Erros de documentação e conteúdo | [Abrir uma issue](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 As comunidades de mensagens instantâneas (Discord/WeChat/QQ) estão em preparação — anunciaremos aqui assim que forem abertas.
+### Regras da comunidade
+
+- Seja respeitoso e mantenha o assunto.
+- Sem spam, propaganda ou dados pessoais.
+- Ao pedir ajuda, inclua a URL da página, o produto e a mensagem de erro exata.
+
+**Tempo de resposta:** melhor esforço, sem SLA garantido. Para compras ou suporte urgente, escreva para [support@juxitech.com](mailto:support@juxitech.com).
 
 ---
 
@@ -46,7 +53,7 @@ Compartilhe sua experiência com o SO-ARM101 escrevendo tutoriais para ajudar ou
 
 Ajude-nos a traduzir a documentação para mais idiomas, para que mais usuários se beneficiem.
 
-**Idiomas atuais:** chinês simplificado / inglês / chinês tradicional
+**Idiomas atuais (11):** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. Envie Casos
 
@@ -69,8 +76,8 @@ Obrigado a todos os nossos colaboradores!
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>TBD</h4>
-    <p>Estamos coletando a lista de colaboradores</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">Ver a lista atualizada no GitHub</a></p>
   </div>
 </div>
 

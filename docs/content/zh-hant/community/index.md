@@ -25,9 +25,16 @@ description: "加入鉅犀科技貢獻者社區——社群渠道、開源資源
 | 📧 郵箱 | 技術支持與商務 | [support@juxitech.com](mailto:support@juxitech.com) |
 | 🛒 商城 | 購買產品 | [www.juxitech.com](https://www.juxitech.com/zh-hant) |
 | 📚 Feishu Wiki | 開源資料(原理圖/固件/CAD) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 即時社群 | QQ 群/微信群/Discord | 即將開放 |
+| 💬 GitHub Discussions | 提問、使用協助、想法與作品分享 | [加入討論](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | 文件錯誤與內容問題 | [回報問題](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 即時社群(QQ 群/微信群/Discord)正在籌備中,開放後第一時間在此公佈。
+### 社群規則
+
+- 互相尊重，保持主題相關。
+- 禁止廣告、洗版及發佈個人資料。
+- 求助時請提供頁面 URL、產品型號及完整錯誤訊息。
+
+**回覆時間：** 盡力回覆，不保證服務水準（SLA）。購買或緊急產品支援，請聯絡 [support@juxitech.com](mailto:support@juxitech.com)。
 
 ---
 
@@ -46,7 +53,7 @@ description: "加入鉅犀科技貢獻者社區——社群渠道、開源資源
 
 幫助我們將文檔翻譯成更多語言,讓更多用戶受益。
 
-**現有語言：** 簡體中文 / 英文 / 繁體中文
+**現有語言（11）：** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. 提交案例
 
@@ -69,8 +76,8 @@ description: "加入鉅犀科技貢獻者社區——社群渠道、開源資源
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>待公佈</h4>
-    <p>我們正在收集貢獻者名單</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">在 GitHub 查看最新名單</a></p>
   </div>
 </div>
 
@@ -97,7 +104,7 @@ description: "加入鉅犀科技貢獻者社區——社群渠道、開源資源
 
 ### 聯繫方式
 
-- 💬 GitHub Issues：[討論區](https://github.com/Juxi-Technology/wiki-documents/issues)
+- 💬 GitHub Discussions：[討論區](https://github.com/Juxi-Technology/wiki-documents/discussions)
 - 📧 郵箱：support@juxitech.com
 - 📧 社區：pe@juxitech.com
 

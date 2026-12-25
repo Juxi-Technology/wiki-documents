@@ -25,9 +25,16 @@ Juxi Technology コントリビューターコミュニティへのご参加を�
 | 📧 Email | 技術サポートとビジネス | [support@juxitech.com](mailto:support@juxitech.com) |
 | 🛒 ストア | 製品の購入 | [www.juxitech.com](https://www.juxitech.com) |
 | 📚 Feishu Wiki | オープンソース資料(回路図/ファームウェア/CAD) | [juxitech.feishu.cn](https://juxitech.feishu.cn) |
-| 💬 インスタントメッセージ | Discord/WeChat/QQ グループ | 近日公開 |
+| 💬 GitHub Discussions | 質問・使い方の相談・アイデア・作品紹介 | [参加する](https://github.com/Juxi-Technology/wiki-documents/discussions) |
+| 🐞 GitHub Issues | ドキュメントの誤り・内容の問題 | [Issue を作成](https://github.com/Juxi-Technology/wiki-documents/issues/new/choose) |
 
-> 💡 インスタントメッセージコミュニティ(Discord/WeChat/QQ)は準備中です。公開され次第、このページでお知らせします。
+### コミュニティルール
+
+- 相手を尊重し、話題に沿った投稿をしてください。
+- スパム、宣伝、個人情報の投稿は禁止です。
+- 質問する際は、ページの URL・製品名・エラー出力の全文を記載してください。
+
+**返信時間：** ベストエフォートで対応します。SLA はありません。購入や緊急の製品サポートは [support@juxitech.com](mailto:support@juxitech.com) まで。
 
 ---
 
@@ -46,7 +53,7 @@ SO-ARM101 の使用経験をチュートリアルとして共有し、他の人�
 
 ドキュメントをより多くの言語に翻訳し、より多くのユーザーに役立ててもらいましょう。
 
-**現在対応している言語:** 簡体字中国語 / 英語 / 繁体字中国語
+**現在対応している言語（11）:** English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português (Brasil), Português (Portugal).
 
 ### 3. 事例を投稿する
 
@@ -69,8 +76,8 @@ LeRobot など関連するオープンソースプロジェクトにコードを
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4>TBD</h4>
-    <p>コントリビューターリストを収集中です</p>
+    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub で最新のリストを見る</a></p>
   </div>
 </div>
 
