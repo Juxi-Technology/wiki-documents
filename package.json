@@ -20,7 +20,7 @@
     "indexnow": "node scripts/indexnow.mjs",
     "deploy": "npm run gen:llms && npm run docs:build && wrangler pages deploy docs/.vitepress/dist --project-name juxi-wiki --branch main && (npm run indexnow || true)",
     "preview": "npm run docs:build && wrangler pages dev docs/.vitepress/dist",
-    "search:index": "pagefind --site docs/.vitepress/dist --root-selector main"
+    "search:index": "pagefind --site docs/.vitepress/dist --root-selector main --max-fragments 100"
   },
   "devDependencies": {
     "pagefind": "^1.6.0",

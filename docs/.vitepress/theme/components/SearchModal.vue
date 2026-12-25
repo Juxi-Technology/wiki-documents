@@ -17,6 +17,7 @@ let pagefindLoad = null
 let searchTimer = null
 let searchTrackTimer = null
 let searchSeq = 0
+const trackedSearchQueries = new Set()
 
 // Pagefind is imported only when the search UI is used, so its index never enters the initial page JS.
 async function getPagefind() {
@@ -86,6 +87,7 @@ watch(query, () => {
   clearTimeout(searchTrackTimer)
   const seq = ++searchSeq
   if (!query.value.trim()) {
+    trackedSearchQueries.clear()
     results.value = []
     loading.value = false
     loadFailed.value = false
@@ -100,6 +102,7 @@ watch(query, () => {
 function openSearch() {
   showModal.value = true
   clearTimeout(searchTrackTimer)
+  trackedSearchQueries.clear()
   query.value = ''
   results.value = []
   loading.value = false
@@ -112,6 +115,7 @@ function openSearch() {
 function closeSearch() {
   showModal.value = false
   clearTimeout(searchTrackTimer)
+  trackedSearchQueries.clear()
   query.value = ''
   results.value = []
   loading.value = false
@@ -123,6 +127,8 @@ function logSearch() {
   const q = query.value.trim()
   if (!q) return
   clearTimeout(searchTrackTimer)
+  if (trackedSearchQueries.has(q)) return
+  trackedSearchQueries.add(q)
   trackWikiEvent('wiki_search', q, results.value.length)
 }
 
