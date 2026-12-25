@@ -36,20 +36,26 @@ npm run docs:dev      # http://localhost:5173
 ## ビルドとチェック
 
 ```bash
-npm run check:links   # sidebar/本文内リンクを検証(CI でも実行)
+npm run check:links   # sidebar/本文内リンクを検証
 npm run docs:build    # 本番ビルド → docs/.vitepress/dist
 npm run docs:preview  # 本番ビルドのプレビュー
-npm run gen:llms     # llms-full.txt を再生成(CI ビルド時に自動実行)
+npm run gen:llms     # llms-full.txt を再生成
 ```
 
 ## デプロイ
 
-`.github/workflows/deploy.yml` により **GitHub Pages** の `wiki.juxitech.com` に公開:
+本番サイト `wiki.juxitech.com` は **Cloudflare Pages**（プロジェクト `juxi-wiki`）でホストされています。ローカルで手動デプロイします：
 
-- **トリガー**:`main` への push(または手動 `workflow_dispatch`);OIDC でビルド+デプロイ(`actions/deploy-pages`)
-- **ドメイン**:カスタムドメインは `docs/public/CNAME` で宣言;**DNS**:`wiki.juxitech.com` CNAME → `<user>.github.io` → リポジトリで GitHub Pages を有効化
-- **CI チェック**:ビルド前に `check:links`(リンク切れ防止)と `gen:llms`(`llms-full.txt` 再生成)を実行
-- **完全な git 履歴が必要**:workflow は `fetch-depth: 0` を使用。ホームの「最終更新」日付は実際のコミット日時
+```bash
+npm run deploy
+```
+
+このコマンドは `gen:llms` を実行し、VitePress と Pagefind でサイトをビルドして `docs/.vitepress/dist` を Cloudflare Pages にデプロイし、IndexNow で URL を送信します。事前に Wrangler の認証を済ませてください（`npx wrangler login` または `CLOUDFLARE_API_TOKEN`）。
+
+- **`main` への push ではデプロイされません**：push による自動デプロイはありません。`npm run deploy` を手動で実行してください。
+- **GitHub Actions は手動起動のみ**：`.github/workflows/deploy.yml` は `workflow_dispatch` からのみ起動できます。GitHub Pages 用の旧ワークフローで、本番のデプロイ経路ではありません。
+- **完全な git 履歴が必要**：この手動 workflow は `fetch-depth: 0` を使うため、ホームの「最終更新」日付が実際のコミット日時になります。
+- **チェックは自動実行されません**：ローカルで `npm run check` を実行してください。手動 workflow もビルド前に実行します。
 
 ## コントリビュート
 
@@ -58,8 +64,8 @@ npm run gen:llms     # llms-full.txt を再生成(CI ビルド時に自動実行
 ## 技術スタック
 
 - [VitePress](https://vitepress.dev/) — 静的サイトジェネレーター
-- [GitHub Pages](https://pages.github.com/) — ホスティング
-- [GitHub Actions](https://github.com/features/actions) — CI/CD
+- [Cloudflare Pages](https://developers.cloudflare.com/pages/) — ホスティング
+- [GitHub Actions](https://github.com/features/actions) — 手動の GitHub Pages ワークフロー
 
 ## お問い合わせ
 

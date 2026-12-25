@@ -36,20 +36,26 @@ npm run docs:dev      # http://localhost:5173
 ## 構建與檢查
 
 ```bash
-npm run check:links   # 校驗站內 sidebar/正文鏈接(CI 也會執行)
+npm run check:links   # 校驗站內 sidebar/正文鏈接
 npm run docs:build    # 生產構建到 docs/.vitepress/dist
 npm run docs:preview  # 預覽生產構建
-npm run gen:llms     # 重新生成 llms-full.txt(CI 構建時自動執行)
+npm run gen:llms     # 重新生成 llms-full.txt
 ```
 
 ## 部署
 
-站點通過 `.github/workflows/deploy.yml` 發佈到 **GitHub Pages** 的 `wiki.juxitech.com`:
+生產站點 `wiki.juxitech.com` 由 **Cloudflare Pages**（專案 `juxi-wiki`）託管。部署需在本機手動執行：
 
-- **觸發**:推送到 `main`(或手動 `workflow_dispatch`);OIDC 構建+部署(`actions/deploy-pages`)
-- **域名**:自定義域名由 `docs/public/CNAME` 聲明;**DNS**:`wiki.juxitech.com` CNAME → `<user>.github.io`,然後在倉庫啟用 GitHub Pages
-- **CI 檢查**:每次構建前執行 `check:links`(死鏈防護)與 `gen:llms`(重新生成 `llms-full.txt`)
-- **需要完整 git 歷史**:workflow 使用 `fetch-depth: 0`,首頁"最後更新"日期來自真實提交時間
+```bash
+npm run deploy
+```
+
+此命令會執行 `gen:llms`，以 VitePress + Pagefind 構建站點，將 `docs/.vitepress/dist` 部署到 Cloudflare Pages，然後透過 IndexNow 提交 URL。請先完成 Wrangler 登入（`npx wrangler login`，或設定 `CLOUDFLARE_API_TOKEN`）。
+
+- **推送到 `main` 不會部署**：站點沒有 push 自動部署。請手動執行 `npm run deploy`。
+- **GitHub Actions 僅手動觸發**：`.github/workflows/deploy.yml` 只能用 `workflow_dispatch` 啟動。它是 GitHub Pages 的舊工作流，不是生產部署路徑。
+- **需要完整 git 歷史**：此手動 workflow 使用 `fetch-depth: 0`，讓首頁的「最後更新」日期來自真實提交時間。
+- **檢查不會自動執行**：請在本機執行 `npm run check`；手動 workflow 也會在構建前執行它。
 
 ## 貢獻
 
@@ -58,8 +64,8 @@ npm run gen:llms     # 重新生成 llms-full.txt(CI 構建時自動執行)
 ## 技術棧
 
 - [VitePress](https://vitepress.dev/) — 靜態網站生成器
-- [GitHub Pages](https://pages.github.com/) — 託管服務
-- [GitHub Actions](https://github.com/features/actions) — CI/CD
+- [Cloudflare Pages](https://developers.cloudflare.com/pages/) — 託管服務
+- [GitHub Actions](https://github.com/features/actions) — 手動 GitHub Pages 工作流
 
 ## 聯繫我們
 

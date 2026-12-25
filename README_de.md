@@ -36,20 +36,26 @@ npm run docs:dev      # http://localhost:5173
 ## Build & Checks
 
 ```bash
-npm run check:links   # Alle internen Sidebar-/Body-Links prüfen (auch in CI)
+npm run check:links   # Alle internen Sidebar-/Body-Links prüfen
 npm run docs:build    # Produktions-Build nach docs/.vitepress/dist
 npm run docs:preview  # Produktions-Build ansehen
-npm run gen:llms     # llms-full.txt neu generieren (in CI automatisch)
+npm run gen:llms     # llms-full.txt neu generieren
 ```
 
 ## Deployment
 
-Veröffentlicht wird über `.github/workflows/deploy.yml` auf **GitHub Pages** unter `wiki.juxitech.com`:
+Die Produktionsseite `wiki.juxitech.com` wird auf **Cloudflare Pages** (Projekt `juxi-wiki`) gehostet. Das Deployment läuft manuell auf einer lokalen Maschine:
 
-- **Trigger**: Push auf `main` (oder manuell `workflow_dispatch`); Build + Deploy mit OIDC (`actions/deploy-pages`)
-- **Domain**: Custom Domain via `docs/public/CNAME`; **DNS**: `wiki.juxitech.com` CNAME → `<user>.github.io`, danach GitHub Pages im Repo aktivieren
-- **CI-Checks**: Vor jedem Build `check:links` (Schutz vor toten Links) und `gen:llms` (regeneriert `llms-full.txt`)
-- **Voller Git-Verlauf nötig**: Das Workflow nutzt `fetch-depth: 0`, damit die „Zuletzt aktualisiert"-Daten der Startseite aus echten Commit-Daten stammen
+```bash
+npm run deploy
+```
+
+Der Befehl führt `gen:llms` aus, baut die Seite mit VitePress und Pagefind, veröffentlicht `docs/.vitepress/dist` auf Cloudflare Pages und meldet die URLs über IndexNow. Vorher bei Wrangler anmelden (`npx wrangler login` oder `CLOUDFLARE_API_TOKEN` setzen).
+
+- **Kein Deployment bei Push**: Ein Push auf `main` löst weder Build noch Deployment aus. Führen Sie `npm run deploy` manuell aus.
+- **GitHub-Actions-Workflow nur manuell**: `.github/workflows/deploy.yml` lässt sich nur per `workflow_dispatch` starten. Er ist der alte GitHub-Pages-Workflow und nicht der Produktionsweg.
+- **Vollständiger Git-Verlauf erforderlich**: Der manuelle Workflow nutzt `fetch-depth: 0`, damit die „Zuletzt aktualisiert“-Daten der Startseite aus echten Commit-Daten stammen.
+- **Keine automatischen Prüfungen**: `npm run check` lokal ausführen; der manuelle Workflow führt es vor dem Build ebenfalls aus.
 
 ## Mitwirken
 
@@ -58,8 +64,8 @@ Siehe [Mitwirkungsleitfaden](https://wiki.juxitech.com/de/community/contributing
 ## Tech-Stack
 
 - [VitePress](https://vitepress.dev/) — Static Site Generator
-- [GitHub Pages](https://pages.github.com/) — Hosting
-- [GitHub Actions](https://github.com/features/actions) — CI/CD
+- [Cloudflare Pages](https://developers.cloudflare.com/pages/) — Hosting
+- [GitHub Actions](https://github.com/features/actions) — manueller GitHub-Pages-Workflow
 
 ## Kontakt
 

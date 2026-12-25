@@ -36,20 +36,26 @@ npm run docs:dev      # http://localhost:5173
 ## Build & vérifications
 
 ```bash
-npm run check:links   # Vérifie tous les liens internes (sidebar + corps), aussi en CI
+npm run check:links   # Vérifie tous les liens internes (sidebar + corps)
 npm run docs:build    # Build de production vers docs/.vitepress/dist
 npm run docs:preview  # Prévisualisation du build de production
-npm run gen:llms     # régénérer llms-full.txt (fait automatiquement en CI)
+npm run gen:llms     # régénérer llms-full.txt
 ```
 
 ## Déploiement
 
-Le site est publié sur **GitHub Pages** à `wiki.juxitech.com` via `.github/workflows/deploy.yml` :
+Le site de production `wiki.juxitech.com` est hébergé sur **Cloudflare Pages** (projet `juxi-wiki`). Le déploiement se fait manuellement depuis une machine locale :
 
-- **Déclencheur** : push sur `main` (ou `workflow_dispatch` manuel) ; build + déploiement OIDC (`actions/deploy-pages`)
-- **Domaine** : nom de domaine personnalisé déclaré via `docs/public/CNAME` ; **DNS** : CNAME `wiki.juxitech.com` → `<user>.github.io`, puis activer GitHub Pages sur le dépôt
-- **Vérifications CI** : `check:links` (protection contre les liens morts) et `gen:llms` (régénère `llms-full.txt`) avant chaque build
-- **Historique git complet requis** : le workflow utilise `fetch-depth: 0` pour que les dates « dernière mise à jour » de l'accueil proviennent des vrais commits
+```bash
+npm run deploy
+```
+
+La commande exécute `gen:llms`, construit le site avec VitePress et Pagefind, déploie `docs/.vitepress/dist` sur Cloudflare Pages, puis soumet les URL via IndexNow. Connectez-vous d’abord à Wrangler (`npx wrangler login` ou variable `CLOUDFLARE_API_TOKEN`).
+
+- **Pas de déploiement sur push** : un push sur `main` ne déclenche ni build ni déploiement. Lancez `npm run deploy` manuellement.
+- **Workflow GitHub Actions manuel uniquement** : `.github/workflows/deploy.yml` ne peut être lancé que par `workflow_dispatch`. C’est l’ancien workflow GitHub Pages, pas la voie de déploiement de production.
+- **Historique git complet requis** : le workflow manuel utilise `fetch-depth: 0` pour que les dates « dernière mise à jour » de l’accueil proviennent des vrais commits.
+- **Pas de vérifications automatiques** : exécutez `npm run check` en local ; le workflow manuel l’exécute aussi avant le build.
 
 ## Contribuer
 
@@ -58,8 +64,8 @@ Voir le [Guide de contribution](https://wiki.juxitech.com/fr/community/contribut
 ## Stack technique
 
 - [VitePress](https://vitepress.dev/) — générateur de site statique
-- [GitHub Pages](https://pages.github.com/) — hébergement
-- [GitHub Actions](https://github.com/features/actions) — CI/CD
+- [Cloudflare Pages](https://developers.cloudflare.com/pages/) — hébergement
+- [GitHub Actions](https://github.com/features/actions) — workflow GitHub Pages manuel
 
 ## Contact
 

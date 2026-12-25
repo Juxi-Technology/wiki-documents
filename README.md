@@ -35,21 +35,27 @@ npm run docs:dev      # http://localhost:5173 (search index is built only by doc
 ## Build & Checks
 
 ```bash
-npm run check:links   # verify all internal sidebar/body links resolve (runs in CI too)
+npm run check:links   # verify all internal sidebar/body links resolve
 npm run docs:build    # production build + Pagefind search index (docs/.vitepress/dist)
 npm run docs:preview  # preview production build
 npm run search:index  # rebuild Pagefind index only (normally run by docs:build)
-npm run gen:llms     # regenerate llms-full.txt (done automatically in CI)
+npm run gen:llms     # regenerate llms-full.txt
 ```
 
 ## Deployment
 
-The site is published to **GitHub Pages** at `wiki.juxitech.com` via `.github/workflows/deploy.yml`:
+The production site `wiki.juxitech.com` is hosted on **Cloudflare Pages** (project `juxi-wiki`). Deploy manually from a local machine:
 
-- **Trigger**: push to `main` (or manual `workflow_dispatch`); build + deploy with OIDC (`actions/deploy-pages`)
-- **Domain**: custom domain via `docs/public/CNAME`; **DNS**: `wiki.juxitech.com` CNAME → `<user>.github.io`, then enable GitHub Pages for the repo
-- **CI checks**: `check:links` (dead-link guard) and `gen:llms` (regenerates `llms-full.txt`) run before every build
-- **Full git history required**: the workflow uses `fetch-depth: 0` so homepage "last updated" dates come from real commit dates
+```bash
+npm run deploy
+```
+
+This runs `gen:llms`, builds the site with VitePress and Pagefind, deploys `docs/.vitepress/dist` to Cloudflare Pages, and submits URLs through IndexNow. Sign in to Wrangler first (`npx wrangler login` or set `CLOUDFLARE_API_TOKEN`).
+
+- **Pushing to `main` does not deploy**: the site has no automatic deployment on push. Run `npm run deploy` manually.
+- **Manual GitHub Pages workflow**: `.github/workflows/deploy.yml` can only be started with `workflow_dispatch`. It is the legacy GitHub Pages path, not the production deployment route.
+- **Full git history required**: the manual workflow uses `fetch-depth: 0` so the homepage “last updated” dates come from real commit dates.
+- **Checks are not automatic**: run `npm run check` locally; the manual workflow runs it before building.
 
 ## Contributing
 
@@ -59,8 +65,8 @@ See [Contributing Guide](https://wiki.juxitech.com/community/contributing) and [
 
 - [VitePress](https://vitepress.dev/) — Static site generator
 - [Pagefind](https://pagefind.app/) — on-demand static search (generated after `docs:build`)
-- [GitHub Pages](https://pages.github.com/) — Hosting
-- [GitHub Actions](https://github.com/features/actions) — CI/CD
+- [Cloudflare Pages](https://developers.cloudflare.com/pages/) — Hosting
+- [GitHub Actions](https://github.com/features/actions) — manual GitHub Pages workflow
 
 ## Contact
 
