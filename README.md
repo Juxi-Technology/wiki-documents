@@ -45,7 +45,7 @@ npm run gen:llms     # regenerate llms-full.txt
 
 ## Analytics
 
-- **Page views**: Cloudflare Web Analytics is enabled on the `juxi-wiki` Pages project; Cloudflare injects its beacon on the next production deployment. View data under Cloudflare **Web Analytics**.
+- **Page views**: Cloudflare Web Analytics site `wiki.juxitech.com` uses the official manual beacon in `docs/.vitepress/config.ts` `globalHead` (site token `5e8e…`). Do not also enable the Pages one-click Web Analytics auto-inject, which would double-count and is reset by Wrangler deploys.
 - **Custom events**: `docs/.vitepress/theme/analytics.ts` posts `wiki_search`, `wiki_cta`, and `wiki_404` to `/api/track` (`functions/api/track.js`), a Pages Function that writes to the `juxi_wiki_events` Workers Analytics Engine dataset via the `ANALYTICS_ENGINE` binding in `wrangler.jsonc`.
 - **Event fields**: `index1=event`, `blob1=event`, `blob2=page path`, `blob3=search query / CTA target / empty for 404`, `double1=search result count` (0 otherwise). Example query: `SELECT blob1 AS event, blob2 AS path, blob3 AS label, count() AS events FROM juxi_wiki_events WHERE timestamp > NOW() - INTERVAL '7' DAY GROUP BY event, path, label ORDER BY events DESC LIMIT 50`.
 - **Pagefind file cap**: `npm run search:index` passes `--max-fragments 100` to keep the deployment under Cloudflare Pages Free's 20,000-file limit (17,442 files for the 4,785-page build; small fragments are bundled).

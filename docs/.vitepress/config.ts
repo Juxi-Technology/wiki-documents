@@ -94,7 +94,9 @@ const globalHead = [
   // og:image 逐页注入(产品页=产品卡图,产品中心=旗舰图,其余=品牌 logo),见 transformHead
   ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
   ['meta', { name: 'robots', content: 'index, follow' }],
-  // Page views: Cloudflare Web Analytics (enabled on the Pages project, auto-injected on deploy).
+  // Page views: Cloudflare Web Analytics, manual beacon (site wiki.juxitech.com).
+  // The Pages one-click auto-inject is not used: Wrangler deploys reset build_config.web_analytics_*.
+  ['script', { type: 'module', src: 'https://static.cloudflareinsights.com/beacon.min.js', 'data-cf-beacon': '{"token":"5e8e593d44874c6c952efcdc8846d887"}' }],
   // Custom events: /api/track -> Pages Function -> Workers Analytics Engine (juxi_wiki_events).
 ]
 
