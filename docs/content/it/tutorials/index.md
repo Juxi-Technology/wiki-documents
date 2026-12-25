@@ -333,7 +333,22 @@ Benvenuto nella pagina dei tutorial! Qui puoi trovare tutti i tutorial d'uso dei
     - [Errore di posizione sulla mappa](/it/tutorials/sensors/gps/Map-Location-Error)
 
   - **Tutorial eFlesh**
-    - [Tutorial eFlesh](/it/tutorials/sensors/eflesh/README)
+    - [Guida utente di eFlesh](/it/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [Tutorial passo passo di eFlesh](/it/tutorials/sensors/eflesh/tutorials/README)
+    - [Passo 01: comprendere il sistema eFlesh e l'ambito di utilizzo](/it/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [Passo 02: preparare l'ambiente di esecuzione e i limiti di sicurezza](/it/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [Passo 03: collegare l'hardware (soluzioni: ESP32-S3 e QT Py/SAMD21 ufficiale)](/it/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [Passo 04: compilare e caricare il firmware per entrambe le soluzioni](/it/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [Passo 05: verificare il primo flusso e la visualizzazione in tempo reale](/it/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [Passo 06: acquisire e ispezionare i dati CSV](/it/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [Passo 07: registrare la baseline a vuoto e verificare la mappatura attuale](/it/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [Passo 08: confrontare le baseline di campo zero tra schede 5X](/it/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [Passo 09: eseguire l'inferenza della forza normale e della posizione spaziale](/it/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [Passo 10: usare la notifica di slittamento e comprenderne l'ambito](/it/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [Passo 11: addestrare i modelli ufficiali di caratterizzazione](/it/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [Passo 12: comprendere il codice di ricerca upstream su slittamento e VisuoSkin](/it/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [Passo 13: usare gli strumenti per le strutture in Blender e le risorse ufficiali per le microstrutture](/it/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [Passo 14: risoluzione dei problemi e riferimento dei comandi](/it/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
 
 ### Accessori
 

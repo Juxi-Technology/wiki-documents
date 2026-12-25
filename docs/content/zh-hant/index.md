@@ -77,7 +77,7 @@ lastUpdated: false
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="CSI 攝像頭">
     <span>CSI 攝像頭</span>
   </a>
-  <a :href="withBase('/zh-hant/tutorials/sensors/eflesh/README')" class="home-category-card">
+  <a :href="withBase('/zh-hant/tutorials/sensors/eflesh/eFlesh_User_Guide')" class="home-category-card">
     <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 磁感應模組">
     <span>eFlesh 磁感應模組</span>
   </a>

@@ -333,7 +333,22 @@ Willkommen auf der Tutorials-Seite! Hier finden Sie alle Tutorials zur Produktnu
     - [Kartenpositionsfehler](/de/tutorials/sensors/gps/Map-Location-Error)
 
   - **eFlesh Tutorials**
-    - [eFlesh Tutorials](/de/tutorials/sensors/eflesh/README)
+    - [eFlesh-Benutzerhandbuch](/de/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [eFlesh-Schritt-für-Schritt-Tutorials](/de/tutorials/sensors/eflesh/tutorials/README)
+    - [Schritt 01: eFlesh-System und Anwendungsbereich verstehen](/de/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [Schritt 02: Laufzeitumgebung und Sicherheitsgrenzen vorbereiten](/de/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [Schritt 03: Hardware anschließen (Varianten ESP32-S3 und offizielles QT Py/SAMD21)](/de/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [Schritt 04: Firmware für beide Varianten bauen und flashen](/de/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [Schritt 05: Ersten Datenstrom und Live-Visualisierung prüfen](/de/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [Schritt 06: CSV-Daten erfassen und prüfen](/de/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [Schritt 07: Nullast-Basislinie aufzeichnen und aktuelle Zuordnung prüfen](/de/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [Schritt 08: Nullfeld-Basislinien verschiedener 5X-Platinen vergleichen](/de/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [Schritt 09: Inferenz für Normalkraft und räumliche Position ausführen](/de/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [Schritt 10: Schlupfmeldung verwenden und Geltungsbereich des Alarms verstehen](/de/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [Schritt 11: Die offiziellen Charakterisierungsmodelle trainieren](/de/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [Schritt 12: Upstream-Schlupftraining und VisuoSkin-Forschungscode verstehen](/de/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [Schritt 13: Blender-Strukturwerkzeuge und offizielle Mikrostrukturressourcen verwenden](/de/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [Schritt 14: Fehlerbehebung und Befehlsreferenz](/de/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
 
 ### Zubehör
 

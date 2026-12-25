@@ -333,7 +333,22 @@ description: "Juxi Technology Wiki のチュートリアル一覧。ロボット
     - [地図の位置誤差](/ja/tutorials/sensors/gps/Map-Location-Error)
 
   - **eFlesh チュートリアル**
-    - [eFlesh チュートリアル](/ja/tutorials/sensors/eflesh/README)
+    - [eFlesh ユーザーガイド](/ja/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [eFlesh ステップ形式チュートリアル](/ja/tutorials/sensors/eflesh/tutorials/README)
+    - [ステップ 01：eFlesh システムと適用範囲を理解する](/ja/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [ステップ 02：実行環境を整え、安全上の境界を確認する](/ja/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [ステップ 03：ハードウェアを接続する（ESP32-S3 と公式 QT Py/SAMD21 ルート）](/ja/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [ステップ 04：両ルートのファームウェアをビルドして書き込む](/ja/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [ステップ 05：最初のストリームとリアルタイム可視化を確認する](/ja/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [ステップ 06：CSV データを記録して確認する](/ja/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [ステップ 07：無負荷ベースラインを記録し、現在のマッピングを確認する](/ja/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [ステップ 08：5X ボード間でゼロ磁場ベースラインを比較する](/ja/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [ステップ 09：法線力と空間位置の推論を実行する](/ja/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [ステップ 10：滑り通知を使用し、警告の範囲を理解する](/ja/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [ステップ 11：公式の特性評価モデルを学習する](/ja/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [ステップ 12：アップストリームの滑り学習と VisuoSkin 研究コードを理解する](/ja/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [ステップ 13：Blender 構造ツールと公式の微細構造リソースを使用する](/ja/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [ステップ 14：トラブルシューティングとコマンドリファレンス](/ja/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
 
 ### アクセサリー
 

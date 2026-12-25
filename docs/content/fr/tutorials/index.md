@@ -333,7 +333,22 @@ Bienvenue sur la page Tutoriels ! Vous y trouverez tous les tutoriels d'utilisat
     - [Erreur de localisation sur la carte](/fr/tutorials/sensors/gps/Map-Location-Error)
 
   - **Tutoriels eFlesh**
-    - [Tutoriels eFlesh](/fr/tutorials/sensors/eflesh/README)
+    - [Guide d'utilisation eFlesh](/fr/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [Tutoriels eFlesh pas à pas](/fr/tutorials/sensors/eflesh/tutorials/README)
+    - [Étape 01 : Comprendre le système eFlesh et son périmètre d'utilisation](/fr/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [Étape 02 : Préparer l'environnement d'exécution et les limites de sécurité](/fr/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [Étape 03 : Connecter le matériel (variante ESP32-S3 et variante officielle QT Py/SAMD21)](/fr/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [Étape 04 : Compiler et programmer le micrologiciel pour les deux variantes](/fr/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [Étape 05 : Vérifier le premier flux et la visualisation en temps réel](/fr/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [Étape 06 : Enregistrer et inspecter les données CSV](/fr/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [Étape 07 : Enregistrer la ligne de base à vide et vérifier la correspondance actuelle des canaux](/fr/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [Étape 08 : Comparer les lignes de base au champ nul des cartes 5X](/fr/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [Étape 09 : Exécuter l'inférence de force normale et de position spatiale](/fr/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [Étape 10 : Utiliser la notification de glissement et comprendre la portée des alertes](/fr/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [Étape 11 : Entraîner les modèles officiels de caractérisation](/fr/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [Étape 12 : Comprendre l'entraînement au glissement en amont et le code de recherche VisuoSkin](/fr/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [Étape 13 : Utiliser les outils Blender de structure et les ressources officielles de microstructure](/fr/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [Étape 14 : Dépannage et référence des commandes](/fr/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
 
 ### Accessoires
 

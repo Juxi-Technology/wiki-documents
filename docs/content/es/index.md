@@ -76,7 +76,7 @@ lastUpdated: false
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="Cámara CSI IMX219 79°">
     <span>Cámara CSI IMX219 79°</span>
   </a>
-  <a :href="withBase('/es/tutorials/sensors/eflesh/README')" class="home-category-card">
+  <a :href="withBase('/es/tutorials/sensors/eflesh/eFlesh_User_Guide')" class="home-category-card">
     <img :src="withBase('/images/categories/eFlesh.png')" alt="Módulo sensor magnético eFlesh">
     <span>Módulo sensor magnético eFlesh</span>
   </a>

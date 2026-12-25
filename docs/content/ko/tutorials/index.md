@@ -333,7 +333,22 @@ description: "Juxi Technology 튜토리얼 — 로봇 암과 액세서리, 센�
     - [지도 위치 오차](/ko/tutorials/sensors/gps/Map-Location-Error)
 
   - **eFlesh 튜토리얼**
-    - [eFlesh 튜토리얼](/ko/tutorials/sensors/eflesh/README)
+    - [eFlesh 사용자 가이드](/ko/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [eFlesh 단계별 튜토리얼](/ko/tutorials/sensors/eflesh/tutorials/README)
+    - [01단계: eFlesh 시스템 및 사용 범위 이해](/ko/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [02단계: 실행 환경 및 안전 경계 준비](/ko/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [03단계: 하드웨어 연결(ESP32-S3 및 공식 QT Py/SAMD21 경로)](/ko/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [04단계: 두 경로용 펌웨어 빌드 및 플래시](/ko/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [05단계: 첫 스트림 및 실시간 시각화 확인](/ko/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [06단계: CSV 데이터 캡처 및 검사](/ko/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [07단계: 무부하 기준값 기록 및 현재 매핑 확인](/ko/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [08단계: 5X 보드 간 제로 자기장 기준값 비교](/ko/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [09단계: 법선력 및 공간 위치 추론 실행](/ko/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [10단계: 슬립 알림 사용 및 경보 범위 이해](/ko/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [11단계: 공식 특성 평가 모델 학습](/ko/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [12단계: 업스트림 슬립 학습 및 VisuoSkin 연구 코드 이해](/ko/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [13단계: Blender 구조 도구 및 공식 미세 구조 리소스 사용](/ko/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [14단계: 문제 해결 및 명령 참조](/ko/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
 
 ### 액세서리
 

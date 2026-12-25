@@ -67,7 +67,7 @@ GPS & 北斗定位模組全平台教程:51 單片機、Arduino、STM32、Jetson�
 
 ### eFlesh 使用教程
 
-- [eFlesh 使用教程](./eflesh/README.md)
+- [eFlesh 使用教程](./eflesh/eFlesh_User_Guide.md)
 
 ---
 

@@ -407,7 +407,22 @@ Bem-vindo à página de Tutoriais! Aqui você encontra todos os tutoriais de uso
     - [Erro de localização no mapa](/pt-br/tutorials/sensors/gps/Map-Location-Error)
 
   - **Tutoriais eFlesh**
-    - [Tutoriais eFlesh](/pt-br/tutorials/sensors/eflesh/README)
+    - [Manual do usuário do eFlesh](/pt-br/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [Tutoriais passo a passo do eFlesh](/pt-br/tutorials/sensors/eflesh/tutorials/README)
+    - [Etapa 01: Entenda o sistema eFlesh e o escopo de uso](/pt-br/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [Etapa 02: Prepare o ambiente de execução e os limites de segurança](/pt-br/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [Etapa 03: Conecte o hardware (rota ESP32-S3 e rota oficial QT Py/SAMD21)](/pt-br/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [Etapa 04: Compile e grave o firmware para as duas rotas](/pt-br/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [Etapa 05: Verifique o primeiro fluxo e a visualização em tempo real](/pt-br/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [Etapa 06: Capture e inspecione dados CSV](/pt-br/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [Etapa 07: Registre a linha de base sem carga e verifique o mapeamento atual](/pt-br/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [Etapa 08: Compare as linhas de base de campo zero entre placas 5X](/pt-br/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [Etapa 09: Execute a inferência de força normal e posição espacial](/pt-br/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [Etapa 10: Use a notificação de deslizamento e entenda o escopo do alerta](/pt-br/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [Etapa 11: Treine os modelos de caracterização oficiais](/pt-br/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [Etapa 12: Entenda o treinamento de deslizamento do projeto original e o código de pesquisa VisuoSkin](/pt-br/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [Etapa 13: Use as ferramentas estruturais do Blender e os recursos oficiais de microestrutura](/pt-br/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [Etapa 14: Solução de problemas e referência de comandos](/pt-br/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
 
 ## Como Usar
 

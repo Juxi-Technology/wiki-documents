@@ -67,7 +67,7 @@ Tutoriels multiplateformes du module GPS & BeiDou : 51 MCU, Arduino, STM32, Jets
 
 ### Tutoriels eFlesh
 
-- [Tutoriels eFlesh](./eflesh/README.md)
+- [Tutoriels eFlesh](./eflesh/eFlesh_User_Guide.md)
 
 ---
 

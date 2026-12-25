@@ -407,7 +407,22 @@ Bem-vindo à página de Tutoriais! Aqui você encontra todos os tutoriais de uso
     - [Erro de localização no mapa](/pt-pt/tutorials/sensors/gps/Map-Location-Error)
 
   - **Tutoriais eFlesh**
-    - [Tutoriais eFlesh](/pt-pt/tutorials/sensors/eflesh/README)
+    - [Guia do utilizador do eFlesh](/pt-pt/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [Tutoriais passo a passo do eFlesh](/pt-pt/tutorials/sensors/eflesh/tutorials/README)
+    - [Passo 01: Compreender o sistema eFlesh e o âmbito de utilização](/pt-pt/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [Passo 02: Preparar o ambiente de execução e os limites de segurança](/pt-pt/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [Passo 03: Ligar o hardware (via ESP32-S3 e via oficial QT Py/SAMD21)](/pt-pt/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [Passo 04: Compilar e gravar firmware para ambas as vias](/pt-pt/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [Passo 05: Verificar o primeiro fluxo de dados e a visualização em tempo real](/pt-pt/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [Passo 06: Capturar e inspecionar dados CSV](/pt-pt/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [Passo 07: Registar a linha de base sem carga e verificar o mapeamento atual](/pt-pt/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [Passo 08: Comparar linhas de base de campo nulo entre placas 5X](/pt-pt/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [Passo 09: Executar a inferência de força normal e de posição espacial](/pt-pt/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [Passo 10: Utilizar a notificação de escorregamento e compreender o âmbito do alerta](/pt-pt/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [Passo 11: Treinar os modelos oficiais de caracterização](/pt-pt/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [Passo 12: Compreender o treino de escorregamento a montante e o código de investigação VisuoSkin](/pt-pt/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [Passo 13: Utilizar as ferramentas de estrutura em Blender e os recursos oficiais de microestrutura](/pt-pt/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [Passo 14: Resolução de problemas e referência de comandos](/pt-pt/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
 
 ## Como Usar
 

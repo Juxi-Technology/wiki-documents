@@ -67,7 +67,7 @@ GPS & 베이더우 모듈 전 플랫폼 튜토리얼: 51 MCU, Arduino, STM32, Je
 
 ### eFlesh 튜토리얼
 
-- [eFlesh 튜토리얼](./eflesh/README.md)
+- [eFlesh 튜토리얼](./eflesh/eFlesh_User_Guide.md)
 
 ---
 

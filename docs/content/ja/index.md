@@ -76,7 +76,7 @@ lastUpdated: false
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="IMX219 CSI カメラ">
     <span>IMX219 CSI カメラ</span>
   </a>
-  <a :href="withBase('/ja/tutorials/sensors/eflesh/README')" class="home-category-card">
+  <a :href="withBase('/ja/tutorials/sensors/eflesh/eFlesh_User_Guide')" class="home-category-card">
     <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 磁気センサーモジュール">
     <span>eFlesh 磁気センサーモジュール</span>
   </a>

@@ -76,7 +76,7 @@ lastUpdated: false
     <img :src="withBase('/images/categories/CSI-Camera.png')" alt="CSI 카메라">
     <span>CSI 카메라</span>
   </a>
-  <a :href="withBase('/ko/tutorials/sensors/eflesh/README')" class="home-category-card">
+  <a :href="withBase('/ko/tutorials/sensors/eflesh/eFlesh_User_Guide')" class="home-category-card">
     <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 자기 센서 모듈">
     <span>eFlesh 자기 센서 모듈</span>
   </a>

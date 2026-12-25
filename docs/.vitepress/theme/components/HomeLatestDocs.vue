@@ -52,8 +52,7 @@ const CARDS: Card[] = [
   { href: 'tutorials/accessories/csi-camera/01-Jetson-CSI-Setup', cat: 'vision', img: 'CSI-Camera.png' },
   { href: 'tutorials/robot-arms/sr-support/', cat: 'robot', img: 'SR-Support.png' },
   {
-    href: 'tutorials/sensors/eflesh/README',
-    hrefs: { en: 'tutorials/sensors/eflesh/eFlesh_User_Guide', 'zh-CN': 'tutorials/sensors/eflesh/eFlesh_User_Guide' },
+    href: 'tutorials/sensors/eflesh/eFlesh_User_Guide',
     cat: 'sensor',
     img: 'eFlesh.png',
   },

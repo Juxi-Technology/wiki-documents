@@ -407,7 +407,22 @@ head:
     - [地圖定位誤差排查](/zh-hant/tutorials/sensors/gps/Map-Location-Error)
 
   - **eFlesh 使用教程**
-    - [eFlesh 使用教程](/zh-hant/tutorials/sensors/eflesh/README)
+    - [eFlesh 使用指南](/zh-hant/tutorials/sensors/eflesh/eFlesh_User_Guide)
+    - [eFlesh 逐步教學](/zh-hant/tutorials/sensors/eflesh/tutorials/README)
+    - [步驟 01：瞭解 eFlesh 系統與使用範圍](/zh-hant/tutorials/sensors/eflesh/tutorials/01_project_overview)
+    - [步驟 02：準備執行環境與安全界限](/zh-hant/tutorials/sensors/eflesh/tutorials/02_environment_and_safety)
+    - [步驟 03：連接硬體（ESP32-S3 與官方 QT Py/SAMD21 路線）](/zh-hant/tutorials/sensors/eflesh/tutorials/03_hardware_connections)
+    - [步驟 04：為兩條路線建置並燒錄韌體](/zh-hant/tutorials/sensors/eflesh/tutorials/04_build_and_flash)
+    - [步驟 05：驗證首次串流與即時視覺化](/zh-hant/tutorials/sensors/eflesh/tutorials/05_stream_and_visualize)
+    - [步驟 06：擷取並檢查 CSV 資料](/zh-hant/tutorials/sensors/eflesh/tutorials/06_capture_csv)
+    - [步驟 07：記錄空載基線並確認目前對應](/zh-hant/tutorials/sensors/eflesh/tutorials/07_calibration_and_mapping)
+    - [步驟 08：比較不同 5X 板卡的零場基線](/zh-hant/tutorials/sensors/eflesh/tutorials/08_compare_boards)
+    - [步驟 09：執行法向力與空間位置推論](/zh-hant/tutorials/sensors/eflesh/tutorials/09_model_inference)
+    - [步驟 10：使用滑移通知並瞭解警報範圍](/zh-hant/tutorials/sensors/eflesh/tutorials/10_slip_detection)
+    - [步驟 11：訓練官方特性分析模型](/zh-hant/tutorials/sensors/eflesh/tutorials/11_characterization_training)
+    - [步驟 12：瞭解上游滑移訓練與 VisuoSkin 研究程式碼](/zh-hant/tutorials/sensors/eflesh/tutorials/12_upstream_research)
+    - [步驟 13：使用 Blender 結構工具與官方微結構資源](/zh-hant/tutorials/sensors/eflesh/tutorials/13_structure_and_microstructure)
+    - [步驟 14：疑難排解與指令參考](/zh-hant/tutorials/sensors/eflesh/tutorials/14_troubleshooting_reference)
 
 ## 如何使用
 
