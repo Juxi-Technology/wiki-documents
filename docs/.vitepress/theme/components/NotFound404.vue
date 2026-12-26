@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted } from 'vue'
-import { trackWikiEvent } from '../analytics'
+import { computed } from 'vue'
 import SearchModal from './SearchModal.vue'
 
 // 9 语文案(未命中语言回退英文)
@@ -43,9 +42,6 @@ const t = computed(() => {
 
 const base = computed(() => (match ? '/' + match[1] + '/' : '/'))
 
-onMounted(() => {
-  trackWikiEvent('wiki_404')
-})
 </script>
 
 <template>
