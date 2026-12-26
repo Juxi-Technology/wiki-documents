@@ -136,14 +136,14 @@ function addFeedback() {
 
 let sidebarScrolledFor = ''
 function scrollSidebarToActive() {
-  if (sidebarScrolledFor === location.pathname) return
   const sb = document.querySelector('.VPSidebar')
-  if (!sb) return
+  if (!sb) { sidebarScrolledFor = ''; return }
   const active = sb.querySelector('a[aria-current="page"]')
-  if (!active) return
+  if (!active) { sidebarScrolledFor = ''; return }
   // Wait for the sidebar to finish updating to this route (old active may linger).
   const norm = (s) => decodeURIComponent(s).replace(/\/+$/, '') || '/'
   if (norm(active.getAttribute('href') || '') !== norm(location.pathname)) return
+  if (sidebarScrolledFor === location.pathname) return
   if (!sb.clientHeight) return
   const sr = sb.getBoundingClientRect()
   const ar = active.getBoundingClientRect()
