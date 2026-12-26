@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import { useData, useRoute } from 'vitepress'
 
-const { site } = useData()
+const { site, lang } = useData()
 const route = useRoute()
 const open = ref(false)
 
@@ -26,6 +26,12 @@ const current = computed(() => {
   if (matched.length) return matched[0]
   return LANGS[0] // 无前缀 = English root
 })
+const SWITCH_LABELS: Record<string, string> = {
+  'zh-CN': '切换语言', 'zh-HK': '切換語言', ja: '言語を切り替え', ko: '언어 전환', de: 'Sprache wechseln',
+  fr: 'Changer de langue', es: 'Cambiar idioma', it: 'Cambia lingua', 'pt-BR': 'Mudar de idioma', 'pt-PT': 'Mudar de idioma',
+}
+// WCAG 2.5.3 (Label in Name): include the visible current-language text in the accessible name.
+const switchLabel = computed(() => `${SWITCH_LABELS[lang.value || ''] || 'Switch Language'} — ${current.value.text}`)
 
 function switchTo(code: string) {
   const base = (site.value.base || '/').replace(/\/$/, '')
@@ -55,7 +61,7 @@ function switchTo(code: string) {
 
 <template>
   <div class="lang-switcher" @mouseleave="open = false">
-    <button class="lang-btn" :aria-label="(lang === 'zh-CN' ? '切换语言' : lang === 'zh-HK' ? '切換語言' : lang === 'ja' ? '言語を切り替え' : lang === 'ko' ? '언어 전환' : lang === 'de' ? 'Sprache wechseln' : lang === 'fr' ? 'Changer de langue' : lang === 'es' ? 'Cambiar idioma' : lang === 'it' ? 'Cambia lingua' : lang?.startsWith('pt') ? 'Mudar de idioma' : 'Switch Language')" @click="open = !open">
+    <button class="lang-btn" :aria-label="switchLabel" :aria-expanded="open" @click="open = !open">
       <span class="lang-globe">🌐</span>
       <span class="lang-current">{{ current.text }}</span>
       <span class="lang-arrow">▾</span>
