@@ -33,13 +33,13 @@ description: "二自由度摄像头云台故障排除：解决舵机、串口与
 **解决方法：**
 修改 `src/trackers/tracking_controller.py` 中的 `calculate_move` 方法，对相应参数取反：
 
-# 如果左右反了
+#### 如果左右反了
 
 ```python
 delta_pan = -int(self.kp_pan * err_x)
 ```
 
-# 如果上下反了
+#### 如果上下反了
 
 ```python
 delta_tilt = -int(self.kp_tilt * err_y)

@@ -5,7 +5,7 @@ description: "Envie o conjunto de dados coletado para o Hugging Face: compare o 
 
 # Enviar o conjunto de dados para o HuggingFace (opcional)
 
-# Método 1: envio local (não recomendado, velocidade de upload lenta)
+## Método 1: envio local (não recomendado, velocidade de upload lenta)
 
 - Envio automático
 
@@ -27,23 +27,23 @@ Tanto no envio automático quanto no manual, a velocidade de upload é muito len
 
 Porque o servidor do HuggingFace está no exterior
 
-# Método 2: envio pela plataforma de GPU na nuvem (recomendado)
+## Método 2: envio pela plataforma de GPU na nuvem (recomendado)
 
-## Fazer login na plataforma de GPU na nuvem Featurize
+### Fazer login na plataforma de GPU na nuvem Featurize
 
 https://featurize\.cn?s=d7ce99f842414bfcaea5662a97581bd1
 
 Diga ao atendimento que você é fã do Zihao Xiong, da Tongji, para receber um cupom de crédito
 
-## Iniciar uma instância de GPU na nuvem
+### Iniciar uma instância de GPU na nuvem
 
-## Enviar o pacote compactado do conjunto de dados para `Conjuntos de dados`
+### Enviar o pacote compactado do conjunto de dados para `Conjuntos de dados`
 
-## Copiar o comando de download da instância
+### Copiar o comando de download da instância
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-7dof/07-data-collection/4.png)
 
-## Executar na linha de comando da instância de GPU na nuvem
+### Executar na linha de comando da instância de GPU na nuvem
 
 ```Shell
 pip install httpx
@@ -53,7 +53,7 @@ unzip lerobot_my_dataset_a.zip
 hf auth login
 ```
 
-## Enviar o conjunto de dados para o HuggingFace
+### Enviar o conjunto de dados para o HuggingFace
 
 Crie um arquivo `upload_dataset.py` com o seguinte conteúdo
 
@@ -87,7 +87,7 @@ hf upload Tommymy/lerobot_my_dataset_a lerobot_my_dataset_a / --repo-type=datase
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-06-Data-Collection-HF-Dataset-Upload/4.png)
 
-# Ver o conjunto de dados no HuggingFace
+## Ver o conjunto de dados no HuggingFace
 
 https://huggingface\.co/datasets/Tommymy/lerobot\_my\_dataset\_a
 

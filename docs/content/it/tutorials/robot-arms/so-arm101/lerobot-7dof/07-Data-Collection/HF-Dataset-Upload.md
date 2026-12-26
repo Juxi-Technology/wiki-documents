@@ -5,7 +5,7 @@ description: "Due metodi per caricare il dataset su HuggingFace: caricamento loc
 
 # Caricare il dataset su HuggingFace (opzionale)
 
-# Metodo 1: caricamento locale (non consigliato, velocità di caricamento bassa)
+## Metodo 1: caricamento locale (non consigliato, velocità di caricamento bassa)
 
 - Caricamento automatico
 
@@ -27,23 +27,23 @@ Sia con il caricamento automatico sia con quello manuale, la velocità di carica
 
 Perché i server di HuggingFace si trovano all'estero
 
-# Metodo 2: caricamento tramite piattaforma GPU cloud (consigliato)
+## Metodo 2: caricamento tramite piattaforma GPU cloud (consigliato)
 
-## Accedere alla piattaforma GPU cloud Featurize
+### Accedere alla piattaforma GPU cloud Featurize
 
 https://featurize\.cn?s=d7ce99f842414bfcaea5662a97581bd1
 
 Di' al servizio clienti di essere un fan di Tongji Zihao Xiong per ricevere un buono sconto
 
-## Avviare un'istanza GPU cloud
+### Avviare un'istanza GPU cloud
 
-## Caricare l'archivio compresso del dataset in `dataset`
+### Caricare l'archivio compresso del dataset in `dataset`
 
-## Copiare il comando di download dell'istanza
+### Copiare il comando di download dell'istanza
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-7dof/07-data-collection/4.png)
 
-## Eseguire dalla riga di comando dell'istanza GPU cloud
+### Eseguire dalla riga di comando dell'istanza GPU cloud
 
 ```Shell
 pip install httpx
@@ -53,7 +53,7 @@ unzip lerobot_my_dataset_a.zip
 hf auth login
 ```
 
-## Caricare il dataset su HuggingFace
+### Caricare il dataset su HuggingFace
 
 Crea il file `upload_dataset.py` con il seguente contenuto
 
@@ -87,7 +87,7 @@ hf upload Tommymy/lerobot_my_dataset_a lerobot_my_dataset_a / --repo-type=datase
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-06-Data-Collection-HF-Dataset-Upload/4.png)
 
-# Visualizzare il dataset su HuggingFace
+## Visualizzare il dataset su HuggingFace
 
 https://huggingface\.co/datasets/Tommymy/lerobot\_my\_dataset\_a
 

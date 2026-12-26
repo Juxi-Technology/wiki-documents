@@ -5,7 +5,7 @@ description: "Téléversez votre jeu de données sur HuggingFace : téléverseme
 
 # Téléverser le dataset sur HuggingFace (facultatif)
 
-# Méthode 1 : téléversement local (non recommandé, débit de téléversement lent)
+## Méthode 1 : téléversement local (non recommandé, débit de téléversement lent)
 
 - Téléversement automatique
 
@@ -27,23 +27,23 @@ Que ce soit en téléversement automatique ou manuel, le débit est très lent (
 
 Car les serveurs HuggingFace sont à l'étranger
 
-# Méthode 2 : téléversement via la plateforme de GPU cloud (recommandé)
+## Méthode 2 : téléversement via la plateforme de GPU cloud (recommandé)
 
-## Se connecter à la plateforme de GPU cloud Featurize
+### Se connecter à la plateforme de GPU cloud Featurize
 
 https://featurize\.cn?s=d7ce99f842414bfcaea5662a97581bd1
 
 Dites au service client que vous êtes fan de Tongji Zihao pour recevoir un bon d'achat
 
-## Lancer une instance de GPU cloud
+### Lancer une instance de GPU cloud
 
-## Téléverser l'archive du dataset dans `Jeux de données`
+### Téléverser l'archive du dataset dans `Jeux de données`
 
-## Copier la commande de téléchargement de l'instance
+### Copier la commande de téléchargement de l'instance
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-7dof/07-data-collection/4.png)
 
-## Exécuter dans la ligne de commande de l'instance de GPU cloud
+### Exécuter dans la ligne de commande de l'instance de GPU cloud
 
 ```Shell
 pip install httpx
@@ -53,7 +53,7 @@ unzip lerobot_my_dataset_a.zip
 hf auth login
 ```
 
-## Téléverser le dataset sur HuggingFace
+### Téléverser le dataset sur HuggingFace
 
 Créez le fichier `upload_dataset.py` avec le contenu suivant
 
@@ -87,7 +87,7 @@ hf upload Tommymy/lerobot_my_dataset_a lerobot_my_dataset_a / --repo-type=datase
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-06-Data-Collection-HF-Dataset-Upload/4.png)
 
-# Consulter le dataset sur HuggingFace
+## Consulter le dataset sur HuggingFace
 
 https://huggingface\.co/datasets/Tommymy/lerobot\_my\_dataset\_a
 

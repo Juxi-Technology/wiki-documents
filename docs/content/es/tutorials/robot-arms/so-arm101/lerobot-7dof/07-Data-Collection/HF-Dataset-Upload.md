@@ -5,7 +5,7 @@ description: "Sube el conjunto de datos a HuggingFace mediante la subida local o
 
 # Subir el conjunto de datos a HuggingFace (opcional)
 
-# Método 1: subida local (no recomendado, velocidad de subida lenta)
+## Método 1: subida local (no recomendado, velocidad de subida lenta)
 
 - Subida automática
 
@@ -27,23 +27,23 @@ Tanto la subida automática como la manual son muy lentas (cien KB por segundo)
 
 Porque los servidores de HuggingFace están en el extranjero
 
-# Método 2: subida desde la plataforma de GPU en la nube (recomendado)
+## Método 2: subida desde la plataforma de GPU en la nube (recomendado)
 
-## Iniciar sesión en la plataforma de GPU en la nube Featurize
+### Iniciar sesión en la plataforma de GPU en la nube Featurize
 
 https://featurize\.cn?s=d7ce99f842414bfcaea5662a97581bd1
 
 Dile al servicio de atención al cliente que eres seguidor de Tongji Zihao y podrás reclamar un cupón
 
-## Iniciar una instancia de GPU en la nube
+### Iniciar una instancia de GPU en la nube
 
-## Subir el paquete comprimido del conjunto de datos a `Conjuntos de datos`
+### Subir el paquete comprimido del conjunto de datos a `Conjuntos de datos`
 
-## Copiar el comando de descarga de la instancia
+### Copiar el comando de descarga de la instancia
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-7dof/07-data-collection/4.png)
 
-## Ejecutar en la línea de comandos de la instancia de GPU en la nube
+### Ejecutar en la línea de comandos de la instancia de GPU en la nube
 
 ```Shell
 pip install httpx
@@ -53,7 +53,7 @@ unzip lerobot_my_dataset_a.zip
 hf auth login
 ```
 
-## Subir el conjunto de datos a HuggingFace
+### Subir el conjunto de datos a HuggingFace
 
 Crea el archivo `upload_dataset.py` con el siguiente contenido
 
@@ -87,7 +87,7 @@ hf upload Tommymy/lerobot_my_dataset_a lerobot_my_dataset_a / --repo-type=datase
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-06-Data-Collection-HF-Dataset-Upload/4.png)
 
-# Ver el conjunto de datos en HuggingFace
+## Ver el conjunto de datos en HuggingFace
 
 https://huggingface\.co/datasets/Tommymy/lerobot\_my\_dataset\_a
 

@@ -5,7 +5,7 @@ description: "Antes de empezar el curso de 7 ejes: confirme el mapeo de servos y
 
 # Tutorial del brazo robótico SO\-ARM101 de 7 ejes
 
-# SO\-ARM101 7\-DOF · Preparación previa
+## SO\-ARM101 7\-DOF · Preparación previa
 
 > Esta guía está dirigida a quienes, tras convertir el **SO\-ARM101 de 6 servos a 7 servos**, quieren ejecutar el flujo completo con LeRobot (calibración → grabación → entrenamiento → despliegue).
 > Código correspondiente: este repositorio (`lerobot-7dof`), un fork del lerobot oficial en el que solo se han modificado las configuraciones de motores relacionadas con SO.

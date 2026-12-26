@@ -5,7 +5,7 @@ description: "Before you start the 7-DOF course: confirm your servo and joint ma
 
 # SO\-ARM101 Robotic Arm 7-DOF Tutorial
 
-# SO\-ARM101 7\-DOF · Preparation Before You Start
+## SO\-ARM101 7\-DOF · Preparation Before You Start
 
 > This guide is for users who have modified the **SO\-ARM101 from 6 servos to 7 servos** and want to run the complete workflow in LeRobot (calibrate → record → train → deploy).
 > Corresponding code: this repository (`lerobot-7dof`), a fork of the official lerobot with only the SO-related motor configuration changed.

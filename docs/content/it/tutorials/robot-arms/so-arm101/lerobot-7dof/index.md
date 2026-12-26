@@ -5,7 +5,7 @@ description: "Prima di iniziare il corso a 7DOF: verifica della mappatura tra se
 
 # SO\-ARM101 Braccio robotico 7 assi · Tutorial
 
-# SO\-ARM101 7\-DOF · Preparativi prima dell'esecuzione
+## SO\-ARM101 7\-DOF · Preparativi prima dell'esecuzione
 
 > Questa guida è rivolta a chi, dopo aver **convertito il SO\-ARM101 da 6 servomotori a 7 servomotori**, vuole percorrere l'intero flusso con LeRobot (calibrazione → registrazione → addestramento → deployment).
 > Codice di riferimento: questo repository (`lerobot-7dof`), un fork del lerobot ufficiale in cui sono state modificate solo le configurazioni dei motori SO.

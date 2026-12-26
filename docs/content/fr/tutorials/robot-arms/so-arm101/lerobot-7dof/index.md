@@ -5,7 +5,7 @@ description: "Avant le cours 7-DOF : vérifiez vos servos et articulations, les 
 
 # Tutoriel du bras SO\-ARM101 à 7 axes
 
-# SO\-ARM101 7\-DOF · Préparation avant exécution
+## SO\-ARM101 7\-DOF · Préparation avant exécution
 
 > Ce document s'adresse à ceux qui, après avoir transformé le **SO\-ARM101 de 6 servos en 7 servos**, exécutent tout le flux avec LeRobot (calibration → enregistrement → entraînement → déploiement).
 > Code correspondant : ce dépôt (`lerobot-7dof`), un fork du lerobot officiel qui ne modifie que la configuration des moteurs SO.

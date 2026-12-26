@@ -5,7 +5,7 @@ description: "Upload a collected dataset to Hugging Face, either slowly from the
 
 # Upload Dataset to HuggingFace (Optional)
 
-# Method 1: Local upload (not recommended, slow upload speed)
+## Method 1: Local upload (not recommended, slow upload speed)
 
 - Automatic upload
 
@@ -27,23 +27,23 @@ Whether automatic or manual, the upload speed is very slow (one hundred KB per s
 
 Because the HuggingFace servers are overseas
 
-# Method 2: Upload via a cloud GPU platform (recommended)
+## Method 2: Upload via a cloud GPU platform (recommended)
 
-## Log in to the cloud GPU platform Featurize
+### Log in to the cloud GPU platform Featurize
 
 https://featurize\.cn?s=d7ce99f842414bfcaea5662a97581bd1
 
 Tell customer service that you are a fan of "Tongji Zihao" to claim a voucher
 
-## Start a cloud GPU instance
+### Start a cloud GPU instance
 
-## Upload the dataset archive to `Datasets`
+### Upload the dataset archive to `Datasets`
 
-## Copy the instance download command
+### Copy the instance download command
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-7dof/07-data-collection/4.png)
 
-## Run in the command line of the cloud GPU instance
+### Run in the command line of the cloud GPU instance
 
 ```Shell
 pip install httpx
@@ -53,7 +53,7 @@ unzip lerobot_my_dataset_a.zip
 hf auth login
 ```
 
-## Upload the dataset to HuggingFace
+### Upload the dataset to HuggingFace
 
 Create an `upload_dataset.py` file with the following content
 
@@ -87,7 +87,7 @@ hf upload Tommymy/lerobot_my_dataset_a lerobot_my_dataset_a / --repo-type=datase
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-06-Data-Collection-HF-Dataset-Upload/4.png)
 
-# View the dataset on HuggingFace
+## View the dataset on HuggingFace
 
 https://huggingface\.co/datasets/Tommymy/lerobot\_my\_dataset\_a
 

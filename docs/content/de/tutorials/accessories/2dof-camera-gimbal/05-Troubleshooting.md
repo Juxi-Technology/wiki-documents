@@ -33,13 +33,13 @@ Dieses Kapitel fasst häufige Probleme und ihre Lösungen zusammen und hilft Ihn
 **Lösung:**
 Ändern Sie die Methode `calculate_move` in `src/trackers/tracking_controller.py` und kehren Sie das Vorzeichen des entsprechenden Parameters um:
 
-# Falls Links/Rechts vertauscht ist
+#### Falls Links/Rechts vertauscht ist
 
 ```python
 delta_pan = -int(self.kp_pan * err_x)
 ```
 
-# Falls Oben/Unten vertauscht ist
+#### Falls Oben/Unten vertauscht ist
 
 ```python
 delta_tilt = -int(self.kp_tilt * err_y)

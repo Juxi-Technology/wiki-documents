@@ -33,13 +33,13 @@ Este capítulo resume problemas frequentes e respetivas soluções, para ajudar 
 **Solução:**
 Altere o método `calculate_move` em `src/trackers/tracking_controller.py` e inverta o sinal do parâmetro correspondente:
 
-# Se a esquerda/direita estiver invertida
+#### Se a esquerda/direita estiver invertida
 
 ```python
 delta_pan = -int(self.kp_pan * err_x)
 ```
 
-# Se cima/baixo estiver invertido
+#### Se cima/baixo estiver invertido
 
 ```python
 delta_tilt = -int(self.kp_tilt * err_y)

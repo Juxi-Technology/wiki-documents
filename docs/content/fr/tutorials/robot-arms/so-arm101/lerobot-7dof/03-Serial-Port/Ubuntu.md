@@ -5,21 +5,21 @@ description: "Repérez sous Ubuntu le numéro de port série de chaque bras, bra
 
 # Ubuntu
 
-# Méthode 1 : consultation directe en ligne de commande Linux
+## Méthode 1 : consultation directe en ligne de commande Linux
 
-## Voir le port du périphérique série
+### Voir le port du périphérique série
 
 ```Shell
 ls /dev/ttyACM*
 ```
 
-## Connecter le port USB de l'ordinateur et du bras
+### Connecter le port USB de l'ordinateur et du bras
 
 Branchez d'abord le bras esclave Follower, puis branchez le bras maître Leader
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-02-Serial-Port-Ubuntu/1.png)
 
-# Méthode 2 : outil officiel LeRobot
+## Méthode 2 : outil officiel LeRobot
 
 ```Shell
 lerobot-find-port
@@ -29,13 +29,13 @@ lerobot-find-port
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-02-Serial-Port-Ubuntu/3.png)
 
-# Noter mes ports
+## Noter mes ports
 
 `/dev/ttyACM0` est le numéro de port du périphérique série du bras esclave Follower
 
 `/dev/ttyACM1` est le numéro de port du périphérique série du bras maître Leader
 
-# Accorder les permissions au port
+## Accorder les permissions au port
 
 Permettre à tous les utilisateurs de lire et d'écrire ces périphériques série
 

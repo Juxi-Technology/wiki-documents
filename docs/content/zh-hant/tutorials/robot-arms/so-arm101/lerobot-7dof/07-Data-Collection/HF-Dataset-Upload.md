@@ -5,7 +5,7 @@ description: "本頁比較上傳數據集到 Hugging Face 的兩種方式，說�
 
 # 上傳數據集到HuggingFace（可選）
 
-# 方法一：本地上傳（不推薦，上傳網速慢）
+## 方法一：本地上傳（不推薦，上傳網速慢）
 
 - 自動上傳
 
@@ -27,23 +27,23 @@ hf upload Tommymy/lerobot_my_dataset_a /Users/tommy/.cache/huggingface/lerobot/T
 
 因為HuggingFace服務器在國外
 
-# 方法二：雲GPU平台上傳（推薦）
+## 方法二：雲GPU平台上傳（推薦）
 
-## 登錄雲GPU平台Featurize
+### 登錄雲GPU平台Featurize
 
 https://featurize\.cn?s=d7ce99f842414bfcaea5662a97581bd1
 
 跟客服說是同濟子豪兄粉絲，領取代金券
 
-## 開啟一個雲GPU實例
+### 開啟一個雲GPU實例
 
-## 上傳數據集壓縮包到`數據集`
+### 上傳數據集壓縮包到`數據集`
 
-## 複製實例下載命令
+### 複製實例下載命令
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-7dof/07-data-collection/4.png)
 
-## 在雲GPU實例的命令行中運行
+### 在雲GPU實例的命令行中運行
 
 ```Shell
 pip install httpx
@@ -53,7 +53,7 @@ unzip lerobot_my_dataset_a.zip
 hf auth login
 ```
 
-## 上傳數據集到HuggingFace
+### 上傳數據集到HuggingFace
 
 創建`upload_dataset.py`文件，內容如下
 
@@ -87,7 +87,7 @@ hf upload Tommymy/lerobot_my_dataset_a lerobot_my_dataset_a / --repo-type=datase
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-06-Data-Collection-HF-Dataset-Upload/4.png)
 
-# 查看HuggingFace上的數據集
+## 查看HuggingFace上的數據集
 
 https://huggingface\.co/datasets/Tommymy/lerobot\_my\_dataset\_a
 

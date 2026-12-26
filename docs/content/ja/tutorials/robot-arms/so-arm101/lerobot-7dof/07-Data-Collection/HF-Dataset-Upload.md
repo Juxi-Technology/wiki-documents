@@ -5,7 +5,7 @@ description: "収集したデータセットをHuggingFaceにアップロード�
 
 # データセットをHuggingFaceにアップロード（任意）
 
-# 方法1：ローカルアップロード（非推奨、アップロード速度が遅い）
+## 方法1：ローカルアップロード（非推奨、アップロード速度が遅い）
 
 - 自動アップロード
 
@@ -27,23 +27,23 @@ hf upload Tommymy/lerobot_my_dataset_a /Users/tommy/.cache/huggingface/lerobot/T
 
 HuggingFaceのサーバーが海外にあるためです
 
-# 方法2：クラウドGPUプラットフォームへのアップロード（推奨）
+## 方法2：クラウドGPUプラットフォームへのアップロード（推奨）
 
-## クラウドGPUプラットフォームFeaturizeにログインする
+### クラウドGPUプラットフォームFeaturizeにログインする
 
 https://featurize\.cn?s=d7ce99f842414bfcaea5662a97581bd1
 
 カスタマーサポートに同済子豪兄のファンだと伝えると、代金券を受け取れます
 
-## クラウドGPUインスタンスを起動する
+### クラウドGPUインスタンスを起動する
 
-## データセットの圧縮ファイルを`データセット`にアップロードする
+### データセットの圧縮ファイルを`データセット`にアップロードする
 
-## インスタンスのダウンロードコマンドをコピーする
+### インスタンスのダウンロードコマンドをコピーする
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-7dof/07-data-collection/4.png)
 
-## クラウドGPUインスタンスのコマンドラインで実行する
+### クラウドGPUインスタンスのコマンドラインで実行する
 
 ```Shell
 pip install httpx
@@ -53,7 +53,7 @@ unzip lerobot_my_dataset_a.zip
 hf auth login
 ```
 
-## データセットをHuggingFaceにアップロードする
+### データセットをHuggingFaceにアップロードする
 
 `upload_dataset.py`ファイルを作成し、内容は以下のとおりです
 
@@ -87,7 +87,7 @@ hf upload Tommymy/lerobot_my_dataset_a lerobot_my_dataset_a / --repo-type=datase
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-06-Data-Collection-HF-Dataset-Upload/4.png)
 
-# HuggingFace上のデータセットを確認する
+## HuggingFace上のデータセットを確認する
 
 https://huggingface\.co/datasets/Tommymy/lerobot\_my\_dataset\_a
 

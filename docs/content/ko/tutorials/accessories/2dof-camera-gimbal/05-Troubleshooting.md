@@ -33,13 +33,13 @@ description: "2-DOF 카메라 짐벌 문제 해결: 서보·시리얼·카메라
 **해결 방법:**
 `src/trackers/tracking_controller.py`의 `calculate_move` 메서드에서 해당 파라미터의 부호를 반대로 수정합니다:
 
-# 좌우가 반대인 경우
+#### 좌우가 반대인 경우
 
 ```python
 delta_pan = -int(self.kp_pan * err_x)
 ```
 
-# 상하가 반대인 경우
+#### 상하가 반대인 경우
 
 ```python
 delta_tilt = -int(self.kp_tilt * err_y)

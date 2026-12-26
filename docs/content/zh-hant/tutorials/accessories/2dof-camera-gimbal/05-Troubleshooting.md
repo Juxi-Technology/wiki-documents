@@ -33,13 +33,13 @@ description: "疑難排解二自由度攝影機雲台：修正舵機、序列埠
 **解決方法：**
 修改 `src/trackers/tracking_controller.py` 中的 `calculate_move` 方法，對相應參數取反：
 
-# 如果左右反了
+#### 如果左右反了
 
 ```python
 delta_pan = -int(self.kp_pan * err_x)
 ```
 
-# 如果上下反了
+#### 如果上下反了
 
 ```python
 delta_tilt = -int(self.kp_tilt * err_y)

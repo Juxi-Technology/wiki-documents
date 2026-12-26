@@ -33,13 +33,13 @@ description: "2自由度カメラジンバルのトラブルシューティン�
 **解決方法：**
 `src/trackers/tracking_controller.py` の `calculate_move` メソッドを修正し、該当するパラメータの符号を反転します：
 
-# 左右が逆の場合
+#### 左右が逆の場合
 
 ```python
 delta_pan = -int(self.kp_pan * err_x)
 ```
 
-# 上下が逆の場合
+#### 上下が逆の場合
 
 ```python
 delta_tilt = -int(self.kp_tilt * err_y)

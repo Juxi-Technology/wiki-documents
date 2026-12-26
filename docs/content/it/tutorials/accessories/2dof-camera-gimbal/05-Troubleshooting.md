@@ -33,13 +33,13 @@ Questo capitolo riassume i problemi più comuni e le relative soluzioni, per aiu
 **Soluzioni:**
 Modifica il metodo `calculate_move` in `src/trackers/tracking_controller.py`, invertendo il segno del parametro corrispondente:
 
-# Se la direzione orizzontale (yaw) è invertita
+#### Se la direzione orizzontale (yaw) è invertita
 
 ```python
 delta_pan = -int(self.kp_pan * err_x)
 ```
 
-# Se la direzione verticale (pitch) è invertita
+#### Se la direzione verticale (pitch) è invertita
 
 ```python
 delta_tilt = -int(self.kp_tilt * err_y)

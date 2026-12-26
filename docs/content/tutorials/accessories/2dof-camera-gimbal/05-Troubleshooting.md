@@ -33,13 +33,13 @@ This chapter summarizes common problems and solutions to help users quickly diag
 **Solutions:**
 Modify the `calculate_move` method in `src/trackers/tracking_controller.py` and negate the corresponding parameters:
 
-# If pan is reversed
+#### If pan is reversed
 
 ```python
 delta_pan = -int(self.kp_pan * err_x)
 ```
 
-# If tilt is reversed
+#### If tilt is reversed
 
 ```python
 delta_tilt = -int(self.kp_tilt * err_y)

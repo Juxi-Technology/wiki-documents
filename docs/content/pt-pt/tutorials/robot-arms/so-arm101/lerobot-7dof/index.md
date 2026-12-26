@@ -5,7 +5,7 @@ description: "Antes do curso de 7 eixos: confirme a correspondência entre servo
 
 # Tutorial do braço robótico SO\-ARM101 de 7 eixos
 
-# SO\-ARM101 7\-DOF · Preparação antes da utilização
+## SO\-ARM101 7\-DOF · Preparação antes da utilização
 
 > Este documento destina-se a quem converteu o **SO\-ARM101 de 6 servos para 7 servos** e quer percorrer o fluxo completo no LeRobot (calibração → gravação → treino → implantação).
 > Código correspondente: este repositório (`lerobot-7dof`), um fork do lerobot oficial que apenas altera as configurações dos motores do SO.

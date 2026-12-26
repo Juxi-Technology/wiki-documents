@@ -5,7 +5,7 @@ description: "Vergleicht den langsamen lokalen Upload eines Datensatzes zu Huggi
 
 # Datensatz auf HuggingFace hochladen (optional)
 
-# Methode 1: Lokaler Upload (nicht empfohlen, Upload\-Geschwindigkeit ist langsam)
+## Methode 1: Lokaler Upload (nicht empfohlen, Upload\-Geschwindigkeit ist langsam)
 
 - Automatischer Upload
 
@@ -27,23 +27,23 @@ Ob automatischer oder manueller Upload, die Upload\-Geschwindigkeit ist sehr lan
 
 Weil die HuggingFace\-Server im Ausland stehen
 
-# Methode 2: Upload über die Cloud\-GPU\-Plattform (empfohlen)
+## Methode 2: Upload über die Cloud\-GPU\-Plattform (empfohlen)
 
-## Anmeldung auf der Cloud\-GPU\-Plattform Featurize
+### Anmeldung auf der Cloud\-GPU\-Plattform Featurize
 
 https://featurize\.cn?s=d7ce99f842414bfcaea5662a97581bd1
 
 Sagen Sie dem Kundenservice, dass Sie ein Fan von Tongji Zihaoxiong sind, um einen Gutschein zu erhalten
 
-## Eine Cloud\-GPU\-Instanz starten
+### Eine Cloud\-GPU\-Instanz starten
 
-## Datensatz\-ZIP\-Archiv nach `Datensätze` hochladen
+### Datensatz\-ZIP\-Archiv nach `Datensätze` hochladen
 
-## Kopieren Sie den Download\-Befehl der Instanz
+### Kopieren Sie den Download\-Befehl der Instanz
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-7dof/07-data-collection/4.png)
 
-## Im Kommandozeilenfenster der Cloud\-GPU\-Instanz ausführen
+### Im Kommandozeilenfenster der Cloud\-GPU\-Instanz ausführen
 
 ```Shell
 pip install httpx
@@ -53,7 +53,7 @@ unzip lerobot_my_dataset_a.zip
 hf auth login
 ```
 
-## Datensatz auf HuggingFace hochladen
+### Datensatz auf HuggingFace hochladen
 
 Erstellen Sie die Datei `upload_dataset.py` mit folgendem Inhalt
 
@@ -87,7 +87,7 @@ hf upload Tommymy/lerobot_my_dataset_a lerobot_my_dataset_a / --repo-type=datase
 
 ![image\.png](/images/tutorials/robot-arms/so-arm101/lerobot-06-Data-Collection-HF-Dataset-Upload/4.png)
 
-# Datensatz auf HuggingFace ansehen
+## Datensatz auf HuggingFace ansehen
 
 https://huggingface\.co/datasets/Tommymy/lerobot\_my\_dataset\_a
 

@@ -5,7 +5,7 @@ description: "Vor dem Start des 7-DOF-Kurses: Servo- und Gelenkzuordnung prüfen
 
 # SO\-ARM101 Roboterarm 7\-Achsen Tutorial
 
-# SO\-ARM101 7\-DOF · Vorbereitung vor der Inbetriebnahme
+## SO\-ARM101 7\-DOF · Vorbereitung vor der Inbetriebnahme
 
 > Diese Anleitung richtet sich an Anwender, die den **SO\-ARM101 von 6 Servos auf 7 Servos umgebaut** haben und anschließend mit LeRobot den kompletten Ablauf (Kalibrierung → Aufzeichnung → Training → Deployment) durchlaufen möchten.
 > Zugehöriger Code: dieses Repository (`lerobot-7dof`), ein Fork des offiziellen lerobot, bei dem nur die SO\-relevanten Motorkonfigurationen geändert wurden.

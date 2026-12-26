@@ -5,7 +5,7 @@ description: "Antes de começar: confirme o mapeamento de servos e articulaçõe
 
 # Tutorial do braço robótico SO\-ARM101 de 7 eixos
 
-# SO\-ARM101 7\-DOF · Preparação antes de executar
+## SO\-ARM101 7\-DOF · Preparação antes de executar
 
 > Este documento é destinado a quem converteu o **SO\-ARM101 de 6 servos para 7 servos** e deseja executar o fluxo completo no LeRobot (calibração → gravação → treinamento → implantação).
 > Código correspondente: este repositório (`lerobot-7dof`), que é um fork do lerobot oficial, com alterações apenas na configuração dos motores relacionados ao SO.
