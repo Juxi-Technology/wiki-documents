@@ -100,7 +100,7 @@ füge derselben Definition einen Schlüssel `right` oder `left` hinzu; er übers
 "close": {
   "label": "握拳",
   "positions": [75, 75, 75, 75, 75, 75, 18, 18],   // von beiden Händen gemeinsam genutzt
-  "right":     [ ... 8 Werte ... ]                   // optional: nur für die rechte Hand
+  "right":     [ ... 8 values ... ]                   // optional: nur für die rechte Hand
 }
 ```
 

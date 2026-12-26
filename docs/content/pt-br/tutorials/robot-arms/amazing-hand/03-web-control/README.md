@@ -99,7 +99,7 @@ Dentro de uma pose, `positions` é **compartilhado pelas duas mãos**. Se uma m�
 "close": {
   "label": "Punho fechado",
   "positions": [75, 75, 75, 75, 75, 75, 18, 18],   // compartilhado pelas duas mãos
-  "right":     [ ... 8 valores ... ]               // opcional: apenas mão direita
+  "right":     [ ... 8 values ... ]               // opcional: apenas mão direita
 }
 ```
 

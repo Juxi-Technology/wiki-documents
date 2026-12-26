@@ -100,7 +100,7 @@ aggiungi una chiave `right` o `left` a quella voce e questa sostituirà `positio
 "close": {
   "label": "Pugno",
   "positions": [75, 75, 75, 75, 75, 75, 18, 18],   // condiviso da entrambe le mani
-  "right":     [ ... 8 valori ... ]                 // opzionale: solo per la mano destra
+  "right":     [ ... 8 values ... ]                 // opzionale: solo per la mano destra
 }
 ```
 

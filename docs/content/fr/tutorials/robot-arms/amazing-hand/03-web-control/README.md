@@ -100,7 +100,7 @@ ajoutez simplement une clé `right` ou `left` dans la même entrée ; elle rempl
 "close": {
   "label": "Poing",
   "positions": [75, 75, 75, 75, 75, 75, 18, 18],   // partagé par les deux mains
-  "right":     [ ... 8 valeurs ... ]                // facultatif : main droite uniquement
+  "right":     [ ... 8 values ... ]                // facultatif : main droite uniquement
 }
 ```
 
