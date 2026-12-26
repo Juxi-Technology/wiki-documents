@@ -44,7 +44,7 @@ gimbal.set_angle(0, 30)
 ```
 ## 関連チュートリアル
 
-- [2 自由度カメラ雲台チュートリアル](/ja/tutorials/accessories/2dof-camera-gimbal)
+- [2 自由度カメラ雲台チュートリアル](/ja/tutorials/accessories/2dof-camera-gimbal/)
 
 ## サポート
 

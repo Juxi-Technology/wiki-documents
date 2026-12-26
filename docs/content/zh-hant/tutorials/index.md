@@ -353,8 +353,8 @@ head:
   - **其他配件**
     - [USB 自動對焦攝像頭](/zh-hant/tutorials/accessories/usb-auto-focus-camera)
     - [Jetson CSI 攝像頭](/zh-hant/tutorials/accessories/jetson-csi-camera)
-    - [2 自由度相機雲台](/zh-hant/tutorials/accessories/2dof-camera-gimbal)
-    - [心率血氧傳感器](/zh-hant/tutorials/accessories/heart-rate-spo2)
+    - [2 自由度相機雲台](/zh-hant/tutorials/accessories/2dof-camera-gimbal/)
+    - [心率血氧傳感器](/zh-hant/tutorials/accessories/heart-rate-spo2/)
     - [0.91 吋 OLED 屏幕](/zh-hant/tutorials/accessories/0.91-oled-screen-tutorial)
     - [4K HDMI 採集器](/zh-hant/tutorials/accessories/4k-hdmi-capture-tutorial)
     - [KVM 切換器](/zh-hant/tutorials/accessories/kvm-switch-tutorial)

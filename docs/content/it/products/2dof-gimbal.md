@@ -44,7 +44,7 @@ gimbal.set_angle(0, 30)
 ```
 ## Tutorial
 
-- [Tutorial fotocamera pan-tilt 2 DOF](/it/tutorials/accessories/2dof-camera-gimbal)
+- [Tutorial fotocamera pan-tilt 2 DOF](/it/tutorials/accessories/2dof-camera-gimbal/)
 
 ## Supporto
 

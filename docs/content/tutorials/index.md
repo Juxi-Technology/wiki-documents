@@ -353,8 +353,8 @@ Welcome to the Tutorials page! Here, you can find all product usage tutorials, c
   - **Other Accessories**
     - [USB Auto-Focus Camera](/tutorials/accessories/usb-auto-focus-camera)
     - [Jetson CSI Camera](/tutorials/accessories/jetson-csi-camera)
-    - [2-DOF Camera Gimbal](/tutorials/accessories/2dof-camera-gimbal)
-    - [Heart Rate & SpO2 Sensor](/tutorials/accessories/heart-rate-spo2)
+    - [2-DOF Camera Gimbal](/tutorials/accessories/2dof-camera-gimbal/)
+    - [Heart Rate & SpO2 Sensor](/tutorials/accessories/heart-rate-spo2/)
     - [0.91" OLED Screen](/tutorials/accessories/0.91-oled-screen-tutorial)
     - [4K HDMI Capture](/tutorials/accessories/4k-hdmi-capture-tutorial)
     - [KVM Switch](/tutorials/accessories/kvm-switch-tutorial)

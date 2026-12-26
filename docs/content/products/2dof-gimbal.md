@@ -44,7 +44,7 @@ gimbal.set_angle(0, 30)
 
 ## Tutorials
 
-- [2-DOF Camera Gimbal Tutorial](/tutorials/accessories/2dof-camera-gimbal)
+- [2-DOF Camera Gimbal Tutorial](/tutorials/accessories/2dof-camera-gimbal/)
 
 ## Support
 

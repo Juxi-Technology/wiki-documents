@@ -46,7 +46,7 @@ gimbal.set_angle(0, 30)
 
 ## 相关教程
 
-- [2 自由度相机云台教程](/zh-hans/tutorials/accessories/2dof-camera-gimbal)
+- [2 自由度相机云台教程](/zh-hans/tutorials/accessories/2dof-camera-gimbal/)
 
 ## 技术支持
 

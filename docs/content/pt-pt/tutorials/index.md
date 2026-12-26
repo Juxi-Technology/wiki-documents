@@ -353,8 +353,8 @@ Bem-vindo à página de Tutoriais! Aqui você encontra todos os tutoriais de uso
   - **Outros Acessórios**
     - [Câmara USB com Foco Automático](/pt-pt/tutorials/accessories/usb-auto-focus-camera)
     - [Câmara CSI Jetson](/pt-pt/tutorials/accessories/jetson-csi-camera)
-    - [Gimbal de Câmara 2-DOF](/pt-pt/tutorials/accessories/2dof-camera-gimbal)
-    - [Sensor de Frequência Cardíaca e SpO2](/pt-pt/tutorials/accessories/heart-rate-spo2)
+    - [Gimbal de Câmara 2-DOF](/pt-pt/tutorials/accessories/2dof-camera-gimbal/)
+    - [Sensor de Frequência Cardíaca e SpO2](/pt-pt/tutorials/accessories/heart-rate-spo2/)
     - [Ecrã OLED de 0,91"](/pt-pt/tutorials/accessories/0.91-oled-screen-tutorial)
     - [Captura HDMI 4K](/pt-pt/tutorials/accessories/4k-hdmi-capture-tutorial)
     - [Chaveador KVM](/pt-pt/tutorials/accessories/kvm-switch-tutorial)

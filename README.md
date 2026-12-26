@@ -2,7 +2,7 @@
 
 [![11 Languages](https://img.shields.io/badge/languages-11%20locales-10b981)](https://wiki.juxitech.com/)
 [![llms.txt](https://img.shields.io/badge/LLM%20ready-llms.txt-634b8f)](https://wiki.juxitech.com/llms.txt)
-[![VitePress](https://img.shields.io/badge/VitePress-1.x-646cff)](https://vitepress.dev/)
+[![VitePress](https://img.shields.io/badge/VitePress-2.0%20alpha-646cff)](https://vitepress.dev/)
 
 Open documentation platform for Juxi Technology's robotics and AI hardware products. Covers robot arms, sensors, accessories, and developer guides — from SO-ARM101 to IMU modules.
 
@@ -20,7 +20,8 @@ docs/
 │   ├── zh-hans/  zh-hant/    # Chinese locales, same structure
 │   └── ja/  ko/  de/  fr/  es/  it/                     # remaining 6 locales
 ├── .vitepress/
-│   ├── config.ts             # all locales: nav / sidebar / SEO (hreflang, JSON-LD)
+│   ├── config.ts             # SEO (hreflang, JSON-LD) + site logic
+│   ├── locales-config.mjs    # 11-locale nav / sidebar data
 │   └── theme/                # custom theme (Layout, search, language switcher, footer…)
 └── public/                   # static assets (images, llms.txt, robots.txt)
 ```
@@ -47,12 +48,14 @@ npm run search:index  # rebuild Pagefind index only (normally run by docs:build)
 npm run gen:llms     # regenerate llms-full.txt
 ```
 
+VitePress 2.0 alpha clears the remaining Vite/esbuild audit findings and removes the ~940KB per-page inline `__VP_HASH_MAP__` (HTML ~1.2MB → ~238KB; dist 6.4GB → 2.0GB). The build now fails on dead links; only `localhost` examples and `/downloads/` are ignored (`npm run check:downloads` validates those links separately).
+
 ## Analytics
 
 - **Page views**: Cloudflare Web Analytics site `wiki.juxitech.com` uses the official manual beacon (site token `5e8e…`). `functions/_middleware.js` injects it into HTML responses with `HTMLRewriter` (instead of changing all 4,785 HTML files). Do not also enable the Pages one-click Web Analytics auto-inject, which would double-count.
 - **Custom events**: `docs/.vitepress/theme/analytics.ts` posts `wiki_search` and `wiki_cta`; `docs/public/wiki-feedback.js` (injected into HTML by `functions/_middleware.js`) posts `wiki_feedback` and confirmed `wiki_404` events to `/api/track` (`functions/api/track.js`), a Pages Function that writes to the `juxi_wiki_events` Workers Analytics Engine dataset via the `ANALYTICS_ENGINE` binding in `wrangler.jsonc`. `wiki_404` is accepted only with `label=confirmed` and `value=1`; the script waits 800ms and requires a same-origin HEAD request to return 404 first.
 - **Event fields**: `index1=event`, `blob1=event`, `blob2=page path`, `blob3=search query / CTA target / feedback vote (helpful|not_helpful) / confirmed for 404`, `double1=search result count`, feedback score (+1/-1), or 1 for a confirmed 404 (0 otherwise). Example query: `SELECT blob1 AS event, blob2 AS path, blob3 AS label, count() AS events FROM juxi_wiki_events WHERE timestamp > NOW() - INTERVAL '7' DAY GROUP BY event, path, label ORDER BY events DESC LIMIT 50`.
-- **Pagefind file cap**: `npm run search:index` passes `--max-fragments 100` to keep the deployment under Cloudflare Pages Free's 20,000-file limit (17,442 files for the 4,785-page build; small fragments are bundled).
+- **Pagefind file cap**: `npm run search:index` passes `--max-fragments 100` to keep the deployment under Cloudflare Pages Free's 20,000-file limit (17,265 files for the 4,785-page build; small fragments are bundled).
 - **Page feedback**: `docs/public/wiki-feedback.js` adds a localized helpful/not-helpful bar and "Edit this page" / "Report a doc issue" links to every `.vp-doc` page, including after SPA navigation. The edit/issue links prefill the page URL and title.
 - No cookies, IP storage, or Baidu analytics are used.
 

@@ -44,7 +44,7 @@ gimbal.set_angle(0, 30)
 ```
 ## 관련 튜토리얼
 
-- [2 자유도 카메라 팬틸트 튜토리얼](/ko/tutorials/accessories/2dof-camera-gimbal)
+- [2 자유도 카메라 팬틸트 튜토리얼](/ko/tutorials/accessories/2dof-camera-gimbal/)
 
 ## 지원
 

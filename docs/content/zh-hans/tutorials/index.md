@@ -353,8 +353,8 @@ head:
   - **其他配件**
     - [USB 自动对焦摄像头](/zh-hans/tutorials/accessories/usb-auto-focus-camera)
     - [Jetson CSI 摄像头](/zh-hans/tutorials/accessories/jetson-csi-camera)
-    - [2 自由度相机云台](/zh-hans/tutorials/accessories/2dof-camera-gimbal)
-    - [心率血氧传感器](/zh-hans/tutorials/accessories/heart-rate-spo2)
+    - [2 自由度相机云台](/zh-hans/tutorials/accessories/2dof-camera-gimbal/)
+    - [心率血氧传感器](/zh-hans/tutorials/accessories/heart-rate-spo2/)
     - [0.91 寸 OLED 屏幕](/zh-hans/tutorials/accessories/0.91-oled-screen-tutorial)
     - [4K HDMI 采集器](/zh-hans/tutorials/accessories/4k-hdmi-capture-tutorial)
     - [KVM 切换器](/zh-hans/tutorials/accessories/kvm-switch-tutorial)
