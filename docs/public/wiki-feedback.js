@@ -134,8 +134,29 @@ function addFeedback() {
   doc.appendChild(aside)
 }
 
+let sidebarScrolledFor = ''
+function scrollSidebarToActive() {
+  if (sidebarScrolledFor === location.pathname) return
+  const sb = document.querySelector('.VPSidebar')
+  if (!sb) return
+  const active = sb.querySelector('a[aria-current="page"]')
+  if (!active) return
+  // Wait for the sidebar to finish updating to this route (old active may linger).
+  const norm = (s) => decodeURIComponent(s).replace(/\/+$/, '') || '/'
+  if (norm(active.getAttribute('href') || '') !== norm(location.pathname)) return
+  if (!sb.clientHeight) return
+  const sr = sb.getBoundingClientRect()
+  const ar = active.getBoundingClientRect()
+  const pad = 28
+  if (ar.top < sr.top + pad || ar.bottom > sr.bottom - pad) {
+    sb.scrollTop = Math.max(0, sb.scrollTop + (ar.top - sr.top) - (sb.clientHeight - ar.height) / 2)
+  }
+  sidebarScrolledFor = location.pathname
+}
+
 let scheduled404 = ''
 function check() {
+  scrollSidebarToActive()
   if (document.querySelector('.nf-code')) {
     if (scheduled404 !== location.pathname) {
       const p = location.pathname
