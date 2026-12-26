@@ -34,51 +34,51 @@ lastUpdated: false
 
 <div class="home-category-grid reveal">
   <a :href="withBase('/zh-hans/products/jetson-agx-orin-devkit')" class="home-category-card">
-    <img :src="withBase('/images/categories/Jetson-AGX-Orin.png')" alt="">
+    <img :src="withBase('/images/categories/Jetson-AGX-Orin.webp')" :srcset="withBase('/images/categories/Jetson-AGX-Orin-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-AGX-Orin.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>Jetson AGX Orin 开发者套件</span>
   </a>
   <a :href="withBase('/zh-hans/products/jetson-orin-nano-devkit')" class="home-category-card">
-    <img :src="withBase('/images/categories/Jetson-Orin-Nano.png')" alt="">
+    <img :src="withBase('/images/categories/Jetson-Orin-Nano.webp')" :srcset="withBase('/images/categories/Jetson-Orin-Nano-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-Orin-Nano.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>Jetson Orin Nano Super 开发者套件</span>
   </a>
   <a :href="withBase('/zh-hans/products/so-arm101')" class="home-category-card">
-    <img :src="withBase('/images/categories/SO-ARM101.png')" alt="">
+    <img :src="withBase('/images/categories/SO-ARM101.webp')" :srcset="withBase('/images/categories/SO-ARM101-400.webp') + ' 400w, ' + withBase('/images/categories/SO-ARM101.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>SO-ARM101 机械臂</span>
   </a>
   <a :href="withBase('/zh-hans/products/amazinghand')" class="home-category-card">
-    <img :src="withBase('/images/categories/AmazingHand.png')" alt="">
+    <img :src="withBase('/images/categories/AmazingHand.webp')" :srcset="withBase('/images/categories/AmazingHand-400.webp') + ' 400w, ' + withBase('/images/categories/AmazingHand.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>AmazingHand 灵巧手</span>
   </a>
   <a :href="withBase('/zh-hans/products/xlerobot')" class="home-category-card">
-    <img :src="withBase('/images/categories/XLeRobot.png')" alt="">
+    <img :src="withBase('/images/categories/XLeRobot.webp')" :srcset="withBase('/images/categories/XLeRobot-400.webp') + ' 400w, ' + withBase('/images/categories/XLeRobot.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>XLeRobot 移动机器人</span>
   </a>
   <a :href="withBase('/zh-hans/tutorials/robot-arms/sr-support/')" class="home-category-card">
-    <img :src="withBase('/images/categories/SR-Support.png')" alt="">
+    <img :src="withBase('/images/categories/SR-Support.webp')" :srcset="withBase('/images/categories/SR-Support-400.webp') + ' 400w, ' + withBase('/images/categories/SR-Support.webp') + ' 468w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="468" height="1169" loading="lazy" decoding="async" alt="">
     <span>SR-Support 自扶正装置</span>
   </a>
   <a :href="withBase('/zh-hans/products/esp32-s3-wifi-module')" class="home-category-card">
-    <img :src="withBase('/images/categories/ESP32-NanoCam.png')" alt="">
+    <img :src="withBase('/images/categories/ESP32-NanoCam.webp')" :srcset="withBase('/images/categories/ESP32-NanoCam-400.webp') + ' 400w, ' + withBase('/images/categories/ESP32-NanoCam.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>ESP32-NanoCam 图传</span>
   </a>
   <a :href="withBase('/zh-hans/products/ai-voice-module')" class="home-category-card">
-    <img :src="withBase('/images/categories/AI-Voice-Module.png')" alt="">
+    <img :src="withBase('/images/categories/AI-Voice-Module.webp')" :srcset="withBase('/images/categories/AI-Voice-Module-400.webp') + ' 400w, ' + withBase('/images/categories/AI-Voice-Module.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>AI 语音交互模块</span>
   </a>
   <a :href="withBase('/zh-hans/products/imu-module')" class="home-category-card">
-    <img :src="withBase('/images/categories/IMU.png')" alt="">
+    <img :src="withBase('/images/categories/IMU.webp')" :srcset="withBase('/images/categories/IMU-400.webp') + ' 400w, ' + withBase('/images/categories/IMU.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>IMU 惯导模块</span>
   </a>
   <a :href="withBase('/zh-hans/products/gps-beidou-module')" class="home-category-card">
-    <img :src="withBase('/images/categories/GPS.png')" alt="">
+    <img :src="withBase('/images/categories/GPS.webp')" :srcset="withBase('/images/categories/GPS-400.webp') + ' 400w, ' + withBase('/images/categories/GPS.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>GPS 北斗定位</span>
   </a>
   <a :href="withBase('/zh-hans/products/imx219-csi-camera')" class="home-category-card">
-    <img :src="withBase('/images/categories/CSI-Camera.png')" alt="">
+    <img :src="withBase('/images/categories/CSI-Camera.webp')" :srcset="withBase('/images/categories/CSI-Camera-400.webp') + ' 400w, ' + withBase('/images/categories/CSI-Camera.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>CSI 摄像头</span>
   </a>
   <a :href="withBase('/zh-hans/tutorials/sensors/eflesh/eFlesh_User_Guide')" class="home-category-card">
-    <img :src="withBase('/images/categories/eFlesh.png')" alt="">
+    <img :src="withBase('/images/categories/eFlesh.webp')" :srcset="withBase('/images/categories/eFlesh-400.webp') + ' 400w, ' + withBase('/images/categories/eFlesh.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>eFlesh 磁感应模块</span>
   </a>
 </div>
@@ -88,27 +88,27 @@ lastUpdated: false
 
 <div class="home-category-grid reveal">
   <a :href="withBase('/zh-hans/tutorials/jetson-agx-orin/quick-start')" class="home-category-card">
-    <img :src="withBase('/images/categories/Jetson-AGX-Orin.png')" alt="">
+    <img :src="withBase('/images/categories/Jetson-AGX-Orin.webp')" :srcset="withBase('/images/categories/Jetson-AGX-Orin-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-AGX-Orin.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>Jetson AGX Orin 教程</span>
   </a>
   <a :href="withBase('/zh-hans/tutorials/jetson-orin-nano/quick-start')" class="home-category-card">
-    <img :src="withBase('/images/categories/Jetson-Orin-Nano.png')" alt="">
+    <img :src="withBase('/images/categories/Jetson-Orin-Nano.webp')" :srcset="withBase('/images/categories/Jetson-Orin-Nano-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-Orin-Nano.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>Jetson Orin Nano Super 教程</span>
   </a>
   <a :href="withBase('/zh-hans/tutorials/robot-arms/')" class="home-category-card">
-    <img :src="withBase('/images/categories/SO-ARM101.png')" alt="">
+    <img :src="withBase('/images/categories/SO-ARM101.webp')" :srcset="withBase('/images/categories/SO-ARM101-400.webp') + ' 400w, ' + withBase('/images/categories/SO-ARM101.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>机械臂教程</span>
   </a>
   <a :href="withBase('/zh-hans/tutorials/robot-arms/xlerobot/')" class="home-category-card">
-    <img :src="withBase('/images/categories/XLeRobot.png')" alt="">
+    <img :src="withBase('/images/categories/XLeRobot.webp')" :srcset="withBase('/images/categories/XLeRobot-400.webp') + ' 400w, ' + withBase('/images/categories/XLeRobot.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>移动机器人教程</span>
   </a>
   <a :href="withBase('/zh-hans/tutorials/sensors/')" class="home-category-card">
-    <img :src="withBase('/images/categories/IMU.png')" alt="">
+    <img :src="withBase('/images/categories/IMU.webp')" :srcset="withBase('/images/categories/IMU-400.webp') + ' 400w, ' + withBase('/images/categories/IMU.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>传感器教程</span>
   </a>
   <a :href="withBase('/zh-hans/tutorials/accessories/')" class="home-category-card">
-    <img :src="withBase('/images/categories/AI_SoundCard.png')" alt="">
+    <img :src="withBase('/images/categories/AI_SoundCard.webp')" :srcset="withBase('/images/categories/AI_SoundCard-400.webp') + ' 400w, ' + withBase('/images/categories/AI_SoundCard.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px" width="800" height="400" loading="lazy" decoding="async" alt="">
     <span>配件教程</span>
   </a>
 </div>
@@ -117,10 +117,10 @@ lastUpdated: false
 
 感谢你选择我们的产品！我们提供多种支持方式，以确保你的使用体验尽可能顺畅。
 
-- 🌐 官方网站：[https://www.juxitech.com](https://www.juxitech.com/zh-hans)
+- 🌐 [钜犀科技官方网站](https://www.juxitech.com/zh-hans)
 - 💬 邮箱：support@juxitech.com
 - 📧 商务合作：sales@juxitech.com
-- 📺 B站：[https://space.bilibili.com/3546906737248821](https://space.bilibili.com/3546906737248821)
+- 📺 [B站](https://space.bilibili.com/3546906737248821)
 
 
 <CommunityStrip />

@@ -58,6 +58,8 @@ const CARDS: Card[] = [
   },
 ]
 const cardHref = (c: Card) => c.hrefs?.[lang.value] || c.href
+const webpSrc = (img: string, suffix = '') => '/images/home-cards/' + img.replace(/\.png$/, suffix + '.webp')
+const imageDims = (img: string): [number, number] => (img === 'SR-Support.png' ? [468, 1169] : [800, 500])
 
 const t = computed(() => T[lang.value] || T.en)
 const titles = computed(() => TITLES[lang.value] || TITLES.en)
@@ -78,7 +80,8 @@ function cardDate(href: string) {
 const filtered = computed(() =>
   CARDS.map((c, i) => {
     const href = cardHref(c)
-    return { ...c, href, title: titles.value[i]!, date: cardDate(href) }
+    const [width, height] = imageDims(c.img)
+    return { ...c, href, title: titles.value[i]!, date: cardDate(href), img: webpSrc(c.img), img400: webpSrc(c.img, '-400'), width, height }
   }).filter((c) => filter.value === 'all' || c.cat === filter.value),
 )
 </script>
@@ -101,7 +104,16 @@ const filtered = computed(() =>
     </div>
     <div class="card-grid">
       <a :href="withBase(langDir + c.href)" class="card" v-for="c in filtered" :key="c.href">
-        <img :src="withBase('/images/home-cards/' + c.img)" :alt="c.title" loading="lazy">
+        <img
+          :src="withBase(c.img)"
+          :srcset="withBase(c.img400) + ' 400w, ' + withBase(c.img) + ' ' + c.width + 'w'"
+          sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 310px, 328px"
+          :width="c.width"
+          :height="c.height"
+          :alt="c.title"
+          loading="lazy"
+          decoding="async"
+        >
         <span class="card-title">{{ c.title }}</span>
         <span class="card-meta">
           <span class="card-cat">{{ t[c.cat as 'all' | 'robot' | 'sensor' | 'accessory' | 'vision' | 'kit'] }}</span>

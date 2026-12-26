@@ -241,7 +241,7 @@ const STYLES = `
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
   padding: 0 12px 6px;
 }
 .hub-side-btn {
@@ -286,6 +286,9 @@ const STYLES = `
 function card(loc, p, key) {
   const name = NAMES[p.slug][key]
   const blurb = BLURBS[p.slug][key]
+  const [iw, ih] = p.img === 'SR-Support.png' ? [468, 1169] : [800, 400]
+  const webp = `/images/categories/${p.img.replace(/\.png$/, '.webp')}`
+  const webp400 = `/images/categories/${p.img.replace(/\.png$/, '-400.webp')}`
   // 在售商品(shop 有值):购买按钮直连商店(带 UTM 归因);未在售的不渲染按钮
   const buy = p.shop
     ? `
@@ -293,7 +296,7 @@ function card(loc, p, key) {
     : ''
   return `  <div class="product-card" data-cat="${p.category}">
     <a :href="withBase('${loc.prefix}/products/${p.slug}')" class="pc-link">
-      <img :src="withBase('/images/categories/${p.img}')" alt="${name}" loading="lazy">
+      <img :src="withBase('${webp}')" :srcset="withBase('${webp400}') + ' 400w, ' + withBase('${webp}') + ' ${iw}w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="${iw}" height="${ih}" alt="${name}" loading="lazy" decoding="async">
       <span class="pc-title">${name}</span>
       <p class="pc-desc">${blurb}</p>
     </a>${buy}

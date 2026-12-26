@@ -1,4 +1,5 @@
-// 语言自动切换(仅静态站,客户端执行):
+// 首页语言跳转优先由 functions/_middleware.js 在边缘按 cookie / Accept-Language 302 完成;
+// 下面的客户端逻辑保留为静态 preview 的兜底,并把偏好同步到同名的 wiki-lang cookie。
 // 1) **仅首页**(根路径 /)访问时,按 localStorage 偏好或浏览器语言自动重定向到对应语言的首页;
 //    内页一律不自动换语种 —— 用户从哪个语种的页面点进来,就停在哪个语种
 //    (2026-09-25 收窄:此前内页也跳,表现为"从英文页点进教程却被拽到中文页",令人困惑)
@@ -11,6 +12,18 @@ if (typeof window !== 'undefined') {
   // 作用:①把历史脏偏好视为无偏好;②拼 URL 前终检 —— 目标必须在集合内,
   // 保证 location.replace 入参永远是 '/<已知语言>/' 形式
   const KNOWN_LANGS = new Set(['zh-hans', 'zh-hant', 'ja', 'ko', 'de', 'fr', 'es', 'it', 'pt-br', 'pt-pt'])
+  const setPref = (value: string) => {
+    try {
+      localStorage.setItem(PREF_KEY, value)
+    } catch {
+      /* private mode */
+    }
+    try {
+      document.cookie = `wiki-lang=${value}; max-age=31536000; path=/; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`
+    } catch {
+      /* ignore */
+    }
+  }
 
   // 手动切换语言时记录偏好
   document.addEventListener('click', (e) => {
@@ -18,11 +31,7 @@ if (typeof window !== 'undefined') {
     if (!a) return
     const m = (a as HTMLAnchorElement).pathname.match(/^\/(zh-hans|zh-hant|ja|ko|de|fr|es|it|pt-br|pt-pt)/)
     if (m) {
-      try {
-        localStorage.setItem(PREF_KEY, m[1])
-      } catch {
-        /* private mode */
-      }
+      setPref(m[1])
     }
   })
 
@@ -36,10 +45,19 @@ if (typeof window !== 'undefined') {
     } catch {
       pref = null
     }
+    // Edge middleware treats the cookie as the source of truth; mirror that here so the
+    // static fallback never overrides a remembered English/localized preference.
+    try {
+      const cookie = document.cookie.match(/(?:^|;\s*)wiki-lang=([^;]*)/)
+      if (cookie) pref = decodeURIComponent(cookie[1])
+    } catch {
+      /* ignore malformed cookie */
+    }
     // 规范偏好值:旧版语言下拉曾把带前导斜杠的代码存入(如 '/zh-hans'),
     // 若原样与 '/' 拼接会得到协议相对 URL '//zh-hans/' —— 浏览器把它当作
     // 主机名 zh-hans 解析,整站跳飞出 wiki.juxitech.com(2026-10 线上 404 事故根因)
     if (pref) pref = pref.replace(/^\/+|\/+$/g, '').toLowerCase()
+    if (pref === 'en') setPref('en')
 
     let target: string | null = null
     if (pref !== 'en') {
@@ -63,12 +81,8 @@ if (typeof window !== 'undefined') {
     // 终检:目标必须是已知语言才跳转。任何异常值最坏只是不跳(停留英文首页),
     // 天然兜底本次协议相对 URL 事故,也防未来再写入怪值
     if (target && KNOWN_LANGS.has(target)) {
-      try {
-        localStorage.setItem(PREF_KEY, target)
-      } catch {
-        /* ignore */
-      }
-      window.location.replace('/' + target + '/')
+      setPref(target)
+      window.location.replace('/' + target + '/' + window.location.search + window.location.hash)
     }
   }
 }

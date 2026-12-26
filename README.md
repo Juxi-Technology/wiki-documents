@@ -49,6 +49,8 @@ npm run search:index  # rebuild Pagefind index only (normally run by docs:build)
 npm run gen:llms     # regenerate llms-full.txt
 ```
 
+Homepage category and latest-docs images have pre-generated responsive WebP variants (`*-400.webp` and full-width `.webp`) next to the PNG originals. When replacing a PNG under `docs/public/images/categories/` or `docs/public/images/home-cards/`, regenerate its two WebP files and the small nav logos (`logo-black-96.png`, `logo-white-96.png`, `apple-touch-icon.png`) with Pillow before building.
+
 VitePress 2.0 alpha clears the remaining Vite/esbuild audit findings and removes the ~940KB per-page inline `__VP_HASH_MAP__` (HTML ~1.2MB → ~238KB; dist 6.4GB → 2.0GB). The build now fails on dead links; only `localhost` examples and `/downloads/` are ignored (`npm run check:downloads` validates those links separately).
 
 ## Analytics
@@ -58,7 +60,7 @@ VitePress 2.0 alpha clears the remaining Vite/esbuild audit findings and removes
 - **Event fields**: `index1=event`, `blob1=event`, `blob2=page path`, `blob3=search query / CTA target / feedback vote (helpful|not_helpful) / confirmed for 404`, `double1=search result count`, feedback score (+1/-1), or 1 for a confirmed 404 (0 otherwise). Example query: `SELECT blob1 AS event, blob2 AS path, blob3 AS label, count() AS events FROM juxi_wiki_events WHERE timestamp > NOW() - INTERVAL '7' DAY GROUP BY event, path, label ORDER BY events DESC LIMIT 50`.
 - **Pagefind file cap**: `npm run search:index` passes `--max-fragments 100` to keep the deployment under Cloudflare Pages Free's 20,000-file limit (17,265 files for the 4,785-page build; small fragments are bundled).
 - **Page feedback**: `docs/public/wiki-feedback.js` adds a localized helpful/not-helpful bar and "Edit this page" / "Report a doc issue" links to documentation article pages under `/tutorials/`, `/topics/` and `/tech/` (not home/hub, product, community, about or downloads pages), including after SPA navigation. The edit/issue links prefill the page URL and title.
-- No cookies, IP storage, or Baidu analytics are used.
+- No tracking cookies, IP storage, or Baidu analytics are used. The only cookie is the functional `wiki-lang` language preference, set by the language switcher (and mirrored to localStorage). `functions/_middleware.js` reads it (then `Accept-Language`) and 302-redirects the root `/` to the matching locale before HTML is sent; bot user agents and all locale-prefixed routes are never redirected. The old client-side redirect remains as a static-preview fallback.
 
 ## Deployment
 

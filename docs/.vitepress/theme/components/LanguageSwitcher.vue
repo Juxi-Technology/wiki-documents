@@ -47,6 +47,13 @@ function switchTo(code: string) {
   } catch {
     /* private mode */
   }
+  try {
+    // functions/_middleware.js reads this cookie to redirect / before sending HTML.
+    const preference = code === '' ? 'en' : code.replace(/^\//, '')
+    document.cookie = `wiki-lang=${preference}; max-age=31536000; path=/; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`
+  } catch {
+    /* ignore */
+  }
   // 强校验:用 URL 构造并断言同源(防 Open Redirect/协议相对跳转)
   try {
     if (rest !== '' && (!rest.startsWith('/') || rest.startsWith('//'))) return

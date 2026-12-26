@@ -97,7 +97,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-Você pode optar por seguir a versão mais recente: https://github.com/huggingface/lerobot.git  
+Você pode optar por seguir a versão mais recente: [huggingface/lerobot](https://github.com/huggingface/lerobot.git)  
 
 Observação: os comandos da versão mais recente podem variar!
 
@@ -852,7 +852,7 @@ conda init
 
 ### **5. Feche este terminal e abra um novo terminal**
 
-Referência: https://www.autodl.com/docs/network_turbo/
+Referência: [AutoDL network_turbo](https://www.autodl.com/docs/network_turbo/)
 
 ```Plain Text
 source /etc/network_turbo
@@ -874,7 +874,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-Você pode optar por seguir a versão mais recente: https://github.com/huggingface/lerobot.git  
+Você pode optar por seguir a versão mais recente: [huggingface/lerobot](https://github.com/huggingface/lerobot.git)  
 
 Observação: os comandos da versão mais recente podem variar!
 
@@ -914,7 +914,7 @@ echo $HF_USER
 export HYDRA_FULL_ERROR=1
 ```
 
-**② Envie datasets locais pelo FileZilla; consulte** https://www.autodl.com/docs/filezilla/
+**② Envie datasets locais pelo FileZilla; consulte** [AutoDL FileZilla](https://www.autodl.com/docs/filezilla/)
 
 A forma mais simples de instalar no Linux: 
 
@@ -964,7 +964,7 @@ Após a conclusão do treinamento, exporte o modelo treinado correspondente na p
 
 ## G. Perguntas frequentes
 
-Se você usar este tutorial, faça git clone do repositório GitHub recomendado neste documento:  https://github.com/Juxi-Technology/lerobot.git
+Se você usar este tutorial, faça git clone do repositório GitHub recomendado neste documento:  [Juxi-Technology/lerobot](https://github.com/Juxi-Technology/lerobot.git)
 
 O repositório recomendado neste documento é uma versão estável verificada, enquanto o repositório oficial do LeRobot é a versão mais recente, atualizada em tempo real, que pode apresentar alguns problemas imprevisíveis, como versões diferentes de dataset, instruções diferentes etc. 
 
@@ -1082,13 +1082,13 @@ Selecione o número da porta, defina a taxa de baud como 1000000, abra e clique 
 
 ## Controle de simulação ROS2 (pode ser implementado de forma independente)
 
-https://github.com/holmsslk/so-arm-moveit-hardware
+[holmsslk/so-arm-moveit-hardware](https://github.com/holmsslk/so-arm-moveit-hardware)
 
 
 
 ## Definir o ID do servo e a calibração do ponto médio pela Web
 
-https://bambot.org/feetech.js?lang=zh
+[bambot feetech.js](https://bambot.org/feetech.js?lang=zh)
 
 1. Digite 0 ou 1 de acordo com o modelo do servo e clique em "Conectar".
 

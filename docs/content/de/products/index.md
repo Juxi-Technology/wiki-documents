@@ -42,7 +42,7 @@ next: false
 <div class="product-grid">
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/so-arm101')" class="pc-link">
-      <img :src="withBase('/images/categories/SO-ARM101.png')" alt="SO-ARM101 Entwicklungs-Kit" loading="lazy">
+      <img :src="withBase('/images/categories/SO-ARM101.webp')" :srcset="withBase('/images/categories/SO-ARM101-400.webp') + ' 400w, ' + withBase('/images/categories/SO-ARM101.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 Entwicklungs-Kit" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 Entwicklungs-Kit</span>
       <p class="pc-desc">Open-Source-Roboterarm mit 6 DOF; nativ im LeRobot-Ökosystem — Teleoperation, Datenerfassung und Imitation Learning aus einer Hand.</p>
     </a>
@@ -50,7 +50,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/so-arm101-7dof')" class="pc-link">
-      <img :src="withBase('/images/categories/SO-ARM101-7DOF.png')" alt="SO-ARM101 7-DOF-Roboterarm" loading="lazy">
+      <img :src="withBase('/images/categories/SO-ARM101-7DOF.webp')" :srcset="withBase('/images/categories/SO-ARM101-7DOF-400.webp') + ' 400w, ' + withBase('/images/categories/SO-ARM101-7DOF.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 7-DOF-Roboterarm" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 7-DOF-Roboterarm</span>
       <p class="pc-desc">Das klassische 6-Achsen-Design plus 90°-Handgelenk-Gierung; 12V-Bus-Servos, ab Werk montiert, inklusive kompletter Tutorial-Reihe.</p>
     </a>
@@ -58,7 +58,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/amazinghand')" class="pc-link">
-      <img :src="withBase('/images/categories/AmazingHand.png')" alt="AmazingHand 4-Finger-Greifhand" loading="lazy">
+      <img :src="withBase('/images/categories/AmazingHand.webp')" :srcset="withBase('/images/categories/AmazingHand-400.webp') + ' 400w, ' + withBase('/images/categories/AmazingHand.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="AmazingHand 4-Finger-Greifhand" loading="lazy" decoding="async">
       <span class="pc-title">AmazingHand 4-Finger-Greifhand</span>
       <p class="pc-desc">Open-Source-4-Finger-Greifhand: TTL-Bussteuerung und offene CAD-Dateien — gebaut für die Embodied-Intelligence- und HRI-Forschung.</p>
     </a>
@@ -66,14 +66,14 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/xlerobot')" class="pc-link">
-      <img :src="withBase('/images/categories/XLeRobot.png')" alt="XLeRobot Zweiarm-Mobilroboter" loading="lazy">
+      <img :src="withBase('/images/categories/XLeRobot.webp')" :srcset="withBase('/images/categories/XLeRobot-400.webp') + ' 400w, ' + withBase('/images/categories/XLeRobot.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="XLeRobot Zweiarm-Mobilroboter" loading="lazy" decoding="async">
       <span class="pc-title">XLeRobot Zweiarm-Mobilroboter</span>
       <p class="pc-desc">Zweiarm-Mobilroboter: zwei SO-ARM101-Arme auf Omnidirektionalrad-Fahrgestell; als Fertigbaugruppe oder Bausatz erhältlich, voll kompatibel mit dem LeRobot-Ökosystem.</p>
     </a>
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/lekiwi')" class="pc-link">
-      <img :src="withBase('/images/categories/Lekiwi.png')" alt="Lekiwi Embodied-Intelligence-Mobileroboter" loading="lazy">
+      <img :src="withBase('/images/categories/Lekiwi.webp')" :srcset="withBase('/images/categories/Lekiwi-400.webp') + ' 400w, ' + withBase('/images/categories/Lekiwi.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Lekiwi Embodied-Intelligence-Mobileroboter" loading="lazy" decoding="async">
       <span class="pc-title">Lekiwi Embodied-Intelligence-Mobileroboter</span>
       <p class="pc-desc">Kostengünstige Embodied-Intelligence-Mobilplattform mit omnidirektionaler Basis und Lehr-Roboterarm — der erschwingliche Einstieg in LeRobot.</p>
     </a>
@@ -81,7 +81,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/tpu-flexible-gripper')" class="pc-link">
-      <img :src="withBase('/images/categories/TPU-Gripper.png')" alt="SO-ARM101 TPU-Flex-Greifer" loading="lazy">
+      <img :src="withBase('/images/categories/TPU-Gripper.webp')" :srcset="withBase('/images/categories/TPU-Gripper-400.webp') + ' 400w, ' + withBase('/images/categories/TPU-Gripper.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 TPU-Flex-Greifer" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 TPU-Flex-Greifer</span>
       <p class="pc-desc">Flexibler TPU-Greifer für das sichere Greifen unregelmäßiger und zerbrechlicher Objekte, optional mit Armkamera.</p>
     </a>
@@ -89,7 +89,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/robot-vision-kit')" class="pc-link">
-      <img :src="withBase('/images/categories/Robot-Vision-Kit.png')" alt="SO-ARM101 Robotik-Visions-Kit" loading="lazy">
+      <img :src="withBase('/images/categories/Robot-Vision-Kit.webp')" :srcset="withBase('/images/categories/Robot-Vision-Kit-400.webp') + ' 400w, ' + withBase('/images/categories/Robot-Vision-Kit.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 Robotik-Visions-Kit" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 Robotik-Visions-Kit</span>
       <p class="pc-desc">Montage am Handgelenk, seitlich oder in Draufsicht; 60FPS-Fixfokus oder Autofokus-Zoom zur Wahl — kompatibel mit ACT, SmolVLA, Pi0 und GR00T.</p>
     </a>
@@ -97,7 +97,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/overhead-camera-mount')" class="pc-link">
-      <img :src="withBase('/images/categories/Overhead-Camera-Mount.png')" alt="SO-ARM101 Overhead-Kamera-Halterung" loading="lazy">
+      <img :src="withBase('/images/categories/Overhead-Camera-Mount.webp')" :srcset="withBase('/images/categories/Overhead-Camera-Mount-400.webp') + ' 400w, ' + withBase('/images/categories/Overhead-Camera-Mount.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 Overhead-Kamera-Halterung" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 Overhead-Kamera-Halterung</span>
       <p class="pc-desc">Overhead-Halterung für die Datenerfassung, RealSense-kompatibel — ein blinder Fleck weniger beim Vision-Training des Roboterarms.</p>
     </a>
@@ -105,7 +105,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/servo-driver-board')" class="pc-link">
-      <img :src="withBase('/images/categories/Servo-Driver-Board.png')" alt="JUXI-Bus-Servo-Treiberplatine" loading="lazy">
+      <img :src="withBase('/images/categories/Servo-Driver-Board.webp')" :srcset="withBase('/images/categories/Servo-Driver-Board-400.webp') + ' 400w, ' + withBase('/images/categories/Servo-Driver-Board.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="JUXI-Bus-Servo-Treiberplatine" loading="lazy" decoding="async">
       <span class="pc-title">JUXI-Bus-Servo-Treiberplatine</span>
       <p class="pc-desc">Treibt bis zu 253 Bus-Servos über einen einzigen Bus, Type-C Plug-and-Play — speziell für LeRobot SO-ARM entwickelt.</p>
     </a>
@@ -113,7 +113,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/pincopen')" class="pc-link">
-      <img :src="withBase('/images/categories/PincOpen.png')" alt="PincOpen-Open-Source-Parallelgreifer" loading="lazy">
+      <img :src="withBase('/images/categories/PincOpen.webp')" :srcset="withBase('/images/categories/PincOpen-400.webp') + ' 400w, ' + withBase('/images/categories/PincOpen.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="PincOpen-Open-Source-Parallelgreifer" loading="lazy" decoding="async">
       <span class="pc-title">PincOpen-Open-Source-Parallelgreifer</span>
       <p class="pc-desc">PincOpen Open-Source-Parallelgreifer— robotisches Greifen für alle zugänglich machen!</p>
     </a>
@@ -121,7 +121,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/de/products/so-arm101-amazinghand')" class="pc-link">
-      <img :src="withBase('/images/categories/SO-ARM101-AmazingHand.png')" alt="SO-ARM101 & AmazingHand Open-Source-Roboterarm mit Mehrfingerhand" loading="lazy">
+      <img :src="withBase('/images/categories/SO-ARM101-AmazingHand.webp')" :srcset="withBase('/images/categories/SO-ARM101-AmazingHand-400.webp') + ' 400w, ' + withBase('/images/categories/SO-ARM101-AmazingHand.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 & AmazingHand Open-Source-Roboterarm mit Mehrfingerhand" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 & AmazingHand Open-Source-Roboterarm mit Mehrfingerhand</span>
       <p class="pc-desc">Das SO-ARM101 & AmazingHand ist eine komplette Open-Source-Plattform für verkörperte KI, die den 6-Achsen-Roboterarm SO-ARM101 mit der 8-DOF-Vierfinger-Hand AmazingHand kombiniert.</p>
     </a>
@@ -134,14 +134,14 @@ next: false
 <div class="product-grid">
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/de/products/jetson-agx-orin-devkit')" class="pc-link">
-      <img :src="withBase('/images/categories/Jetson-AGX-Orin.png')" alt="Jetson AGX Orin Developer Kit (64GB)" loading="lazy">
+      <img :src="withBase('/images/categories/Jetson-AGX-Orin.webp')" :srcset="withBase('/images/categories/Jetson-AGX-Orin-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-AGX-Orin.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Jetson AGX Orin Developer Kit (64GB)" loading="lazy" decoding="async">
       <span class="pc-title">Jetson AGX Orin Developer Kit (64GB)</span>
       <p class="pc-desc">275-TOPS-Flaggschiff-Kit für Edge-KI; ab Werk vorgeflasht und sofort einsatzbereit, mit vollständiger JetPack-7.2-Dokumentation.</p>
     </a>
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/de/products/jetson-orin-nano-devkit')" class="pc-link">
-      <img :src="withBase('/images/categories/Jetson-Orin-Nano.png')" alt="Jetson Orin Nano Super Developer Kit (8GB)" loading="lazy">
+      <img :src="withBase('/images/categories/Jetson-Orin-Nano.webp')" :srcset="withBase('/images/categories/Jetson-Orin-Nano-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-Orin-Nano.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Jetson Orin Nano Super Developer Kit (8GB)" loading="lazy" decoding="async">
       <span class="pc-title">Jetson Orin Nano Super Developer Kit (8GB)</span>
       <p class="pc-desc">Edge-KI der Einstiegsklasse mit 67 TOPS und 8 GB Unified Memory; vom ersten Flashen bis zur agentischen KI durchgängig dokumentiert.</p>
     </a>
@@ -149,7 +149,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/de/products/jetson-orin-nx-super-kit')" class="pc-link">
-      <img :src="withBase('/images/categories/Jetson-Orin-NX.png')" alt="Jetson Orin NX Super Developer Kit" loading="lazy">
+      <img :src="withBase('/images/categories/Jetson-Orin-NX.webp')" :srcset="withBase('/images/categories/Jetson-Orin-NX-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-Orin-NX.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Jetson Orin NX Super Developer Kit" loading="lazy" decoding="async">
       <span class="pc-title">Jetson Orin NX Super Developer Kit</span>
       <p class="pc-desc">117/157-TOPS-Edge-Plattform mit vorinstalliertem Ubuntu 22.04 und 256 GB NVMe — große Modelle sofort an der Edge trainieren.</p>
     </a>
@@ -157,7 +157,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/de/products/realsense-depth-camera')" class="pc-link">
-      <img :src="withBase('/images/categories/RealSense-D435i.png')" alt="3D-RealSense-Tiefenkamera" loading="lazy">
+      <img :src="withBase('/images/categories/RealSense-D435i.webp')" :srcset="withBase('/images/categories/RealSense-D435i-400.webp') + ' 400w, ' + withBase('/images/categories/RealSense-D435i.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="3D-RealSense-Tiefenkamera" loading="lazy" decoding="async">
       <span class="pc-title">3D-RealSense-Tiefenkamera</span>
       <p class="pc-desc">D435i, D405 oder D405CB zur Wahl; hochpräzise Tiefenwahrnehmung für XLeRobot und SO-ARM101.</p>
     </a>
@@ -165,7 +165,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/de/products/esp32-s3-wifi-module')" class="pc-link">
-      <img :src="withBase('/images/categories/ESP32-NanoCam.png')" alt="ESP32-S3 WiFi-Videomodul" loading="lazy">
+      <img :src="withBase('/images/categories/ESP32-NanoCam.webp')" :srcset="withBase('/images/categories/ESP32-NanoCam-400.webp') + ' 400w, ' + withBase('/images/categories/ESP32-NanoCam.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="ESP32-S3 WiFi-Videomodul" loading="lazy" decoding="async">
       <span class="pc-title">ESP32-S3 WiFi-Videomodul</span>
       <p class="pc-desc">2MP-Kamera mit WiFi-Liveübertragung und 8 integrierten KI-Visionsmodi — die leichtgewichtige Ego-Perspektive für jeden Roboter.</p>
     </a>
@@ -173,7 +173,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/de/products/imx219-csi-camera')" class="pc-link">
-      <img :src="withBase('/images/categories/CSI-Camera.png')" alt="79° IMX219 CSI-Kamera" loading="lazy">
+      <img :src="withBase('/images/categories/CSI-Camera.webp')" :srcset="withBase('/images/categories/CSI-Camera-400.webp') + ' 400w, ' + withBase('/images/categories/CSI-Camera.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="79° IMX219 CSI-Kamera" loading="lazy" decoding="async">
       <span class="pc-title">79° IMX219 CSI-Kamera</span>
       <p class="pc-desc">Natives CSI für den direkten Anschluss an den Jetson; 77° Sichtfeld, niedrige Latenz — Edge-Vision mit starkem Preis-Leistungs-Verhältnis.</p>
     </a>
@@ -181,7 +181,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/de/products/usb-auto-focus-camera')" class="pc-link">
-      <img :src="withBase('/images/categories/USB-AutoFocus-Camera.png')" alt="USB-Kamera mit Autofokus" loading="lazy">
+      <img :src="withBase('/images/categories/USB-AutoFocus-Camera.webp')" :srcset="withBase('/images/categories/USB-AutoFocus-Camera-400.webp') + ' 400w, ' + withBase('/images/categories/USB-AutoFocus-Camera.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="USB-Kamera mit Autofokus" loading="lazy" decoding="async">
       <span class="pc-title">USB-Kamera mit Autofokus</span>
       <p class="pc-desc">1080P-Kamera mit 86°-Weitwinkel, treiberfrei — Plug-and-Play unter Windows, Linux, Jetson und Raspberry Pi.</p>
     </a>
@@ -193,7 +193,7 @@ next: false
 <div class="product-grid">
   <div class="product-card" data-cat="sensor">
     <a :href="withBase('/de/products/imu-module')" class="pc-link">
-      <img :src="withBase('/images/categories/IMU.png')" alt="IMU Hochpräzisions-Trägheitsnavigationsmodul" loading="lazy">
+      <img :src="withBase('/images/categories/IMU.webp')" :srcset="withBase('/images/categories/IMU-400.webp') + ' 400w, ' + withBase('/images/categories/IMU.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="IMU Hochpräzisions-Trägheitsnavigationsmodul" loading="lazy" decoding="async">
       <span class="pc-title">IMU Hochpräzisions-Trägheitsnavigationsmodul</span>
       <p class="pc-desc">100Hz-Attitüdenberechnung, 6/9/10-Achsen-Optionen, IIC + UART; ROS-Integration ab Werk.</p>
     </a>
@@ -201,7 +201,7 @@ next: false
   </div>
   <div class="product-card" data-cat="sensor">
     <a :href="withBase('/de/products/gps-beidou-module')" class="pc-link">
-      <img :src="withBase('/images/categories/GPS.png')" alt="GPS- & Beidou-GNSS-Positionsmodul" loading="lazy">
+      <img :src="withBase('/images/categories/GPS.webp')" :srcset="withBase('/images/categories/GPS-400.webp') + ' 400w, ' + withBase('/images/categories/GPS.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="GPS- & Beidou-GNSS-Positionsmodul" loading="lazy" decoding="async">
       <span class="pc-title">GPS- & Beidou-GNSS-Positionsmodul</span>
       <p class="pc-desc">Vier-Konstellationen-Positionierung mit 2.5m Genauigkeit, ROS-ready — die erste Wahl für den Einstieg in die Outdoor-Lokalisierung von Robotern.</p>
     </a>
@@ -209,7 +209,7 @@ next: false
   </div>
   <div class="product-card" data-cat="sensor">
     <a :href="withBase('/de/products/heart-rate-spo2')" class="pc-link">
-      <img :src="withBase('/images/categories/Heart-Rate-SpO2.png')" alt="Herzfrequenz-&-SpO2-Sensormodul" loading="lazy">
+      <img :src="withBase('/images/categories/Heart-Rate-SpO2.webp')" :srcset="withBase('/images/categories/Heart-Rate-SpO2-400.webp') + ' 400w, ' + withBase('/images/categories/Heart-Rate-SpO2.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Herzfrequenz-&-SpO2-Sensormodul" loading="lazy" decoding="async">
       <span class="pc-title">Herzfrequenz-&-SpO2-Sensormodul</span>
       <p class="pc-desc">Herzfrequenz- & SpO2-Sensormodul — Präzisionserkennung | Direkte Herzfrequenz- & SpO2-Ausgabe | Multiplattform-kompatibel</p>
     </a>
@@ -222,7 +222,7 @@ next: false
 <div class="product-grid">
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/ai-voice-module')" class="pc-link">
-      <img :src="withBase('/images/categories/AI-Voice-Module.png')" alt="AI-Sprachinteraktionsmodul" loading="lazy">
+      <img :src="withBase('/images/categories/AI-Voice-Module.webp')" :srcset="withBase('/images/categories/AI-Voice-Module-400.webp') + ' 400w, ' + withBase('/images/categories/AI-Voice-Module.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="AI-Sprachinteraktionsmodul" loading="lazy" decoding="async">
       <span class="pc-title">AI-Sprachinteraktionsmodul</span>
       <p class="pc-desc">110+ Offline-Befehle, 99 % Erkennungsrate im Umkreis von 5 m; Anbindung per UART/IIC an Arduino, Jetson und Raspberry Pi.</p>
     </a>
@@ -230,7 +230,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/kws-voice-module')" class="pc-link">
-      <img :src="withBase('/images/categories/KWS-Voice-Module.png')" alt="KWS-Sprachinteraktionsmodul" loading="lazy">
+      <img :src="withBase('/images/categories/KWS-Voice-Module.webp')" :srcset="withBase('/images/categories/KWS-Voice-Module-400.webp') + ' 400w, ' + withBase('/images/categories/KWS-Voice-Module.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="KWS-Sprachinteraktionsmodul" loading="lazy" decoding="async">
       <span class="pc-title">KWS-Sprachinteraktionsmodul</span>
       <p class="pc-desc">Wake-Word-Erkennung für Chinesisch und Englisch mit Open-Source-Firmware; UART-Ausgabe plus RViz2-Visualisierung.</p>
     </a>
@@ -238,7 +238,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/usb-sound-card')" class="pc-link">
-      <img :src="withBase('/images/categories/AI_SoundCard.png')" alt="USB Soundkarte ohne Treiber" loading="lazy">
+      <img :src="withBase('/images/categories/AI_SoundCard.webp')" :srcset="withBase('/images/categories/AI_SoundCard-400.webp') + ' 400w, ' + withBase('/images/categories/AI_SoundCard.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="USB Soundkarte ohne Treiber" loading="lazy" decoding="async">
       <span class="pc-title">USB Soundkarte ohne Treiber</span>
       <p class="pc-desc">Treiberfreie Soundkarte mit Onboard-Mikrofon und Lautsprecher — das letzte Puzzleteil für die Sprachinteraktion mit Raspberry Pi und Jetson.</p>
     </a>
@@ -246,7 +246,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/2dof-gimbal')" class="pc-link">
-      <img :src="withBase('/images/categories/2DOF-Gimbal.png')" alt="2-DOF-Servo-Pan-Tilt-Einheit" loading="lazy">
+      <img :src="withBase('/images/categories/2DOF-Gimbal.webp')" :srcset="withBase('/images/categories/2DOF-Gimbal-400.webp') + ' 400w, ' + withBase('/images/categories/2DOF-Gimbal.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="2-DOF-Servo-Pan-Tilt-Einheit" loading="lazy" decoding="async">
       <span class="pc-title">2-DOF-Servo-Pan-Tilt-Einheit</span>
       <p class="pc-desc">2-DOF-Pan-Tilt-Einheit mit 2MP-Kamera; Farbverfolgung, Gesichtserkennung und Auto-Follow — eigene Weiterentwicklung in reinem Python.</p>
     </a>
@@ -254,7 +254,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/4k-hdmi-capture')" class="pc-link">
-      <img :src="withBase('/images/categories/4K-HDMI-Capture.png')" alt="4K-HDMI-Capture-Karte" loading="lazy">
+      <img :src="withBase('/images/categories/4K-HDMI-Capture.webp')" :srcset="withBase('/images/categories/4K-HDMI-Capture-400.webp') + ' 400w, ' + withBase('/images/categories/4K-HDMI-Capture.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="4K-HDMI-Capture-Karte" loading="lazy" decoding="async">
       <span class="pc-title">4K-HDMI-Capture-Karte</span>
       <p class="pc-desc">4K-Capture über HDMI/DP mit direktem USB-Anschluss — Live-Streaming, Bildschirmaufzeichnung und Vision-Datenerfassung.</p>
     </a>
@@ -262,7 +262,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/feetech-servo')" class="pc-link">
-      <img :src="withBase('/images/categories/Feetech-Servo.png')" alt="Feetech-Bus-Servos (SCS0009 / STS3215)" loading="lazy">
+      <img :src="withBase('/images/categories/Feetech-Servo.webp')" :srcset="withBase('/images/categories/Feetech-Servo-400.webp') + ' 400w, ' + withBase('/images/categories/Feetech-Servo.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Feetech-Bus-Servos (SCS0009 / STS3215)" loading="lazy" decoding="async">
       <span class="pc-title">Feetech-Bus-Servos (SCS0009 / STS3215)</span>
       <p class="pc-desc">Zwei Bus-Servo-Modelle SCS0009 und STS3215, mit Magnetencoder- oder Potentiometer-Version, inklusive Debug-Tools für den Host-PC.</p>
     </a>
@@ -270,7 +270,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/kvm-switch')" class="pc-link">
-      <img :src="withBase('/images/categories/KVM-Switch.png')" alt="4-in-1-KVM-Switch" loading="lazy">
+      <img :src="withBase('/images/categories/KVM-Switch.webp')" :srcset="withBase('/images/categories/KVM-Switch-400.webp') + ' 400w, ' + withBase('/images/categories/KVM-Switch.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="4-in-1-KVM-Switch" loading="lazy" decoding="async">
       <span class="pc-title">4-in-1-KVM-Switch</span>
       <p class="pc-desc">4-in-1-KVM mit TTL-Serial und Bluetooth-Erweiterung; Mehrgeräte-Umschaltung per Tastendruck — das Effizienz-Tool für den Roboter-Arbeitsplatz.</p>
     </a>
@@ -278,7 +278,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/jetson-orin-radiator')" class="pc-link">
-      <img :src="withBase('/images/categories/Jetson-Orin-Radiator.png')" alt="Jetson Orin Kühlkörper" loading="lazy">
+      <img :src="withBase('/images/categories/Jetson-Orin-Radiator.webp')" :srcset="withBase('/images/categories/Jetson-Orin-Radiator-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-Orin-Radiator.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Jetson Orin Kühlkörper" loading="lazy" decoding="async">
       <span class="pc-title">Jetson Orin Kühlkörper</span>
       <p class="pc-desc">Der Jetson Orin Radiator ist eine leistungsstarke Ganzmetall-Kühllösung, die speziell für die Entwickler-Kits NVIDIA Jetson Orin NX SUPER und Jetson Orin Nano SUPER entwickelt wurde.</p>
     </a>
@@ -286,7 +286,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/de/products/feetech-scs0009-servo')" class="pc-link">
-      <img :src="withBase('/images/categories/Feetech-SCS0009.png')" alt="FEETECH SCS0009 Serienbus-Servo" loading="lazy">
+      <img :src="withBase('/images/categories/Feetech-SCS0009.webp')" :srcset="withBase('/images/categories/Feetech-SCS0009-400.webp') + ' 400w, ' + withBase('/images/categories/Feetech-SCS0009.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="FEETECH SCS0009 Serienbus-Servo" loading="lazy" decoding="async">
       <span class="pc-title">FEETECH SCS0009 Serienbus-Servo</span>
       <p class="pc-desc">Dieser FEETECH-SCS0009-Serienbus-Servo ist ein Roboteraktor, der für die geschickten Hände der AmazingHand angepasst wurde.</p>
     </a>

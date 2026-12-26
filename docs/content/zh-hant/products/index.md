@@ -42,7 +42,7 @@ next: false
 <div class="product-grid">
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/so-arm101')" class="pc-link">
-      <img :src="withBase('/images/categories/SO-ARM101.png')" alt="SO-ARM101 開發套件" loading="lazy">
+      <img :src="withBase('/images/categories/SO-ARM101.webp')" :srcset="withBase('/images/categories/SO-ARM101-400.webp') + ' 400w, ' + withBase('/images/categories/SO-ARM101.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 開發套件" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 開發套件</span>
       <p class="pc-desc">6 自由度開源機械臂；原生 LeRobot 生態，遙操作、數據採集與模仿學習一站式上手。</p>
     </a>
@@ -50,7 +50,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/so-arm101-7dof')" class="pc-link">
-      <img :src="withBase('/images/categories/SO-ARM101-7DOF.png')" alt="SO-ARM101 開源七自由度機械臂" loading="lazy">
+      <img :src="withBase('/images/categories/SO-ARM101-7DOF.webp')" :srcset="withBase('/images/categories/SO-ARM101-7DOF-400.webp') + ' 400w, ' + withBase('/images/categories/SO-ARM101-7DOF.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 開源七自由度機械臂" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 開源七自由度機械臂</span>
       <p class="pc-desc">經典 6 軸之上再加 90° 腕部滾轉；12V 總線舵機，工廠預組裝，附完整教程系列。</p>
     </a>
@@ -58,7 +58,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/amazinghand')" class="pc-link">
-      <img :src="withBase('/images/categories/AmazingHand.png')" alt="AmazingHand 開源 4 指靈巧手" loading="lazy">
+      <img :src="withBase('/images/categories/AmazingHand.webp')" :srcset="withBase('/images/categories/AmazingHand-400.webp') + ' 400w, ' + withBase('/images/categories/AmazingHand.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="AmazingHand 開源 4 指靈巧手" loading="lazy" decoding="async">
       <span class="pc-title">AmazingHand 開源 4 指靈巧手</span>
       <p class="pc-desc">開源 4 指靈巧手：TTL 總線控制、開源 CAD，為具身智能與人機交互研究而生。</p>
     </a>
@@ -66,14 +66,14 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/xlerobot')" class="pc-link">
-      <img :src="withBase('/images/categories/XLeRobot.png')" alt="XLeRobot 雙臂移動機器人" loading="lazy">
+      <img :src="withBase('/images/categories/XLeRobot.webp')" :srcset="withBase('/images/categories/XLeRobot-400.webp') + ' 400w, ' + withBase('/images/categories/XLeRobot.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="XLeRobot 雙臂移動機器人" loading="lazy" decoding="async">
       <span class="pc-title">XLeRobot 雙臂移動機器人</span>
       <p class="pc-desc">雙臂移動機器人：兩支 SO-ARM101 機械臂裝在全向輪底盤上；成品/散件兩種形態，LeRobot 生態全兼容。</p>
     </a>
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/lekiwi')" class="pc-link">
-      <img :src="withBase('/images/categories/Lekiwi.png')" alt="Lekiwi 具身智能移動機器人" loading="lazy">
+      <img :src="withBase('/images/categories/Lekiwi.webp')" :srcset="withBase('/images/categories/Lekiwi-400.webp') + ' 400w, ' + withBase('/images/categories/Lekiwi.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Lekiwi 具身智能移動機器人" loading="lazy" decoding="async">
       <span class="pc-title">Lekiwi 具身智能移動機器人</span>
       <p class="pc-desc">高性價比具身智能移動平台：全向輪底盤 + 教學機械臂，入門 LeRobot 的實惠之選。</p>
     </a>
@@ -81,7 +81,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/tpu-flexible-gripper')" class="pc-link">
-      <img :src="withBase('/images/categories/TPU-Gripper.png')" alt="SO-ARM101 TPU 柔性夾爪" loading="lazy">
+      <img :src="withBase('/images/categories/TPU-Gripper.webp')" :srcset="withBase('/images/categories/TPU-Gripper-400.webp') + ' 400w, ' + withBase('/images/categories/TPU-Gripper.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 TPU 柔性夾爪" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 TPU 柔性夾爪</span>
       <p class="pc-desc">柔性 TPU 夾爪，安全抓取不規則與易碎物品，可選臂載相機。</p>
     </a>
@@ -89,7 +89,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/robot-vision-kit')" class="pc-link">
-      <img :src="withBase('/images/categories/Robot-Vision-Kit.png')" alt="SO-ARM101 機械臂視覺套件" loading="lazy">
+      <img :src="withBase('/images/categories/Robot-Vision-Kit.webp')" :srcset="withBase('/images/categories/Robot-Vision-Kit-400.webp') + ' 400w, ' + withBase('/images/categories/Robot-Vision-Kit.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 機械臂視覺套件" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 機械臂視覺套件</span>
       <p class="pc-desc">腕部/側方/俯視三視角安裝，60FPS 定焦或自動對焦變焦可選；兼容 ACT、SmolVLA、Pi0、GR00T。</p>
     </a>
@@ -97,7 +97,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/overhead-camera-mount')" class="pc-link">
-      <img :src="withBase('/images/categories/Overhead-Camera-Mount.png')" alt="SO-ARM101 頂置相機支架" loading="lazy">
+      <img :src="withBase('/images/categories/Overhead-Camera-Mount.webp')" :srcset="withBase('/images/categories/Overhead-Camera-Mount-400.webp') + ' 400w, ' + withBase('/images/categories/Overhead-Camera-Mount.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 頂置相機支架" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 頂置相機支架</span>
       <p class="pc-desc">俯視數據採集支架，兼容 RealSense——讓機械臂視覺訓練少一塊盲區。</p>
     </a>
@@ -105,7 +105,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/servo-driver-board')" class="pc-link">
-      <img :src="withBase('/images/categories/Servo-Driver-Board.png')" alt="JUXI 總線舵機驅動板" loading="lazy">
+      <img :src="withBase('/images/categories/Servo-Driver-Board.webp')" :srcset="withBase('/images/categories/Servo-Driver-Board-400.webp') + ' 400w, ' + withBase('/images/categories/Servo-Driver-Board.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="JUXI 總線舵機驅動板" loading="lazy" decoding="async">
       <span class="pc-title">JUXI 總線舵機驅動板</span>
       <p class="pc-desc">單總線驅動 253 路舵機，Type-C 即插即用；專為 LeRobot SO-ARM 設計。</p>
     </a>
@@ -113,7 +113,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/pincopen')" class="pc-link">
-      <img :src="withBase('/images/categories/PincOpen.png')" alt="PincOpen 開源平行夾爪" loading="lazy">
+      <img :src="withBase('/images/categories/PincOpen.webp')" :srcset="withBase('/images/categories/PincOpen-400.webp') + ' 400w, ' + withBase('/images/categories/PincOpen.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="PincOpen 開源平行夾爪" loading="lazy" decoding="async">
       <span class="pc-title">PincOpen 開源平行夾爪</span>
       <p class="pc-desc">PincOpen 開源平行夾爪—讓機械臂抓取變得觸手可及！</p>
     </a>
@@ -121,7 +121,7 @@ next: false
   </div>
   <div class="product-card" data-cat="robot">
     <a :href="withBase('/zh-hant/products/so-arm101-amazinghand')" class="pc-link">
-      <img :src="withBase('/images/categories/SO-ARM101-AmazingHand.png')" alt="SO-ARM101 與 AmazingHand 開源靈巧手機械臂" loading="lazy">
+      <img :src="withBase('/images/categories/SO-ARM101-AmazingHand.webp')" :srcset="withBase('/images/categories/SO-ARM101-AmazingHand-400.webp') + ' 400w, ' + withBase('/images/categories/SO-ARM101-AmazingHand.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="SO-ARM101 與 AmazingHand 開源靈巧手機械臂" loading="lazy" decoding="async">
       <span class="pc-title">SO-ARM101 與 AmazingHand 開源靈巧手機械臂</span>
       <p class="pc-desc">SO-ARM101 & AmazingHand 是一個完整的開源具身智慧平台，它將 SO-ARM101 六軸機械臂與 AmazingHand 8 自由度四指靈巧手相結合。</p>
     </a>
@@ -134,14 +134,14 @@ next: false
 <div class="product-grid">
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/zh-hant/products/jetson-agx-orin-devkit')" class="pc-link">
-      <img :src="withBase('/images/categories/Jetson-AGX-Orin.png')" alt="Jetson AGX Orin 開發者套件(64GB)" loading="lazy">
+      <img :src="withBase('/images/categories/Jetson-AGX-Orin.webp')" :srcset="withBase('/images/categories/Jetson-AGX-Orin-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-AGX-Orin.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Jetson AGX Orin 開發者套件(64GB)" loading="lazy" decoding="async">
       <span class="pc-title">Jetson AGX Orin 開發者套件(64GB)</span>
       <p class="pc-desc">275 TOPS 旗艦邊緣 AI 套件；出廠預先刷機、開箱即用，附完整 JetPack 7.2 文檔體系。</p>
     </a>
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/zh-hant/products/jetson-orin-nano-devkit')" class="pc-link">
-      <img :src="withBase('/images/categories/Jetson-Orin-Nano.png')" alt="Jetson Orin Nano Super 開發者套件(8GB)" loading="lazy">
+      <img :src="withBase('/images/categories/Jetson-Orin-Nano.webp')" :srcset="withBase('/images/categories/Jetson-Orin-Nano-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-Orin-Nano.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Jetson Orin Nano Super 開發者套件(8GB)" loading="lazy" decoding="async">
       <span class="pc-title">Jetson Orin Nano Super 開發者套件(8GB)</span>
       <p class="pc-desc">67 TOPS 入門級邊緣 AI，8GB 統一記憶體；從首次刷機到智能體 AI 的全流程文檔。</p>
     </a>
@@ -149,7 +149,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/zh-hant/products/jetson-orin-nx-super-kit')" class="pc-link">
-      <img :src="withBase('/images/categories/Jetson-Orin-NX.png')" alt="Jetson Orin NX Super 開發套件" loading="lazy">
+      <img :src="withBase('/images/categories/Jetson-Orin-NX.webp')" :srcset="withBase('/images/categories/Jetson-Orin-NX-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-Orin-NX.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Jetson Orin NX Super 開發套件" loading="lazy" decoding="async">
       <span class="pc-title">Jetson Orin NX Super 開發套件</span>
       <p class="pc-desc">117/157 TOPS 邊緣平台，預裝 Ubuntu 22.04 與 256GB NVMe，開箱即訓大模型。</p>
     </a>
@@ -157,7 +157,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/zh-hant/products/realsense-depth-camera')" class="pc-link">
-      <img :src="withBase('/images/categories/RealSense-D435i.png')" alt="3D RealSense 深度相機" loading="lazy">
+      <img :src="withBase('/images/categories/RealSense-D435i.webp')" :srcset="withBase('/images/categories/RealSense-D435i-400.webp') + ' 400w, ' + withBase('/images/categories/RealSense-D435i.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="3D RealSense 深度相機" loading="lazy" decoding="async">
       <span class="pc-title">3D RealSense 深度相機</span>
       <p class="pc-desc">D435i / D405 / D405CB 三選一；為 XLeRobot 與 SO-ARM101 提供高精度深度視覺。</p>
     </a>
@@ -165,7 +165,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/zh-hant/products/esp32-s3-wifi-module')" class="pc-link">
-      <img :src="withBase('/images/categories/ESP32-NanoCam.png')" alt="ESP32-S3 WiFi 視頻模組" loading="lazy">
+      <img :src="withBase('/images/categories/ESP32-NanoCam.webp')" :srcset="withBase('/images/categories/ESP32-NanoCam-400.webp') + ' 400w, ' + withBase('/images/categories/ESP32-NanoCam.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="ESP32-S3 WiFi 視頻模組" loading="lazy" decoding="async">
       <span class="pc-title">ESP32-S3 WiFi 視頻模組</span>
       <p class="pc-desc">200 萬像素 WiFi 實時圖傳 + 8 種板載 AI 視覺模式，任何機器人的輕量第一視角。</p>
     </a>
@@ -173,7 +173,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/zh-hant/products/imx219-csi-camera')" class="pc-link">
-      <img :src="withBase('/images/categories/CSI-Camera.png')" alt="79° IMX219 CSI 攝像頭" loading="lazy">
+      <img :src="withBase('/images/categories/CSI-Camera.webp')" :srcset="withBase('/images/categories/CSI-Camera-400.webp') + ' 400w, ' + withBase('/images/categories/CSI-Camera.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="79° IMX219 CSI 攝像頭" loading="lazy" decoding="async">
       <span class="pc-title">79° IMX219 CSI 攝像頭</span>
       <p class="pc-desc">原生 CSI 接口直連 Jetson；77° 視場、低延遲——邊緣視覺的高性價比鏡頭。</p>
     </a>
@@ -181,7 +181,7 @@ next: false
   </div>
   <div class="product-card" data-cat="compute-vision">
     <a :href="withBase('/zh-hant/products/usb-auto-focus-camera')" class="pc-link">
-      <img :src="withBase('/images/categories/USB-AutoFocus-Camera.png')" alt="USB 自動對焦攝像頭" loading="lazy">
+      <img :src="withBase('/images/categories/USB-AutoFocus-Camera.webp')" :srcset="withBase('/images/categories/USB-AutoFocus-Camera-400.webp') + ' 400w, ' + withBase('/images/categories/USB-AutoFocus-Camera.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="USB 自動對焦攝像頭" loading="lazy" decoding="async">
       <span class="pc-title">USB 自動對焦攝像頭</span>
       <p class="pc-desc">1080P 86° 廣角免驅攝像頭，Windows/Linux/Jetson/樹莓派全平台即插即用。</p>
     </a>
@@ -193,7 +193,7 @@ next: false
 <div class="product-grid">
   <div class="product-card" data-cat="sensor">
     <a :href="withBase('/zh-hant/products/imu-module')" class="pc-link">
-      <img :src="withBase('/images/categories/IMU.png')" alt="IMU 高精度慣導模組" loading="lazy">
+      <img :src="withBase('/images/categories/IMU.webp')" :srcset="withBase('/images/categories/IMU-400.webp') + ' 400w, ' + withBase('/images/categories/IMU.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="IMU 高精度慣導模組" loading="lazy" decoding="async">
       <span class="pc-title">IMU 高精度慣導模組</span>
       <p class="pc-desc">100Hz 姿態解算，六/九/十軸可選，IIC + 串口雙通信，ROS 開箱集成。</p>
     </a>
@@ -201,7 +201,7 @@ next: false
   </div>
   <div class="product-card" data-cat="sensor">
     <a :href="withBase('/zh-hant/products/gps-beidou-module')" class="pc-link">
-      <img :src="withBase('/images/categories/GPS.png')" alt="GPS & 北斗 GNSS 定位模組" loading="lazy">
+      <img :src="withBase('/images/categories/GPS.webp')" :srcset="withBase('/images/categories/GPS-400.webp') + ' 400w, ' + withBase('/images/categories/GPS.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="GPS & 北斗 GNSS 定位模組" loading="lazy" decoding="async">
       <span class="pc-title">GPS & 北斗 GNSS 定位模組</span>
       <p class="pc-desc">四星座聯合定位、2.5 米精度，ROS 就緒——戶外機器人定位的入門首選。</p>
     </a>
@@ -209,7 +209,7 @@ next: false
   </div>
   <div class="product-card" data-cat="sensor">
     <a :href="withBase('/zh-hant/products/heart-rate-spo2')" class="pc-link">
-      <img :src="withBase('/images/categories/Heart-Rate-SpO2.png')" alt="心率與血氧飽和度感測器模組" loading="lazy">
+      <img :src="withBase('/images/categories/Heart-Rate-SpO2.webp')" :srcset="withBase('/images/categories/Heart-Rate-SpO2-400.webp') + ' 400w, ' + withBase('/images/categories/Heart-Rate-SpO2.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="心率與血氧飽和度感測器模組" loading="lazy" decoding="async">
       <span class="pc-title">心率與血氧飽和度感測器模組</span>
       <p class="pc-desc">心率血氧感測器模組 — 高精準檢測 | 直出心率血氧值 | 多平台相容</p>
     </a>
@@ -222,7 +222,7 @@ next: false
 <div class="product-grid">
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/ai-voice-module')" class="pc-link">
-      <img :src="withBase('/images/categories/AI-Voice-Module.png')" alt="AI 語音交互模組" loading="lazy">
+      <img :src="withBase('/images/categories/AI-Voice-Module.webp')" :srcset="withBase('/images/categories/AI-Voice-Module-400.webp') + ' 400w, ' + withBase('/images/categories/AI-Voice-Module.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="AI 語音交互模組" loading="lazy" decoding="async">
       <span class="pc-title">AI 語音交互模組</span>
       <p class="pc-desc">110+ 條離線指令、5 米內 99% 辨識率；串口/IIC 接入 Arduino、Jetson 與樹莓派。</p>
     </a>
@@ -230,7 +230,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/kws-voice-module')" class="pc-link">
-      <img :src="withBase('/images/categories/KWS-Voice-Module.png')" alt="KWS 語音交互模組" loading="lazy">
+      <img :src="withBase('/images/categories/KWS-Voice-Module.webp')" :srcset="withBase('/images/categories/KWS-Voice-Module-400.webp') + ' 400w, ' + withBase('/images/categories/KWS-Voice-Module.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="KWS 語音交互模組" loading="lazy" decoding="async">
       <span class="pc-title">KWS 語音交互模組</span>
       <p class="pc-desc">中英文喚醒詞辨識，固件開源；串口輸出 + RViz2 可視化。</p>
     </a>
@@ -238,7 +238,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/usb-sound-card')" class="pc-link">
-      <img :src="withBase('/images/categories/AI_SoundCard.png')" alt="USB 免驅聲卡" loading="lazy">
+      <img :src="withBase('/images/categories/AI_SoundCard.webp')" :srcset="withBase('/images/categories/AI_SoundCard-400.webp') + ' 400w, ' + withBase('/images/categories/AI_SoundCard.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="USB 免驅聲卡" loading="lazy" decoding="async">
       <span class="pc-title">USB 免驅聲卡</span>
       <p class="pc-desc">板載麥克風 + 揚聲器的免驅聲卡，為樹莓派/Jetson 語音交互補齊最後一環。</p>
     </a>
@@ -246,7 +246,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/2dof-gimbal')" class="pc-link">
-      <img :src="withBase('/images/categories/2DOF-Gimbal.png')" alt="2 自由度舵機雲台" loading="lazy">
+      <img :src="withBase('/images/categories/2DOF-Gimbal.webp')" :srcset="withBase('/images/categories/2DOF-Gimbal-400.webp') + ' 400w, ' + withBase('/images/categories/2DOF-Gimbal.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="2 自由度舵機雲台" loading="lazy" decoding="async">
       <span class="pc-title">2 自由度舵機雲台</span>
       <p class="pc-desc">兩軸雲台 + 200 萬攝像頭；顏色追蹤、人臉偵測與自動跟隨，純 Python 二次開發。</p>
     </a>
@@ -254,7 +254,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/4k-hdmi-capture')" class="pc-link">
-      <img :src="withBase('/images/categories/4K-HDMI-Capture.png')" alt="4K HDMI 採集卡" loading="lazy">
+      <img :src="withBase('/images/categories/4K-HDMI-Capture.webp')" :srcset="withBase('/images/categories/4K-HDMI-Capture-400.webp') + ' 400w, ' + withBase('/images/categories/4K-HDMI-Capture.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="4K HDMI 採集卡" loading="lazy" decoding="async">
       <span class="pc-title">4K HDMI 採集卡</span>
       <p class="pc-desc">4K 高清採集，HDMI/DP 多接口 USB 直連——直播錄屏與視覺數據回傳。</p>
     </a>
@@ -262,7 +262,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/feetech-servo')" class="pc-link">
-      <img :src="withBase('/images/categories/Feetech-Servo.png')" alt="Feetech 總線舵機(SCS0009 / STS3215)" loading="lazy">
+      <img :src="withBase('/images/categories/Feetech-Servo.webp')" :srcset="withBase('/images/categories/Feetech-Servo-400.webp') + ' 400w, ' + withBase('/images/categories/Feetech-Servo.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Feetech 總線舵機(SCS0009 / STS3215)" loading="lazy" decoding="async">
       <span class="pc-title">Feetech 總線舵機(SCS0009 / STS3215)</span>
       <p class="pc-desc">SCS0009 / STS3215 總線舵機雙型號，磁編碼與電位器版本齊備，配套上位機調試工具。</p>
     </a>
@@ -270,7 +270,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/kvm-switch')" class="pc-link">
-      <img :src="withBase('/images/categories/KVM-Switch.png')" alt="4 合 1 KVM 切換器" loading="lazy">
+      <img :src="withBase('/images/categories/KVM-Switch.webp')" :srcset="withBase('/images/categories/KVM-Switch-400.webp') + ' 400w, ' + withBase('/images/categories/KVM-Switch.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="4 合 1 KVM 切換器" loading="lazy" decoding="async">
       <span class="pc-title">4 合 1 KVM 切換器</span>
       <p class="pc-desc">4 合 1 KVM：TTL 串口 + 藍牙擴展，多設備一鍵切換——機器人調試桌的效率工具。</p>
     </a>
@@ -278,7 +278,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/jetson-orin-radiator')" class="pc-link">
-      <img :src="withBase('/images/categories/Jetson-Orin-Radiator.png')" alt="Jetson Orin 散熱器" loading="lazy">
+      <img :src="withBase('/images/categories/Jetson-Orin-Radiator.webp')" :srcset="withBase('/images/categories/Jetson-Orin-Radiator-400.webp') + ' 400w, ' + withBase('/images/categories/Jetson-Orin-Radiator.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="Jetson Orin 散熱器" loading="lazy" decoding="async">
       <span class="pc-title">Jetson Orin 散熱器</span>
       <p class="pc-desc">Jetson Orin散熱器是一款高效能全金屬散熱解決方案，專為NVIDIA Jetson Orin NX SUPER和Jetson Orin Nano SUPER開發者套件而設計。</p>
     </a>
@@ -286,7 +286,7 @@ next: false
   </div>
   <div class="product-card" data-cat="accessory">
     <a :href="withBase('/zh-hant/products/feetech-scs0009-servo')" class="pc-link">
-      <img :src="withBase('/images/categories/Feetech-SCS0009.png')" alt="飛特科技 SCS0009 串列匯流排伺服馬達" loading="lazy">
+      <img :src="withBase('/images/categories/Feetech-SCS0009.webp')" :srcset="withBase('/images/categories/Feetech-SCS0009-400.webp') + ' 400w, ' + withBase('/images/categories/Feetech-SCS0009.webp') + ' 800w'" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 280px, 300px" width="800" height="400" alt="飛特科技 SCS0009 串列匯流排伺服馬達" loading="lazy" decoding="async">
       <span class="pc-title">飛特科技 SCS0009 串列匯流排伺服馬達</span>
       <p class="pc-desc">這款 FEETECH SCS0009 串行匯流排舵機是一款適用於 AmazingHand 靈巧手的機械人執行器。</p>
     </a>

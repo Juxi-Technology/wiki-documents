@@ -89,8 +89,8 @@ function buildBreadcrumbLd(url: string, title: string, lang: string) {
 const globalHead = [
   ['meta', { name: 'baidu-site-verification', content: 'codeva-Lzl2d4xzcv' }],
   // favicon 复用现有 logo(此前缺失,浏览器访问会 404;PNG 可直接作 favicon)
-  ['link', { rel: 'icon', type: 'image/png', href: '/images/logos/logo-black.png' }],
-  ['link', { rel: 'apple-touch-icon', href: '/images/logos/logo-black.png' }],
+  ['link', { rel: 'icon', type: 'image/png', href: '/images/logos/logo-black-96.png' }],
+  ['link', { rel: 'apple-touch-icon', href: '/images/logos/apple-touch-icon.png' }],
   ['meta', { property: 'og:type', content: 'website' }],
   // og:image 逐页注入(产品页=产品卡图,产品中心=旗舰图,其余=品牌 logo),见 transformHead
   ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
@@ -166,8 +166,8 @@ export default defineConfig({
 
   themeConfig: {
     logo: {
-      light: '/images/logos/logo-black.png',
-      dark: '/images/logos/logo-white.png',
+      light: '/images/logos/logo-black-96.png',
+      dark: '/images/logos/logo-white-96.png',
     },
     // 三语 nav/sidebar 定义在各 locales.themeConfig 中,这里只放公共 logo
   },

@@ -97,7 +97,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-可選擇跟隨最新版： https://github.com/huggingface/lerobot.git  
+可選擇跟隨最新版： [huggingface/lerobot](https://github.com/huggingface/lerobot.git)  
 
 注：最新版本的命令代碼可能不一致！
 
@@ -852,7 +852,7 @@ conda init
 
 ### **5.關閉此終端，打開新的終端**
 
-參考 https://www.autodl.com/docs/network_turbo/
+參考 [AutoDL network_turbo](https://www.autodl.com/docs/network_turbo/)
 
 ```Plain Text
 source /etc/network_turbo
@@ -874,7 +874,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-可選擇跟隨最新版： https://github.com/huggingface/lerobot.git  
+可選擇跟隨最新版： [huggingface/lerobot](https://github.com/huggingface/lerobot.git)  
 
 注：最新版本的命令代碼可能不一致！
 
@@ -914,7 +914,7 @@ echo $HF_USER
 export HYDRA_FULL_ERROR=1
 ```
 
-**②通過FileZilla上傳本地數據集，參考** https://www.autodl.com/docs/filezilla/
+**②通過FileZilla上傳本地數據集，參考** [AutoDL FileZilla](https://www.autodl.com/docs/filezilla/)
 
 Linux最簡單的安裝方式：
 
@@ -964,7 +964,7 @@ filezilla
 
 ## G. 常見問題
 
-如果使用本文檔教程，請git clone本文檔推薦的github倉庫 https://github.com/Juxi-Technology/lerobot.git
+如果使用本文檔教程，請git clone本文檔推薦的github倉庫 [Juxi-Technology/lerobot](https://github.com/Juxi-Technology/lerobot.git)
 
 本文檔推薦的倉庫是驗證過後的穩定版本，Lerobot官方倉庫是實時更新的最新版本，會出現一些無法預知的問題，例如數據集版本不同，指令不同等。
 
@@ -1082,13 +1082,13 @@ fddebug-master.zip
 
 ## ROS2 仿真控制（可自行實現）
 
-https://github.com/holmsslk/so-arm-moveit-hardware
+[holmsslk/so-arm-moveit-hardware](https://github.com/holmsslk/so-arm-moveit-hardware)
 
 
 
 ## 網頁端設置舵機ID和中位校準
 
-https://bambot.org/feetech.js?lang=zh
+[bambot feetech.js](https://bambot.org/feetech.js?lang=zh)
 
 1、根據舵機型號輸入0或1，點擊“連接”
 

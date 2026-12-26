@@ -86,7 +86,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-최신 버전을 따라도 됩니다: https://github.com/huggingface/lerobot.git
+최신 버전을 따라도 됩니다: [huggingface/lerobot](https://github.com/huggingface/lerobot.git)
 참고: 최신 버전의 명령 코드가 다를 수 있습니다!
 
 #### 5. 환경에 ffmpeg 설치:
@@ -802,7 +802,7 @@ conda init
 
 ### **5.이 터미널 닫고 새 터미널 열기**
 
-https://www.autodl.com/docs/network_turbo/ 참조
+[AutoDL network_turbo](https://www.autodl.com/docs/network_turbo/) 참조
 
 ```Plain Text
 source /etc/network_turbo
@@ -826,7 +826,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-최신 버전 가능: https://github.com/huggingface/lerobot.git
+최신 버전 가능: [huggingface/lerobot](https://github.com/huggingface/lerobot.git)
 참고: 최신 버전 명령 코드가 다를 수 있습니다!
 
 ```PowerShell
@@ -869,7 +869,7 @@ echo $HF_USER
 export HYDRA_FULL_ERROR=1
 ```
 
-**②FileZilla로 로컬 데이터셋 업로드.**https://www.autodl.com/docs/filezilla/ 참조
+**②FileZilla로 로컬 데이터셋 업로드.**[AutoDL FileZilla](https://www.autodl.com/docs/filezilla/) 참조
 
 Linux 가장 간단한 설치 방법:
 
@@ -939,7 +939,7 @@ AutoDL AI 클라우드로 돌아가「로그인 명령」을 복사해 보기 �
 
 ## G. 자주 묻는 질문
 
-본 문서 튜토리얼을 사용한다면 이 문서가 추천하는 github 저장소 https://github.com/Juxi-Technology/lerobot.git 를 git clone 하세요.
+본 문서 튜토리얼을 사용한다면 이 문서가 추천하는 github 저장소 [Juxi-Technology/lerobot](https://github.com/Juxi-Technology/lerobot.git) 를 git clone 하세요.
 
 이 문서가 추천하는 저장소는 검증된 안정 버전입니다. Lerobot 공식 저장소는 실시간 업데이트되는 최신 버전으로 예상치 못한 문제(데이터셋 버전 차이, 명령 차이 등)가 발생할 수 있습니다.
 
@@ -1042,11 +1042,11 @@ fddebug-master.zip
 
 ## ROS2 시뮬레이션 제어(독립적으로 구현 가능)
 
-https://github.com/holmsslk/so-arm-moveit-hardware
+[holmsslk/so-arm-moveit-hardware](https://github.com/holmsslk/so-arm-moveit-hardware)
 
 ## 웹에서 서보 ID 설정 및 중앙값 캘리브레이션
 
-https://bambot.org/feetech.js?lang=zh
+[bambot feetech.js](https://bambot.org/feetech.js?lang=zh)
 
 1. 서보 모델에 따라 0 또는 1을 입력한 후 "Connect"를 클릭합니다.
 

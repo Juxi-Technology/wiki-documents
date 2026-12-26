@@ -86,7 +86,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-最新版に従うこともできます: https://github.com/huggingface/lerobot.git
+最新版に従うこともできます: [huggingface/lerobot](https://github.com/huggingface/lerobot.git)
 注: 最新バージョンのコマンドコードが異なる場合があります!
 
 #### 5. 環境に ffmpeg をインストール:
@@ -802,7 +802,7 @@ conda init
 
 ### **5.このターミナルを閉じて、新しいターミナルを開く**
 
-https://www.autodl.com/docs/network_turbo/ を参照
+[AutoDL network_turbo](https://www.autodl.com/docs/network_turbo/) を参照
 
 ```Plain Text
 source /etc/network_turbo
@@ -826,7 +826,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-最新版に従うこともできます: https://github.com/huggingface/lerobot.git
+最新版に従うこともできます: [huggingface/lerobot](https://github.com/huggingface/lerobot.git)
 注: 最新バージョンのコマンドコードが異なる場合があります!
 
 ```PowerShell
@@ -869,7 +869,7 @@ echo $HF_USER
 export HYDRA_FULL_ERROR=1
 ```
 
-**②FileZillaでローカルデータセットをアップロード。**https://www.autodl.com/docs/filezilla/ を参照
+**②FileZillaでローカルデータセットをアップロード。**[AutoDL FileZilla](https://www.autodl.com/docs/filezilla/) を参照
 
 Linuxでの最も簡単なインストール方法:
 
@@ -939,7 +939,7 @@ AutoDL算力雲に戻り「ログイン指令」をコピーして見やすい�
 
 ## G. よくある質問
 
-本チュートリアルを使用する場合は、本ドキュメントで推奨している github リポジトリ https://github.com/Juxi-Technology/lerobot.git を git clone してください。
+本チュートリアルを使用する場合は、本ドキュメントで推奨している github リポジトリ [Juxi-Technology/lerobot](https://github.com/Juxi-Technology/lerobot.git) を git clone してください。
 
 本ドキュメントで推奨しているリポジトリは検証済みの安定版です。Lerobot公式リポジトリはリアルタイム更新の最新版で、予期しない問題(データセットバージョン違い、コマンド違いなど)が発生する可能性があります。
 
@@ -1042,11 +1042,11 @@ fddebug-master.zip
 
 ## ROS2 シミュレーション制御（別途実装可能）
 
-https://github.com/holmsslk/so-arm-moveit-hardware
+[holmsslk/so-arm-moveit-hardware](https://github.com/holmsslk/so-arm-moveit-hardware)
 
 ## ウェブ上でサーボ ID を設定し中位キャリブレーションを行う
 
-https://bambot.org/feetech.js?lang=zh
+[bambot feetech.js](https://bambot.org/feetech.js?lang=zh)
 
 1. サーボモデルに応じて 0 または 1 を入力し、「Connect」をクリックします。
 

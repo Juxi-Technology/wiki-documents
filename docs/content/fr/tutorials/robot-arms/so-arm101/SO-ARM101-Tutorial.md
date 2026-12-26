@@ -86,7 +86,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-Possibilité de suivre la dernière version : https://github.com/huggingface/lerobot.git
+Possibilité de suivre la dernière version : [huggingface/lerobot](https://github.com/huggingface/lerobot.git)
 Note : les commandes de la dernière version peuvent différer !
 
 #### 5. Installer ffmpeg dans votre environnement :
@@ -813,7 +813,7 @@ conda init
 
 ### **5. Fermer ce terminal, en ouvrir un nouveau**
 
-Voir https://www.autodl.com/docs/network_turbo/
+Voir [AutoDL network_turbo](https://www.autodl.com/docs/network_turbo/)
 
 ```Plain Text
 source /etc/network_turbo
@@ -837,7 +837,7 @@ conda activate lerobot
 git clone https://github.com/Juxi-Technology/lerobot.git
 ```
 
-Alternative : https://github.com/huggingface/lerobot.git – les commandes de la dernière version peuvent différer !
+Alternative : [huggingface/lerobot](https://github.com/huggingface/lerobot.git) – les commandes de la dernière version peuvent différer !
 
 ```PowerShell
 conda install ffmpeg -c conda-forge
@@ -879,7 +879,7 @@ echo $HF_USER
 export HYDRA_FULL_ERROR=1
 ```
 
-**② Upload du dataset local via FileZilla :** voir https://www.autodl.com/docs/filezilla/
+**② Upload du dataset local via FileZilla :** voir [AutoDL FileZilla](https://www.autodl.com/docs/filezilla/)
 
 Installation la plus simple sous Linux :
 
@@ -949,7 +949,7 @@ Après l'entraînement, exporter le modèle depuis le répertoire train
 
 ## G. Questions fréquentes
 
-Avec ce tutoriel, cloner le dépôt recommandé https://github.com/Juxi-Technology/lerobot.git
+Avec ce tutoriel, cloner le dépôt recommandé [Juxi-Technology/lerobot](https://github.com/Juxi-Technology/lerobot.git)
 
 Le dépôt recommandé est la version stable validée ; le dépôt officiel Lerobot est mis à jour en continu et peut causer des problèmes imprévus (versions de dataset différentes, commandes différentes).
 
@@ -1050,11 +1050,11 @@ Sélectionner le numéro de port, régler la vitesse en bauds sur 1000000, ouvri
 
 ## Contrôle par simulation ROS2 (peut être implémenté indépendamment)
 
-https://github.com/holmsslk/so-arm-moveit-hardware
+[holmsslk/so-arm-moveit-hardware](https://github.com/holmsslk/so-arm-moveit-hardware)
 
 ## Définir l'ID du servo et la calibration médiane sur le web
 
-https://bambot.org/feetech.js?lang=zh
+[bambot feetech.js](https://bambot.org/feetech.js?lang=zh)
 
 1. Saisir 0 ou 1 selon le modèle du servo, puis cliquer sur « Connect ».
 
