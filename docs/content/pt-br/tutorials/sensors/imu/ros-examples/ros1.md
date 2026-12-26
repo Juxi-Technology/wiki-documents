@@ -12,7 +12,7 @@ description: "Aplicação ROS1 do módulo IMU da Juxi Technology — configurar 
 
 **Versão ROS1: noetic**
 
-### Configuração do ambiente ROS1
+## Configuração do ambiente ROS1
 
 1. **Configurar a fonte de instalação do ROS1**
 
@@ -50,7 +50,7 @@ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### Conectar o dispositivo à máquina virtual
+## Conectar o dispositivo à máquina virtual
 
 1. **Verificar o dispositivo**
 
@@ -94,7 +94,7 @@ ll /dev/imu-serial
 sudo usermod -aG dialout ash
 ```
 
-### Importar o pacote compactado preparado
+## Importar o pacote compactado preparado
 
 1. **No mesmo diretório do Feishu há** [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb)
 
@@ -114,7 +114,7 @@ pip install -e .
 python setup.py install
 ```
 
-### Instalação das bibliotecas Python
+## Instalação das bibliotecas Python
 
 ```PowerShell
 sudo pip3 install pyserial
@@ -128,7 +128,7 @@ sudo apt-get install ros-noetic-imu-filter-madgwick
 sudo apt-get install ros-noetic-rviz-imu-plugin
 ```
 
-### Construir o projeto ROS1
+## Construir o projeto ROS1
 
 1. **Abra um novo terminal no diretório /home e crie um novo espaço de trabalho ros1**
 
@@ -161,7 +161,7 @@ source ~/imu_ros1/devel/setup.bash
 source ~/.bashrc
 ```
 
-### Iniciar o nó ROS1
+## Iniciar o nó ROS1
 
 1. **Abra um terminal e execute roscore para iniciar o nó**
 
@@ -196,7 +196,7 @@ cd ~/imu_ros1
 rosrun IMU_ROS1 imu_driver.py
 ```
 
-### Impressão dos dados do IMU
+## Impressão dos dados do IMU
 
 1. **Abra um novo terminal e verifique os tópicos do IMU**
 
@@ -215,7 +215,7 @@ rostopic echo /imu/data_raw
 rostopic echo /imu/mag
 ```
 
-### Visualização no RViz
+## Visualização no RViz
 
 1. **Execute o comando para iniciar o rviz**
 
@@ -223,7 +223,7 @@ rostopic echo /imu/mag
 roslaunch IMU_ROS1 imu_display.launch
 ```
 
-### Perguntas frequentes
+## Perguntas frequentes
 
 1. Se o nó falhar ao abrir, tente os comandos abaixo
 

@@ -13,33 +13,33 @@ description: "中英認識語ファームウェアのダウンロードと書き
 
 ## [启英泰伦音声AIプラットフォーム](https://aiplatform.chipintelli.com/home/index.html)に入る
 
-#### 启英泰伦公式サイトのアカウントを登録
+### 启英泰伦公式サイトのアカウントを登録
 
-#### 上部メニュー「平台功能」をクリックし、「产品固件及SDK深度开发」を選択
+### 上部メニュー「平台功能」をクリックし、「产品固件及SDK深度开发」を選択
 
 ![上部メニュー「平台功能」をクリックし、「产品固件及SDK深度开发」を選択 – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/1.png)
 
 ---
 
-#### 「离线语音识别大模型应用」をクリック
+### 「离线语音识别大模型应用」をクリック
 
 ![上部メニュー「平台功能」をクリックし、「产品固件及SDK深度开发」を選択 – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/2.png)
 
 ---
 
-#### 「语音识别固件及SDK开发」をクリック
+### 「语音识别固件及SDK开发」をクリック
 
 ![「语音识别固件及SDK开发」をクリック – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/3.png)
 
 ---
 
-#### 新規プロジェクト作成
+### 新規プロジェクト作成
 
 ![「语音识别固件及SDK开发」をクリック – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/4.png)
 
 ---
 
-#### 製品情報の記入
+### 製品情報の記入
 
 1. **製品名：**ご自身の命名ルールで構いません
 
@@ -59,7 +59,7 @@ description: "中英認識語ファームウェアのダウンロードと書き
 
 ---
 
-#### ファームウェア情報の選択
+### ファームウェア情報の選択
 
 > ここで中文または英文を選択できます
 >
@@ -80,13 +80,13 @@ description: "中英認識語ファームウェアのダウンロードと書き
 
 ---
 
-#### ファームウェア設定
+### ファームウェア設定
 
 ![ファームウェア設定 – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/7.png)
 
 ---
 
-#### ウェイクワードファームウェアのダウンロード
+### ウェイクワードファームウェアのダウンロード
 
 1. アップロード - 対応する言語のウェイクワード表を選択
 
@@ -108,7 +108,7 @@ description: "中英認識語ファームウェアのダウンロードと書き
 
 ## 音声モジュールへのファームウェア書き込み
 
-#### 音声モジュール書き込みソフトウェアの圧縮パッケージをダウンロード
+### 音声モジュール書き込みソフトウェアの圧縮パッケージをダウンロード
 
 音声モジュールファームウェア書き込みソフトウェア.7z
 
@@ -134,9 +134,9 @@ description: "中英認識語ファームウェアのダウンロードと書き
 
 ![音声モジュール書き込みソフトウェアの圧縮パッケージをダウンロード – 5](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/14.png)
 
-#### 完了後は左側の対応する他のチュートリアルへ移動できます
+### 完了後は左側の対応する他のチュートリアルへ移動できます
 
-#### ここに準備済みのファームウェア資料があり、直接書き込めます
+### ここに準備済みのファームウェア資料があり、直接書き込めます
 
 CI1302_中文_单麦_V00681_UART0_115200_2M.bin
 

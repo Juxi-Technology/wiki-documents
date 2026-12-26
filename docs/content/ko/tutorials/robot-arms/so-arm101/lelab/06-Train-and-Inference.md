@@ -25,7 +25,7 @@ description: "LeLab 학습과 추론: 데이터셋과 정책 유형(보통 ACT�
 
 ### 로컬 또는 클라우드
 
-| | 로컬 | Hugging Face 클라우드 작업 |
+| 항목 | 로컬 | Hugging Face 클라우드 작업 |
 |---|---|---|
 | 필요 | 이 머신의 GPU | 접근 권한이 있는 Hugging Face 계정 |
 | 속도 | GPU에 따라 다름 | 작업마다 선택하는 고정 머신 |

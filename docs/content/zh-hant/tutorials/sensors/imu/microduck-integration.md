@@ -9,7 +9,7 @@ description: "用 I²C 將本模組接入 MicroDuck 替換軀幹 IMU：狀態、
 
 ## 狀態
 
-| | |
+| 項目 | 值 |
 |---|---|
 | IMU 資料鏈：取樣、解碼、觀測槽位 | **已在真硬體驗證** |
 | MicroDuck 執行環境（`robotd`）接線 | **將在整合階段推進** |
@@ -22,7 +22,7 @@ description: "用 I²C 將本模組接入 MicroDuck 替換軀幹 IMU：狀態、
 
 ## 接線
 
-| | |
+| 項目 | 值 |
 |---|---|
 | 模組 | ICM-42670-P，I²C 從機 **0x23** |
 | 腳位 | GND / 3V3 / SDA / SCL |
@@ -46,7 +46,7 @@ cargo run -p duck-control --example imu_probe -- /dev/i2c-7 20
 cargo run -p duck-control --example imu_to_observation -- /dev/i2c-7 20
 ```
 
-| 期望 | |
+| 期望 | 值 |
 |---|---|
 | 取樣率 | 約 100 Hz，零次讀取失敗 |
 | 第二條命令 | `obs[0..3]`（陀螺儀）、`obs[3..6]`（重力）與關節區塊 **零不符** |

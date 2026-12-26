@@ -9,7 +9,7 @@ Este módulo puede sustituir la IMU del tronco de MicroDuck — la placa `imu_to
 
 ## Estado
 
-| | |
+| Elemento | Valor |
 |---|---|
 | Cadena de datos de la IMU: muestreo, decodificación, ranuras de observación | **verificada en hardware real** |
 | Integración en el runtime de MicroDuck (`robotd`) | **planificada para la fase de integración** |
@@ -22,7 +22,7 @@ Ese repositorio es la versión autorizada de esta página: allí están el cable
 
 ## Cableado
 
-| | |
+| Elemento | Valor |
 |---|---|
 | Módulo | ICM-42670-P, esclavo I²C **0x23** |
 | Pines | GND / 3V3 / SDA / SCL |
@@ -46,7 +46,7 @@ cargo run -p duck-control --example imu_probe -- /dev/i2c-7 20
 cargo run -p duck-control --example imu_to_observation -- /dev/i2c-7 20
 ```
 
-| Esperado | |
+| Esperado | Valor |
 |---|---|
 | Frecuencia de muestreo | ~100 Hz, sin errores de lectura |
 | Segundo comando | ninguna discrepancia en `obs[0..3]` (giroscopio), `obs[3..6]` (gravedad) ni los bloques de articulaciones |

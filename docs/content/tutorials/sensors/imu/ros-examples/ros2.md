@@ -12,7 +12,7 @@ description: "IMU ROS2 application tutorial: set up ROS2 Humble on Ubuntu 22.04,
 
 **ROS2 version: humble**
 
-### ROS2 environment setup
+## ROS2 environment setup
 
 1. **Update the download sources**
 
@@ -26,7 +26,7 @@ sudo apt update
 wget http://fishros.com/install -O fishros && . fishros
 ```
 
-### Connect the device to the VM
+## Connect the device to the VM
 
 1. **Check the device**
 
@@ -60,7 +60,7 @@ sudo service udev restart
 ll /dev/imu-serial
 ```
 
-### Import the prepared archive
+## Import the prepared archive
 
 1. **Available in the same Feishu directory**: [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)
 
@@ -79,14 +79,14 @@ pip install -e .
 python setup.py install
 ```
 
-### Install Python libraries
+## Install Python libraries
 
 ```PowerShell
 sudo pip3 install pyserial
 sudo pip3 install smbus2
 ```
 
-### Build the ROS2 project
+## Build the ROS2 project
 
 1. **Return to the ~/IMU_ROS2 directory**
 
@@ -109,14 +109,14 @@ After a successful build, run the following command to check whether the imu_ros
 
 `ros2 pkg executables imu_ros2`
 
-### Start the ROS2 nodes
+## Start the ROS2 nodes
 
 ```PowerShell
 source install/setup.bash
 ros2 run imu_ros2 imu_publisher
 ```
 
-### IMU data output
+## IMU data output
 
 1. **Open a new terminal and list the imu topics**
 
@@ -136,7 +136,7 @@ ros2 topic echo /imu/data
 ros2 topic echo /imu/mag
 ```
 
-### RViz2 visualization
+## RViz2 visualization
 
 1. **Run the command to open the rviz interface**
 
@@ -144,7 +144,7 @@ ros2 topic echo /imu/mag
 ros2 launch imu_ros2 imu_visualization.launch.py
 ```
 
-### FAQ
+## FAQ
 
 1. If the node fails to start, try the following commands
 

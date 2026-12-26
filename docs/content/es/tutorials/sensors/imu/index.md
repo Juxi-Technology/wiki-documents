@@ -5,7 +5,7 @@ description: "Tutorial del módulo IMU de alta precisión: descarga del paquete,
 
 # Tutorial del sensor de actitud IMU de alta precisión
 
-### Descargue el paquete [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb) o [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb), extráigalo y entre en ~/IMU_Library
+## Descargue el paquete [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb) o [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb), extráigalo y entre en ~/IMU_Library
 
 1. **Instalar las librerías Python necesarias**
 
@@ -54,7 +54,7 @@ ll /dev/imu-serial
 lrwxrwxrwx 1 root root 7 1月 22 10:00 /dev/imu-serial -> ttyUSB0
 ```
 
-### Comunicación serie
+## Comunicación serie
 
 1. **Entre en el directorio ~/IMU_Library/IMU_Library y ejecute el archivo IMU_Serial_Library.py**
 
@@ -67,7 +67,7 @@ cd ~/imu_ros2/src/IMU_ROS2/IMU_Library/IMU_Library
 python3 IMU_Serial_Library.py
 ```
 
-### Comunicación I2C
+## Comunicación I2C
 
 1. **Entre en el directorio ~/IMU_Library/IMU_Library y ejecute el archivo IMU_I2C_Library.py**
 
@@ -78,7 +78,7 @@ cd ~/IMU_Library/IMU_Library
 python3 IMU_I2C_Library.py
 ```
 
-### Calibración IMU
+## Calibración IMU
 
 1. **Entre en el directorio ~/IMU_Library/IMU_Library y ejecute el archivo imu_calibration_tool.py**
 

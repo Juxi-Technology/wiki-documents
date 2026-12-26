@@ -12,7 +12,7 @@ description: "IMU 姿态传感器 ROS1 应用教程：基于 Ubuntu 20.04 与 RO
 
 **ROS1版本：noetic**
 
-### ROS1环境配置
+## ROS1环境配置
 
 1. **设置ROS1安装源**
 
@@ -50,7 +50,7 @@ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### 设备连接至虚拟机
+## 设备连接至虚拟机
 
 1. **查看设备**
 
@@ -94,7 +94,7 @@ ll /dev/imu-serial
 sudo usermod -aG dialout ash
 ```
 
-### 导入准备好的压缩包
+## 导入准备好的压缩包
 
 1. **飞书同级目录下有**[IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb)
 
@@ -114,7 +114,7 @@ pip install -e .
 python setup.py install
 ```
 
-### python相关库安装
+## python相关库安装
 
 ```PowerShell
 sudo pip3 install pyserial
@@ -128,7 +128,7 @@ sudo apt-get install ros-noetic-imu-filter-madgwick
 sudo apt-get install ros-noetic-rviz-imu-plugin
 ```
 
-### 构建ROS1项目
+## 构建ROS1项目
 
 1. **在/home目录下新开终端，新建ros1工作空间**
 
@@ -161,7 +161,7 @@ source ~/imu_ros1/devel/setup.bash
 source ~/.bashrc
 ```
 
-### 开启ROS1节点
+## 开启ROS1节点
 
 1. **打开终端，输入roscore启动节点**
 
@@ -196,7 +196,7 @@ cd ~/imu_ros1
 rosrun IMU_ROS1 imu_driver.py
 ```
 
-### IMU数据打印
+## IMU数据打印
 
 1. **打开新的终端，查看imu话题**
 
@@ -215,7 +215,7 @@ rostopic echo /imu/data_raw
 rostopic echo /imu/mag
 ```
 
-### RViz可视化
+## RViz可视化
 
 1. **运行命令启动rviz**
 
@@ -223,7 +223,7 @@ rostopic echo /imu/mag
 roslaunch IMU_ROS1 imu_display.launch
 ```
 
-### 常见问题
+## 常见问题
 
 1. 启动节点如出现打开失败，请尝试以下指令
 

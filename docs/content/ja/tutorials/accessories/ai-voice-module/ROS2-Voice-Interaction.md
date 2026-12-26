@@ -7,13 +7,13 @@ description: "AI 音声対話モジュールの ROS2 連携チュートリアル
 
 ## 1、環境準備
 
-#### システム要件
+### システム要件
 
 - **オペレーティングシステム**：Ubuntu 22.04
 
 - **ROS2 バージョン**：Humble
 
-#### 依存ライブラリのインストール
+### 依存ライブラリのインストール
 
 ```Bash
 # 1. ソースを更新
@@ -37,7 +37,7 @@ sudo apt install python3-smbus2 i2c-tools -y
 
 AI 音声対話モジュールは以下の 3 種類の配線方法に対応しています：
 
-#### 自動検出メカニズム
+### 自動検出メカニズム
 
 ROS2 ノードの起動時には、以下の順序で配線方法を自動検出します：
 
@@ -53,19 +53,19 @@ ROS2 ノードの起動時には、以下の順序で配線方法を自動検出
 
 ## 3、IIC プロトコルの説明
 
-#### IIC スレーブ設定
+### IIC スレーブ設定
 
-#### レジスタ定義
+### レジスタ定義
 
 ---
 
 ## 4、シリアルポートプロトコルの説明 (Type-C / UART)
 
-#### フレームフォーマット
+### フレームフォーマット
 
 各フレームは固定で **5 バイト**です：
 
-#### ボーレート
+### ボーレート
 
 固定 **115200** bps です。
 
@@ -73,20 +73,20 @@ ROS2 ノードの起動時には、以下の順序で配線方法を自動検出
 
 ## 5、ワークスペースとディレクトリ構造の作成
 
-#### ディレクトリの作成
+### ディレクトリの作成
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### ROS2 パッケージの作成
+### ROS2 パッケージの作成
 
 ```Bash
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### 最終的なディレクトリ構造
+### 最終的なディレクトリ構造
 
 ```Bash
 ~/juxi_speech_ws/
@@ -110,7 +110,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 ## 6、ファイルの内容と配置
 
-#### ファイル 1：`voice_node.py` (音声制御ノード)
+### ファイル 1：`voice_node.py` (音声制御ノード)
 
 **場所**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -143,7 +143,7 @@ def detect_connection(logger):
 
 （完全なコードはプロジェクトで提供される `voice_node.py` ファイルをご参照ください）
 
-#### ファイル 2：`rviz_control.py` (RViz 制御ノード)
+### ファイル 2：`rviz_control.py` (RViz 制御ノード)
 
 **場所**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -151,7 +151,7 @@ def detect_connection(logger):
 
 （完全なコードはプロジェクトで提供される `rviz_control.py` ファイルをご参照ください）
 
-#### ファイル 3：`setup.py` の変更
+### ファイル 3：`setup.py` の変更
 
 **場所**：`~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -168,14 +168,14 @@ entry_points={
 
 ## 7、ビルドと実行
 
-#### ビルド
+### ビルド
 
 ```Bash
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### 環境変数
+### 環境変数
 
 ```Bash
 source ~/juxi_speech_ws/install/setup.bash
@@ -183,7 +183,7 @@ source ~/juxi_speech_ws/install/setup.bash
 echo "source ~/juxi_speech_ws/install/setup.bash" >> ~/.bashrc
 ```
 
-#### 権限設定
+### 権限設定
 
 ```Bash
 # I2C 権限
@@ -197,7 +197,7 @@ sudo usermod -aG dialout $USER
 sudo usermod -aG i2c $USER
 ```
 
-#### ノードの実行（3 つのターミナル）
+### ノードの実行（3 つのターミナル）
 
 **ターミナル 1**：音声ノード
 
@@ -260,11 +260,11 @@ rviz2
 
 ## 9、使用方法
 
-#### ウェイクアップ
+### ウェイクアップ
 
 モジュールに向かって **"你好小犀"** と言う → モジュールが "我在" と応答します
 
-#### コマンドの送信
+### コマンドの送信
 
 - "小车前进" → ブロックが前進
 
@@ -276,7 +276,7 @@ rviz2
 
 - "显示电量" → バッテリー残量のテキスト
 
-#### ホストからの再生トリガー
+### ホストからの再生トリガー
 
 ```Bash
 # パッシブ再生

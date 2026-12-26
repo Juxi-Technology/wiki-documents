@@ -17,11 +17,11 @@ uartassist5.0.2.zip
 
 ## 3. Configurar as definições do assistente de porta serial
 
-#### Selecione o número da porta serial correspondente e defina a taxa de transmissão como 115200
+### Selecione o número da porta serial correspondente e defina a taxa de transmissão como 115200
 
 ![1. Descarregar o assistente de porta serial – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/PC-serial-communication/2.png)
 
-#### Abra o ficheiro "Lista de Protocolos de Palavras de Comando e Anúncio V1_Modelo Chinês"
+### Abra o ficheiro "Lista de Protocolos de Palavras de Comando e Anúncio V1_Modelo Chinês"
 
 > Selecione o modelo de idioma correspondente ao firmware a ser gravado
 > 

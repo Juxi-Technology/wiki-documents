@@ -30,7 +30,7 @@ LeRobot est la bibliothèque — pilotes de robots, format de jeu de données, c
 
 ## Prérequis
 
-| | |
+| Élément | Valeur |
 |---|---|
 | Robot | **bras leader + follower SO-101** — la seule configuration prise en charge |
 | Ordinateur | Linux, macOS ou Windows |

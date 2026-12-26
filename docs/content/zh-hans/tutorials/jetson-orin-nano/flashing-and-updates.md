@@ -36,7 +36,7 @@ review_owner: cheny
 
 在 Jetson Orin Nano Super Developer Kit 上安装或更新 BSP（Jetson Linux），NVIDIA 官方支持三种方式。有两个硬件事实决定了所有方式的走向：**包装内不含任何存储**（无 eMMC、无 microSD 卡、无 SSD），且 JetPack 7.2 **移除了 SD 卡镜像**——U 盘上的统一 ISO 取而代之，而 microSD 卡本身仍是有效的安装目标。
 
-| | Jetson ISO（推荐） | NVIDIA SDK Manager | Linux_for_Tegra 刷机脚本 |
+| 项目 | Jetson ISO（推荐） | NVIDIA SDK Manager | Linux_for_Tegra 刷机脚本 |
 |---|---|---|---|
 | 简要说明 | 在任意 PC 上制作 USB 安装盘，从它启动套件；在套件上选择目标存储 | 主机 PC 上的 GUI 工具；通过 USB-C 把 BSP 刷写到所选存储 | 主机 PC 上的命令行刷机工具；可直接控制目标 |
 | Ubuntu 主机 PC | 不需要 | 需要（x86_64） | 需要（x86_64） |
@@ -92,7 +92,7 @@ SDK Manager 是主机 PC 方式：它通过 USB-C 刷写 BSP，也能更新套�
 
 安装器只提供启动时**已经接上**的存储。请先做决定、装好存储，再启动安装器。
 
-| | microSD 卡 | NVMe SSD |
+| 项目 | microSD 卡 | NVMe SSD |
 |---|---|---|
 | 规格 | 64 GB UHS-1 或更大，推荐 | M.2 Key-M 插槽中的 PCIe NVMe 硬盘 |
 | 安装位置 | **模块底面**的卡槽 | M.2 Key-M 2280 插槽（PCIe 3.0 x4）或 2230 插槽（PCIe 3.0 x2） |

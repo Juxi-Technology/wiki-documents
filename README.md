@@ -40,7 +40,7 @@ npm run docs:dev      # http://localhost:5173 (search index is built only by doc
 ```bash
 npm run check:links   # verify all internal sidebar/body links resolve
 npm run check:hreflang  # verify all 11 language hreflang targets + x-default exist
-npm run check:headings   # verify every content page has exactly one H1
+npm run check:headings   # verify one H1, non-empty headings, no skipped heading levels
 npm run check         # run all checks (the same command CI runs)
 npm run check:descriptions  # verify every content page has a non-empty description
 npm run docs:build    # production build + Pagefind search index (docs/.vitepress/dist)

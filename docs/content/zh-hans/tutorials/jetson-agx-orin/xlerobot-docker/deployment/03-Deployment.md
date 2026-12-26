@@ -21,7 +21,7 @@ description: "拉取 Jetson AGX Orin 的 XLeRobot Docker 镜像，以 GPU 访问
 docker pull chenyang310/xlerobot:jetson
 ```
 
-| | |
+| 项目 | 值 |
 |---|---|
 | 架构 | `arm64` |
 | 运行环境 | Jetson + JetPack 7.2 |

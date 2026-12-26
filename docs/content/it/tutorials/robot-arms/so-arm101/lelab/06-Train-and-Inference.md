@@ -25,7 +25,7 @@ La scheda trasmette il log di addestramento e mostra i checkpoint mentre vengono
 
 ### Locale o cloud
 
-| | Locale | Job cloud Hugging Face |
+| Elemento | Locale | Job cloud Hugging Face |
 |---|---|---|
 | Requisiti | Una GPU su questa macchina | Un account Hugging Face con accesso |
 | Velocità | Dipende dalla tua GPU | Macchina fissa, scelta per ogni job |

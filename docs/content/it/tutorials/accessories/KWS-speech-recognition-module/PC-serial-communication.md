@@ -17,11 +17,11 @@ uartassist5.0.2.zip
 
 ## 3. Configurare l'assistente seriale
 
-#### Selezionare la porta seriale corrispondente, baudrate 115200
+### Selezionare la porta seriale corrispondente, baudrate 115200
 
 ![1. Scaricare l'assistente seriale – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/PC-serial-communication/2.png)
 
-#### Aprire il file « 命令词播报词协议列表V1_中文模板 »
+### Aprire il file « 命令词播报词协议列表V1_中文模板 »
 
 > Selezionare il modello di lingua corrispondente al firmware flashato
 >

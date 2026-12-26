@@ -771,19 +771,19 @@ lerobot-rollout \
 
 ## F. クラウドサーバーでの訓練展開とモデルエクスポート
 
-#### **1.「算力市場」をクリックし、必要なGPUを選択。できるだけ多コアを選ぶ**
+### **1.「算力市場」をクリックし、必要なGPUを選択。できるだけ多コアを選ぶ**
 ![1.「算力市場」をクリックし、必要なGPUを選択。できるだけ多コアを選ぶ – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/8.png)
 
 
-#### **2.「按量計費」を選択し、ベースイメージは「Miniconda/conda3/3.8(ubuntu20.04)/11.8」を選択、「立即創建」をクリック**
+### **2.「按量計費」を選択し、ベースイメージは「Miniconda/conda3/3.8(ubuntu20.04)/11.8」を選択、「立即創建」をクリック**
 ![2.「按量計費」を選択し、ベースイメージは「Miniconda/conda3/3.8ubuntu20.04/11.8」を選択、「立即創建」をクリック – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/9.png)
 
 
-#### **3.「JupyterLab」をクリックしてコントロール画面に入り、ターミナルを開く**
+### **3.「JupyterLab」をクリックしてコントロール画面に入り、ターミナルを開く**
 ![3.「JupyterLab」をクリックしてコントロール画面に入り、ターミナルを開く – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/10.png)
 
 
-#### **4.conda環境を初期化**
+### **4.conda環境を初期化**
 
 ```Plain Text
 conda env list
@@ -800,7 +800,7 @@ conda init
 ![4.conda環境を初期化 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/11.png)
 
 
-#### **5.このターミナルを閉じて、新しいターミナルを開く**
+### **5.このターミナルを閉じて、新しいターミナルを開く**
 
 https://www.autodl.com/docs/network_turbo/ を参照
 
@@ -812,7 +812,7 @@ source /etc/network_turbo
 
 
 
-#### **6.lerobot環境を作成**
+### **6.lerobot環境を作成**
 
 ```PowerShell
 conda create -y -n lerobot python=3.10
@@ -835,13 +835,13 @@ conda install ffmpeg -c conda-forge
 ![6.lerobot環境を作成 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/13.png)
 
 
-#### **7.srcディレクトリのlerobotに入り、feetechモーター依存を含むLeRobotをインストール:**
+### **7.srcディレクトリのlerobotに入り、feetechモーター依存を含むLeRobotをインストール:**
 
 ```PowerShell
 cd ~/lerobot && pip install -e ".[feetech]"
 ```
 
-#### **8.データセットをクラウドサーバーにインポート**
+### **8.データセットをクラウドサーバーにインポート**
 
 2つのケースがあります。1つは**データ収集時にすでにhuggingfaceデータベースにアップロード済みの場合**、もう1つはそうでない場合です。
 
@@ -925,11 +925,11 @@ AutoDL算力雲に戻り「ログイン指令」をコピーして見やすい�
 
 
 
-#### 9.データセット訓練
+### 9.データセット訓練
 
 本チュートリアルの [E.データセット訓練と評価] を参照し、クラウドサーバーで訓練コマンドを実行
 
-#### 10.モデルファイルのエクスポート
+### 10.モデルファイルのエクスポート
 
 訓練完了後、対応するtrainディレクトリの訓練モデルをエクスポート
 ![10.モデルファイルのエクスポート – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/24.png)

@@ -324,7 +324,7 @@ CONFIG_SND_USB_CAIAQ=y
 sudo modprobe snd_usb_audio
 ```
 
-##### Étape 2 : installer les outils audio de base (absents par défaut en version allégée)
+### Étape 2 : installer les outils audio de base (absents par défaut en version allégée)
 
 Les systèmes allégés n'ont généralement pas `alsa-utils` ; les installer manuellement :
 
@@ -335,7 +335,7 @@ sudo apt update && sudo apt install -y alsa-utils usbutils
 # Sans réseau : télécharger le paquet offline d'alsa-utils et l'installer avec dpkg -i
 ```
 
-##### Étape 3 : vérifier la reconnaissance et le fonctionnement de la carte son USB
+### Étape 3 : vérifier la reconnaissance et le fonctionnement de la carte son USB
 
 1. Insérer la carte son USB et vérifier la reconnaissance :
 
@@ -356,7 +356,7 @@ Une entrée `card X` liée à `USB Audio` dans la sortie signifie que la reconna
 speaker-test -c 2 -D plughw:X,0
 ```
 
-##### Étape 4 : (facultatif) installer un service audio (pour le bureau / la lecture en arrière-plan)
+### Étape 4 : (facultatif) installer un service audio (pour le bureau / la lecture en arrière-plan)
 
 Pour la lecture en arrière-plan ou avec un environnement de bureau, les versions allégées nécessitent un service audio supplémentaire :
 
@@ -368,7 +368,7 @@ sudo apt install -y pulseaudio
 sudo apt install -y pipewire pipewire-alsa
 ```
 
-#### Problèmes courants des versions allégées et solutions
+### Problèmes courants des versions allégées et solutions
 
 **1. Droits insuffisants : l'utilisateur normal ne peut pas accéder à la carte son**
 

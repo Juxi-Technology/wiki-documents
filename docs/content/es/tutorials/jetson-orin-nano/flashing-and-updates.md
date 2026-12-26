@@ -42,7 +42,7 @@ almacenamiento en la caja** (ni eMMC, ni tarjeta microSD, ni SSD), y JetPack 7.2
 imágenes de tarjeta SD** — la ISO unificada en una unidad USB las sustituye, mientras que la
 tarjeta microSD en sí sigue siendo un destino de instalación válido.
 
-| | Jetson ISO (recomendada) | NVIDIA SDK Manager | Script de flasheo Linux_for_Tegra |
+| Elemento | Jetson ISO (recomendada) | NVIDIA SDK Manager | Script de flasheo Linux_for_Tegra |
 |---|---|---|---|
 | Resumen breve | Arranque el kit desde un instalador USB creado en cualquier PC; elija el almacenamiento de destino en el kit | Herramienta con GUI en un PC host; flashea el BSP al almacenamiento elegido a través de USB-C | Herramientas de flasheo de línea de comandos en un PC host; control directo del destino |
 | PC host con Ubuntu | No requerido | Requerido (x86_64) | Requerido (x86_64) |
@@ -157,7 +157,7 @@ en la Jetson Linux Developer Guide.
 El instalador solo ofrece el almacenamiento que está **ya conectado** cuando arranca. Decídalo
 primero, instale el almacenamiento y luego inicie el instalador.
 
-| | Tarjeta microSD | SSD NVMe |
+| Elemento | Tarjeta microSD | SSD NVMe |
 |---|---|---|
 | Especificación | 64 GB UHS-1 o más, recomendada | Una unidad PCIe NVMe en una ranura M.2 Key-M |
 | Dónde va | Ranura en la **parte inferior del módulo** | Ranura M.2 Key-M 2280 (PCIe 3.0 x4) o ranura 2230 (PCIe 3.0 x2) |

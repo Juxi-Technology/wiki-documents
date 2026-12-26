@@ -14,7 +14,7 @@ This tutorial has been updated to December 15th, and you can choose to follow th
 
 ## A. Tutorial Instructions
 
-**The Pro version's black active arm uses a 5V6A power adapter, while the white passive arm uses a 12V5A power adapter! **
+**The Pro version's black active arm uses a 5V6A power adapter, while the white passive arm uses a 12V5A power adapter!**
 
 Servo installation and servo angle calibration should be completed in advance, and you can refer to [ the official assembly tutorial ](https://huggingface.co/docs/lerobot/so101), which is not covered in this tutorial! 
 
@@ -604,7 +604,7 @@ lerobot-train \
   --steps=300000 
 ```
 
-**If you want to train on a local dataset, please ensure that **`repo_id`** matches the name used during data collection, and add **`--policy.push_to_hub=false`**. **
+**If you want to train on a local dataset, please ensure that `repo_id` matches the name used during data collection, and add `--policy.push_to_hub=false`.**
 
 ```Python
 lerobot-train \
@@ -816,19 +816,19 @@ Please refer to the official tutorial[GR00T N1.5](https://huggingface.co/docs/le
 
 Taking AutoDL Computing Power Cloud as an example, www.autodl.com , register, log in, and recharge the balance
 
-#### **1. Click "Computing Power Market", select the desired graphics card, and try to choose one with more cores.**
+### **1. Click "Computing Power Market", select the desired graphics card, and try to choose one with more cores.**
 
 ![1. Click "Computing Power Market", select the desired graphics card, and try to choose one with more cores. – 1](../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/8.png)
 
-#### **2. Select "Pay-as-you-go", choose "Miniconda/conda3/3.8(ubuntu20.04)/11.8" for the base mirroring, and click "Create Now".**
+### **2. Select "Pay-as-you-go", choose "Miniconda/conda3/3.8(ubuntu20.04)/11.8" for the base mirroring, and click "Create Now".**
 
 ![2. Select "Pay-as-you-go", choose "Miniconda/conda3/3.8ubuntu20.04/11.8" for the base mirroring, and click "Create Now". – 1](../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/9.png)
 
-#### **3. Click "JupyterLab" to enter the control interface and open the terminal**
+### **3. Click "JupyterLab" to enter the control interface and open the terminal**
 
 ![3. Click "JupyterLab" to enter the control interface and open the terminal – 1](../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/10.png)
 
-#### **4. Initialize the conda environment**
+### **4. Initialize the conda environment**
 
 ```Plain Text
 conda env list
@@ -844,7 +844,7 @@ conda init
 
 ![4. Initialize the conda environment – 1](../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/11.png)
 
-#### **5. Close this terminal, open a new terminal **
+### **5. Close this terminal, open a new terminal **
 
 Reference https://www.autodl.com/docs/network_turbo/
 
@@ -854,7 +854,7 @@ source /etc/network_turbo
 
 ![5. Close this terminal, open a new terminal – 1](../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/12.png)
 
-#### **6. Create the lerobot environment**
+### **6. Create the lerobot environment**
 
 ```PowerShell
 conda create -y -n lerobot python=3.10
@@ -876,13 +876,13 @@ Note: The command codes in the latest version may vary!
 conda install ffmpeg -c conda-forge
 ```
 
-#### **7. Enter the lerobot directory under src, and install LeRobot with feetech motor dependencies:**
+### **7. Enter the lerobot directory under src, and install LeRobot with feetech motor dependencies:**
 
 ```PowerShell
 cd ~/lerobot && pip install -e ".[feetech]"
 ```
 
-#### **8. Import the dataset into the cloud server**
+### **8. Import the dataset into the cloud server**
 
 There are two scenarios, one is**when the dataset has been uploaded to the Hugging Face database during Data Acquisition,and the other is**
 
@@ -946,11 +946,11 @@ Drag the dataset folder to the right for transfer and wait for the transfer to c
 
 ![8. Import the dataset into the cloud server – 11](../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/23.png)
 
-#### 9. Dataset Training
+### 9. Dataset Training
 
 Refer to [E. Dataset Training and Evaluation ](https://juxitech.feishu.cn/docx/PsgFdioh2olGRmxgAqCcQM9znCc#doxcnHPqbNP74wfV6gZqtbPVytb)in this tutorial, and run the training command on the cloud server
 
-#### 10. Model File Export
+### 10. Model File Export
 
 After training is completed, export the trained model corresponding to the train directory 
 

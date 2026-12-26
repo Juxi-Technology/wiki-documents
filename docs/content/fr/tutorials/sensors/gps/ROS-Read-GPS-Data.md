@@ -7,7 +7,7 @@ description: "Lire les données du module GPS BeiDou sous ROS2 : lancer le pilot
 
 **Cette fonction lit via le terminal les données du module GPS et analyse les données GPS pour obtenir les données de latitude, de longitude et d'altitude.**
 
-#### 1. Lecture des données GPS via le terminal
+## 1. Lecture des données GPS via le terminal
 
 Saisissez dans le terminal,
 
@@ -54,7 +54,7 @@ Le terminal imprime les données suivantes,
 
 Parmi elles, latitude, longitude et altitude représentent respectivement la latitude, la longitude et l'altitude.
 
-#### 2. Lecture de la latitude, de la longitude et de l'altitude des données GPS
+## 2. Lecture de la latitude, de la longitude et de l'altitude des données GPS
 
 Exécutez dans le terminal,
 

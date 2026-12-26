@@ -5,7 +5,7 @@ description: "Sensor IMU de atitude de alta precisão da Juxi Technology: biblio
 
 # Tutorial de Uso do Sensor de Atitude IMU de Alta Precisão
 
-### Descarregue o pacote compactado [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/GNgWwGnYIiBd4Gk81yccEN6jnNf), descompacte-o e depois entre em ~/IMU_Library
+## Descarregue o pacote compactado [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/GNgWwGnYIiBd4Gk81yccEN6jnNf), descompacte-o e depois entre em ~/IMU_Library
 
 1. **Instale as bibliotecas Python necessárias para o código**
 
@@ -54,7 +54,7 @@ ll /dev/imu-serial
 lrwxrwxrwx 1 root root 7 1月 22 10:00 /dev/imu-serial -> ttyUSB0
 ```
 
-### Comunicação Serial
+## Comunicação Serial
 
 1. **Entre no diretório ~/IMU_Library/IMU_Library e execute o ficheiro IMU_Serial_Library.py**
 
@@ -67,7 +67,7 @@ cd ~/imu_ros2/src/IMU_ROS2/IMU_Library/IMU_Library
 python3 IMU_Serial_Library.py
 ```
 
-### Comunicação I2C
+## Comunicação I2C
 
 1. **Entre no diretório ~/IMU_Library/IMU_Library e execute o ficheiro IMU_I2C_Library.py**
 
@@ -78,7 +78,7 @@ cd ~/IMU_Library/IMU_Library
 python3 IMU_I2C_Library.py
 ```
 
-### Calibração do IMU
+## Calibração do IMU
 
 1. **Entre no diretório ~/IMU_Library/IMU_Library e execute o ficheiro imu_calibration_tool.py**
 

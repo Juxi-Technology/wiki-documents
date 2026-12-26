@@ -25,7 +25,7 @@ O separador transmite o registo de treino e mostra os checkpoints à medida que 
 
 ### Local ou na nuvem
 
-| | Local | Tarefa na nuvem do Hugging Face |
+| Item | Local | Tarefa na nuvem do Hugging Face |
 |---|---|---|
 | Requer | Uma GPU nesta máquina | Uma conta Hugging Face com acesso |
 | Velocidade | Depende da sua GPU | Máquina fixa, escolhida por tarefa |

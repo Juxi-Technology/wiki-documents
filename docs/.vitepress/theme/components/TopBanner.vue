@@ -20,18 +20,24 @@ const MESSAGES: Record<string, string> = {
 }
 
 const msg = computed(() => MESSAGES[lang.value] || MESSAGES['zh-CN'])
+const LABELS: Record<string, string> = {
+  'zh-CN': '网站公告', en: 'Announcement', 'zh-HK': '網站公告', ja: 'お知らせ', ko: '공지사항',
+  de: 'Ankündigung', fr: 'Annonce', es: 'Anuncio', it: 'Annuncio', 'pt-BR': 'Anúncio', 'pt-PT': 'Anúncio',
+}
+const label = computed(() => LABELS[lang.value] || LABELS.en)
 </script>
 
 <template>
-  <div class="top-banner">
+  <aside class="top-banner" :aria-label="label">
     <span class="top-banner-inner">
       {{ msg }}
     </span>
-  </div>
+  </aside>
 </template>
 
 <style scoped>
 .top-banner {
+  margin: 0;
   background: #eef4fc;
   border-bottom: 1px solid #c9dcf0;
   text-align: center;

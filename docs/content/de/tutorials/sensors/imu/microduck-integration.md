@@ -9,7 +9,7 @@ Dieses Modul kann den Rumpf-IMU von MicroDuck ersetzen — die `imu_to_dxl`-Plat
 
 ## Status
 
-| | |
+| Element | Wert |
 |---|---|
 | IMU-Datenpfad: Abtastung, Dekodierung, Beobachtungs-Slots | **auf echter Hardware verifiziert** |
 | Anbindung an die MicroDuck-Runtime (`robotd`) | **folgt mit der Integration** |
@@ -22,7 +22,7 @@ Dieses Repository ist die maßgebliche Fassung dieser Seite: genaue Verdrahtung,
 
 ## Verdrahtung
 
-| | |
+| Element | Wert |
 |---|---|
 | Modul | ICM-42670-P, I²C-Slave **0x23** |
 | Pins | GND / 3V3 / SDA / SCL |
@@ -46,7 +46,7 @@ cargo run -p duck-control --example imu_probe -- /dev/i2c-7 20
 cargo run -p duck-control --example imu_to_observation -- /dev/i2c-7 20
 ```
 
-| Erwartung | |
+| Erwartung | Wert |
 |---|---|
 | Abtastrate | ~100 Hz, keine Lesefehler |
 | Zweiter Befehl | keine Abweichung in `obs[0..3]` (Gyro), `obs[3..6]` (Gravitation) und den Gelenkblöcken |

@@ -33,51 +33,51 @@ lastUpdated: false
 
 <div class="home-category-grid reveal">
   <a :href="withBase('/ja/products/jetson-agx-orin-devkit')" class="home-category-card">
-    <img :src="withBase('/images/categories/Jetson-AGX-Orin.png')" alt="Jetson AGX Orin 開発キット">
+    <img :src="withBase('/images/categories/Jetson-AGX-Orin.png')" alt="">
     <span>Jetson AGX Orin 開発キット</span>
   </a>
   <a :href="withBase('/ja/products/jetson-orin-nano-devkit')" class="home-category-card">
-    <img :src="withBase('/images/categories/Jetson-Orin-Nano.png')" alt="Jetson Orin Nano Super 開発キット">
+    <img :src="withBase('/images/categories/Jetson-Orin-Nano.png')" alt="">
     <span>Jetson Orin Nano Super 開発キット</span>
   </a>
   <a :href="withBase('/ja/products/so-arm101')" class="home-category-card">
-    <img :src="withBase('/images/categories/SO-ARM101.png')" alt="SO-ARM101 ロボットアーム">
+    <img :src="withBase('/images/categories/SO-ARM101.png')" alt="">
     <span>SO-ARM101 ロボットアーム</span>
   </a>
   <a :href="withBase('/ja/products/amazinghand')" class="home-category-card">
-    <img :src="withBase('/images/categories/AmazingHand.png')" alt="AmazingHand 器用ハンド">
+    <img :src="withBase('/images/categories/AmazingHand.png')" alt="">
     <span>AmazingHand 器用ハンド</span>
   </a>
   <a :href="withBase('/ja/products/xlerobot')" class="home-category-card">
-    <img :src="withBase('/images/categories/XLeRobot.png')" alt="XLeRobot 移動ロボット">
+    <img :src="withBase('/images/categories/XLeRobot.png')" alt="">
     <span>XLeRobot 移動ロボット</span>
   </a>
   <a :href="withBase('/ja/tutorials/robot-arms/sr-support/')" class="home-category-card">
-    <img :src="withBase('/images/categories/SR-Support.png')" alt="SR-Support 自己起立装置">
+    <img :src="withBase('/images/categories/SR-Support.png')" alt="">
     <span>SR-Support 自己起立装置</span>
   </a>
   <a :href="withBase('/ja/products/esp32-s3-wifi-module')" class="home-category-card">
-    <img :src="withBase('/images/categories/ESP32-NanoCam.png')" alt="ESP32-NanoCam 動画転送モジュール">
+    <img :src="withBase('/images/categories/ESP32-NanoCam.png')" alt="">
     <span>ESP32-NanoCam 動画転送モジュール</span>
   </a>
   <a :href="withBase('/ja/products/ai-voice-module')" class="home-category-card">
-    <img :src="withBase('/images/categories/AI-Voice-Module.png')" alt="AI 音声対話モジュール">
+    <img :src="withBase('/images/categories/AI-Voice-Module.png')" alt="">
     <span>AI 音声対話モジュール</span>
   </a>
   <a :href="withBase('/ja/products/imu-module')" class="home-category-card">
-    <img :src="withBase('/images/categories/IMU.png')" alt="IMU 慣性航法モジュール">
+    <img :src="withBase('/images/categories/IMU.png')" alt="">
     <span>IMU 慣性航法モジュール</span>
   </a>
   <a :href="withBase('/ja/products/gps-beidou-module')" class="home-category-card">
-    <img :src="withBase('/images/categories/GPS.png')" alt="GPS 北斗測位モジュール">
+    <img :src="withBase('/images/categories/GPS.png')" alt="">
     <span>GPS 北斗測位モジュール</span>
   </a>
   <a :href="withBase('/ja/products/imx219-csi-camera')" class="home-category-card">
-    <img :src="withBase('/images/categories/CSI-Camera.png')" alt="IMX219 CSI カメラ">
+    <img :src="withBase('/images/categories/CSI-Camera.png')" alt="">
     <span>IMX219 CSI カメラ</span>
   </a>
   <a :href="withBase('/ja/tutorials/sensors/eflesh/eFlesh_User_Guide')" class="home-category-card">
-    <img :src="withBase('/images/categories/eFlesh.png')" alt="eFlesh 磁気センサーモジュール">
+    <img :src="withBase('/images/categories/eFlesh.png')" alt="">
     <span>eFlesh 磁気センサーモジュール</span>
   </a>
 </div>
@@ -88,27 +88,27 @@ lastUpdated: false
 
 <div class="home-category-grid reveal">
   <a :href="withBase('/ja/tutorials/jetson-agx-orin/quick-start')" class="home-category-card">
-    <img :src="withBase('/images/categories/Jetson-AGX-Orin.png')" alt="Jetson AGX Orin チュートリアル">
+    <img :src="withBase('/images/categories/Jetson-AGX-Orin.png')" alt="">
     <span>Jetson AGX Orin チュートリアル</span>
   </a>
   <a :href="withBase('/ja/tutorials/jetson-orin-nano/quick-start')" class="home-category-card">
-    <img :src="withBase('/images/categories/Jetson-Orin-Nano.png')" alt="Jetson Orin Nano Super チュートリアル">
+    <img :src="withBase('/images/categories/Jetson-Orin-Nano.png')" alt="">
     <span>Jetson Orin Nano Super チュートリアル</span>
   </a>
   <a :href="withBase('/ja/tutorials/robot-arms/')" class="home-category-card">
-    <img :src="withBase('/images/categories/SO-ARM101.png')" alt="ロボットアームチュートリアル">
+    <img :src="withBase('/images/categories/SO-ARM101.png')" alt="">
     <span>ロボットアームチュートリアル</span>
   </a>
   <a :href="withBase('/ja/tutorials/robot-arms/xlerobot/')" class="home-category-card">
-    <img :src="withBase('/images/categories/XLeRobot.png')" alt="移動ロボットチュートリアル">
+    <img :src="withBase('/images/categories/XLeRobot.png')" alt="">
     <span>移動ロボットチュートリアル</span>
   </a>
   <a :href="withBase('/ja/tutorials/sensors/')" class="home-category-card">
-    <img :src="withBase('/images/categories/IMU.png')" alt="センサーチュートリアル">
+    <img :src="withBase('/images/categories/IMU.png')" alt="">
     <span>センサーチュートリアル</span>
   </a>
   <a :href="withBase('/ja/tutorials/accessories/')" class="home-category-card">
-    <img :src="withBase('/images/categories/AI_SoundCard.png')" alt="アクセサリーチュートリアル">
+    <img :src="withBase('/images/categories/AI_SoundCard.png')" alt="">
     <span>アクセサリーチュートリアル</span>
   </a>
 </div>

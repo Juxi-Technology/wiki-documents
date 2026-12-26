@@ -7,13 +7,13 @@ description: "钜犀科技 AI 语音交互模块教程——在 ROS2 Humble 下�
 
 ## 1、环境准备
 
-#### 系统要求
+### 系统要求
 
 - **操作系统**：Ubuntu 22.04
 
 - **ROS2 版本**：Humble
 
-#### 安装依赖库
+### 安装依赖库
 
 ```Bash
 # 1. 更新源
@@ -37,7 +37,7 @@ sudo apt install python3-smbus2 i2c-tools -y
 
 AI语音交互模块支持以下三种接线方式：
 
-#### 自动检测机制
+### 自动检测机制
 
 ROS2节点启动时会按以下顺序自动检测接线方式：
 
@@ -53,19 +53,19 @@ ROS2节点启动时会按以下顺序自动检测接线方式：
 
 ## 3、IIC 协议说明
 
-#### IIC 从机配置
+### IIC 从机配置
 
-#### 寄存器定义
+### 寄存器定义
 
 ---
 
 ## 4、串口协议说明 (Type-C / UART)
 
-#### 帧格式
+### 帧格式
 
 每帧固定为 **5字节**：
 
-#### 波特率
+### 波特率
 
 固定 **115200** bps。
 
@@ -73,20 +73,20 @@ ROS2节点启动时会按以下顺序自动检测接线方式：
 
 ## 5、创建工作空间与目录结构
 
-#### 创建目录
+### 创建目录
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### 创建 ROS2 功能包
+### 创建 ROS2 功能包
 
 ```Bash
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### 最终目录结构
+### 最终目录结构
 
 ```Bash
 ~/juxi_speech_ws/
@@ -110,7 +110,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 ## 6、文件内容与放置
 
-#### 文件 1：`voice_node.py` (语音控制节点)
+### 文件 1：`voice_node.py` (语音控制节点)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -143,7 +143,7 @@ def detect_connection(logger):
 
 （完整代码请查看项目提供的 `voice_node.py` 文件）
 
-#### 文件 2：`rviz_control.py` (RViz 控制节点)
+### 文件 2：`rviz_control.py` (RViz 控制节点)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -151,7 +151,7 @@ def detect_connection(logger):
 
 （完整代码请查看项目提供的 `rviz_control.py` 文件）
 
-#### 文件 3：修改 `setup.py`
+### 文件 3：修改 `setup.py`
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -168,14 +168,14 @@ entry_points={
 
 ## 7、编译与运行
 
-#### 编译
+### 编译
 
 ```Bash
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### 环境变量
+### 环境变量
 
 ```Bash
 source ~/juxi_speech_ws/install/setup.bash
@@ -183,7 +183,7 @@ source ~/juxi_speech_ws/install/setup.bash
 echo "source ~/juxi_speech_ws/install/setup.bash" >> ~/.bashrc
 ```
 
-#### 权限设置
+### 权限设置
 
 ```Bash
 # I2C 权限
@@ -197,7 +197,7 @@ sudo usermod -aG dialout $USER
 sudo usermod -aG i2c $USER
 ```
 
-#### 运行节点（3 个终端）
+### 运行节点（3 个终端）
 
 **终端 1**：语音节点
 
@@ -260,11 +260,11 @@ rviz2
 
 ## 9、使用方法
 
-#### 唤醒
+### 唤醒
 
 对着模块说 **"你好小犀"** → 模块回复 "我在"
 
-#### 发指令
+### 发指令
 
 - "小车前进" → 方块前进
 
@@ -276,7 +276,7 @@ rviz2
 
 - "显示电量" → 电量文字
 
-#### 主机触发播报
+### 主机触发播报
 
 ```Bash
 # 被动播报

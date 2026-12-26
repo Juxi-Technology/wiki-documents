@@ -10,13 +10,13 @@ description: "KWS 음성 인식 모듈 ROS2 시각화 튜토리얼 — Ubuntu 22
 
 ## 1. 환경 준비
 
-#### 시스템 요구사항
+### 시스템 요구사항
 
 - **운영체제**: Ubuntu 22.04
 
 - **ROS2 버전**: Humble
 
-#### 의존 라이브러리 설치
+### 의존 라이브러리 설치
 
 터미널을 열고 다음 명령을 순서대로 실행합니다:
 
@@ -37,7 +37,7 @@ pip3 install pyserial
 
 ## 2. 워크스페이스와 디렉터리 구조 생성
 
-#### 디렉터리 생성
+### 디렉터리 생성
 
 터미널에서 실행:
 
@@ -47,14 +47,14 @@ mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### ROS2 기능 패키지 생성
+### ROS2 기능 패키지 생성
 
 ```PowerShell
 # Create a Python package named juxi_voice
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### 최종 디렉터리 구조
+### 최종 디렉터리 구조
 
 완료 후 디렉터리 트리는 다음과 같아야 합니다(이 구조대로 파일을 배치하세요):
 
@@ -81,7 +81,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 `~/juxi_speech_ws/src/juxi_voice/juxi_voice/` 디렉터리로 이동하여 다음 두 개의 Python 파일을 다운로드해 이 디렉터리에 넣으세요.
 
-#### 파일 1: `voice_node.py` (음성 제어 노드)
+### 파일 1: `voice_node.py` (음성 제어 노드)
 
 **위치**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -196,7 +196,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### 파일 2: `rviz_control.py` (RViz 제어 노드)
+### 파일 2: `rviz_control.py` (RViz 제어 노드)
 
 **위치**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -283,7 +283,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### 파일 3: `setup.py` 수정
+### 파일 3: `setup.py` 수정
 
 **위치**: `~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -302,14 +302,14 @@ entry_points={
 
 ## 4. 빌드 및 실행
 
-#### 빌드
+### 빌드
 
 ```Python
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### 환경 변수 새로고침
+### 환경 변수 새로고침
 
 **새 터미널을 열 때마다 이 단계를 실행해야 합니다**. 또는 `~/.bashrc`에 추가하세요:
 
@@ -320,7 +320,7 @@ source install/setup.bash
 source ~/juxi_speech_ws/install/setup.bash
 ```
 
-#### 노드 실행 (터미널 3개 필요)
+### 노드 실행 (터미널 3개 필요)
 
 터미널 1: 음성 노드 실행
 

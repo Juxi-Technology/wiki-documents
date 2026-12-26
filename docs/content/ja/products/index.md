@@ -443,7 +443,7 @@ function applyFilter(cat) {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
   padding: 0 12px 6px;
 }
 .hub-side-btn {

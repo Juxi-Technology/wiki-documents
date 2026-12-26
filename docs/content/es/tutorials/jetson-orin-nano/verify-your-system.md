@@ -160,7 +160,7 @@ sudo /usr/sbin/nvpmodel -q
 Para cambiar de modo, use el ID que muestra la consulta (`sudo /usr/sbin/nvpmodel -m <mode_id>`).
 Cómo distinguir un kit con Super de uno sin Super:
 
-| | Configuración Super | Configuración sin Super |
+| Elemento | Configuración Super | Configuración sin Super |
 |---|---|---|
 | Modos disponibles | 15W, 25W, **MAXN SUPER** | Solo 7W, 15W |
 | ID de modos (observados por la comunidad) | 0 = 15W, 1 = 25W, 2 = MAXN_SUPER; predeterminado 25W | 0 = 15W, 1 = 7W |

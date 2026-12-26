@@ -9,7 +9,7 @@ Ce module peut remplacer l'IMU du tronc de MicroDuck — la carte `imu_to_dxl` q
 
 ## État
 
-| | |
+| Élément | Valeur |
 |---|---|
 | Chaîne de données IMU : échantillonnage, décodage, slots d'observation | **vérifiée sur matériel réel** |
 | Intégration au runtime MicroDuck (`robotd`) | **prévue pour la phase d'intégration** |
@@ -22,7 +22,7 @@ C'est ce dépôt qui fait foi. Le câblage exact, la procédure de calibration, 
 
 ## Câblage
 
-| | |
+| Élément | Valeur |
 |---|---|
 | Module | ICM-42670-P, esclave I²C **0x23** |
 | Broches | GND / 3V3 / SDA / SCL |
@@ -46,7 +46,7 @@ cargo run -p duck-control --example imu_probe -- /dev/i2c-7 20
 cargo run -p duck-control --example imu_to_observation -- /dev/i2c-7 20
 ```
 
-| Attendu | |
+| Attendu | Valeur |
 |---|---|
 | Fréquence d'échantillonnage | ~100 Hz, aucune erreur de lecture |
 | Deuxième commande | aucune incohérence dans `obs[0..3]` (gyro), `obs[3..6]` (gravité) ni les blocs d'articulations |

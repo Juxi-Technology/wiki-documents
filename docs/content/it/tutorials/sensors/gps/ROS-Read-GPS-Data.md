@@ -7,7 +7,7 @@ description: "Lettura dei dati GPS con ROS: avviare il nodo del driver, elencare
 
 **Questa funzione legge i dati del modulo GPS tramite il terminale e analizza i dati GPS per ottenere i dati di latitudine, longitudine e altitudine.**
 
-#### 1、Lettura dei dati GPS tramite il terminale
+## 1、Lettura dei dati GPS tramite il terminale
 
 Digitare nel terminale,
 
@@ -54,7 +54,7 @@ Il terminale stamperà i seguenti dati,
 
 Tra questi, latitude, longitude e altitude rappresentano rispettivamente la latitudine, la longitudine e l'altitudine.
 
-#### 2、Lettura della latitudine, longitudine e altitudine dei dati GPS
+## 2、Lettura della latitudine, longitudine e altitudine dei dati GPS
 
 Eseguire nel terminale,
 

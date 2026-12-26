@@ -25,7 +25,7 @@ La pestaña transmite el registro de entrenamiento y muestra los checkpoints a m
 
 ### Local o en la nube
 
-| | Local | Trabajo en la nube de Hugging Face |
+| Elemento | Local | Trabajo en la nube de Hugging Face |
 |---|---|---|
 | Necesita | Una GPU en esta máquina | Una cuenta de Hugging Face con acceso |
 | Velocidad | Depende de tu GPU | Máquina fija, elegida por trabajo |

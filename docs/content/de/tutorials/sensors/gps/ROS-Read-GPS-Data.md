@@ -7,7 +7,7 @@ description: "ROS: GPS-Daten im Terminal auslesen und Längengrad, Breitengrad s
 
 **Diese Funktion liest über das Terminal die GPS-Moduldaten aus und analysiert die GPS-Daten, um Längen- und Breitengrad sowie Höhendaten zu erhalten.**
 
-#### 1. Auslesen der GPS-Daten über das Terminal
+## 1. Auslesen der GPS-Daten über das Terminal
 
 Geben Sie im Terminal ein,
 
@@ -54,7 +54,7 @@ Das Terminal gibt die folgenden Daten aus,
 
 Dabei stehen latitude, longitude und altitude jeweils für Breitengrad, Längengrad und Höhe.
 
-#### 2. Auslesen von Längengrad, Breitengrad und Höhe aus den GPS-Daten
+## 2. Auslesen von Längengrad, Breitengrad und Höhe aus den GPS-Daten
 
 Führen Sie im Terminal aus,
 

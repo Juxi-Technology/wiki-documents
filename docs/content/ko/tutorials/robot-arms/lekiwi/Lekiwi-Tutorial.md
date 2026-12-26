@@ -636,7 +636,6 @@ https://github.com/SIGRobotics-UIUC/LeKiwi-sim
 
 [LeRobot Discord 채널](https://discord.gg/8TnwDdjFGU)
 
-##   
   
 Mac에 Miniconda 설치
 

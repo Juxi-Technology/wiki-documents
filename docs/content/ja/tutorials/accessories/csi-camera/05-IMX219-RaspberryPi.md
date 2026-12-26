@@ -5,13 +5,13 @@ description: "存在しない場合、カーネルまたはデバイスハード
 
 # IMX219(ラズベリーパイ)
 
-##### 1、まず"ls"コマンドを使用してvchiqデバイスノードが存在するか確認します：ls /dev を入力
+## 1、まず"ls"コマンドを使用してvchiqデバイスノードが存在するか確認します：ls /dev を入力
 
 ![図 1](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/1.png)
 
 存在しない場合、カーネルまたはデバイスハードウェアに問題がある可能性があります。システムを再インストールするか、ハードウェアを交換してみてください。
 
-##### 2、"sudo raspi-config"コマンドを実行してRaspberry PiのCSIカメラを有効にします
+## 2、"sudo raspi-config"コマンドを実行してRaspberry PiのCSIカメラを有効にします
 
 ![図 2](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/2.png)
 
@@ -23,7 +23,7 @@ description: "存在しない場合、カーネルまたはデバイスハード
 
 その後終了し、コマンドsudo rebootを入力してRaspberry Piを再起動します
 
-##### 3、"vcgencmd get_camera"を入力して現在のカメラと有効化が使用可能か確認します
+## 3、"vcgencmd get_camera"を入力して現在のカメラと有効化が使用可能か確認します
 
 ![図 6](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/6.png)
 

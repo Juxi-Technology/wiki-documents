@@ -12,7 +12,7 @@ description: "Application ROS2 du module IMU sous Ubuntu 22.04 : installer ROS2 
 
 **Version ROS2 : humble**
 
-### Configuration de l'environnement ROS2
+## Configuration de l'environnement ROS2
 
 1. **Mettre à jour les sources de téléchargement**
 
@@ -26,7 +26,7 @@ sudo apt update
 wget http://fishros.com/install -O fishros && . fishros
 ```
 
-### Connecter le périphérique à la machine virtuelle
+## Connecter le périphérique à la machine virtuelle
 
 1. **Vérifier le périphérique**
 
@@ -66,7 +66,7 @@ sudo service udev restart
 ll /dev/imu-serial
 ```
 
-### Importer l'archive préparée
+## Importer l'archive préparée
 
 1. **Dans le même répertoire que Feishu** : [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)
 
@@ -83,14 +83,14 @@ pip install -e .
 python setup.py install
 ```
 
-### Installer les bibliothèques Python
+## Installer les bibliothèques Python
 
 ```PowerShell
 sudo pip3 install pyserial
 sudo pip3 install smbus2
 ```
 
-### Construire le projet ROS2
+## Construire le projet ROS2
 
 1. **Revenir au répertoire ~/IMU_ROS2**
 
@@ -111,14 +111,14 @@ source ~/IMU_ROS2/install/setup.bash
 Après la compilation réussie, vérifier avec la commande suivante si le paquet imu_ros2 contient des exécutables
 `ros2 pkg executables imu_ros2`
 
-### Démarrer le nœud ROS2
+## Démarrer le nœud ROS2
 
 ```PowerShell
 source install/setup.bash
 ros2 run imu_ros2 imu_publisher
 ```
 
-### Afficher les données IMU
+## Afficher les données IMU
 
 1. **Ouvrir un nouveau terminal, afficher les topics imu**
 
@@ -138,7 +138,7 @@ ros2 topic echo /imu/data
 ros2 topic echo /imu/mag
 ```
 
-### Visualisation RViz2
+## Visualisation RViz2
 
 1. **Exécuter la commande pour ouvrir l'interface rviz**
 
@@ -146,7 +146,7 @@ ros2 topic echo /imu/mag
 ros2 launch imu_ros2 imu_visualization.launch.py
 ```
 
-### Questions fréquentes
+## Questions fréquentes
 
 1. Si le démarrage du nœud échoue, essayer ces commandes
 

@@ -17,11 +17,11 @@ uartassist5.0.2.zip
 
 ## 3. Seriellen Assistenten konfigurieren
 
-#### Entsprechenden seriellen Port auswählen, Baudrate 115200
+### Entsprechenden seriellen Port auswählen, Baudrate 115200
 
 ![1. Seriellen Assistenten herunterladen – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/PC-serial-communication/2.png)
 
-#### Datei „命令词播报词协议列表V1_中文模板" öffnen
+### Datei „命令词播报词协议列表V1_中文模板" öffnen
 
 > Das zur geflashten Firmware passende Sprachvorlage auswählen
 >

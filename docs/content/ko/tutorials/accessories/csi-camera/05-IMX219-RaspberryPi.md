@@ -5,13 +5,13 @@ description: "없는 경우 커널 또는 장치 하드웨어에 문제가 있�
 
 # IMX219(라즈베리파이)
 
-##### 1, 먼저 "ls" 명령어를 사용하여 vchiq 장치 노드가 존재하는지 확인합니다: ls /dev 입력
+## 1, 먼저 "ls" 명령어를 사용하여 vchiq 장치 노드가 존재하는지 확인합니다: ls /dev 입력
 
 ![그림 1](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/1.png)
 
 없는 경우 커널 또는 장치 하드웨어에 문제가 있을 수 있으므로 시스템을 다시 설치하거나 하드웨어를 교체해 보세요.
 
-##### 2, "sudo raspi-config" 명령어를 실행하여 Raspberry Pi CSI 카메라를 활성화합니다
+## 2, "sudo raspi-config" 명령어를 실행하여 Raspberry Pi CSI 카메라를 활성화합니다
 
 ![그림 2](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/2.png)
 
@@ -23,7 +23,7 @@ description: "없는 경우 커널 또는 장치 하드웨어에 문제가 있�
 
 그런 다음 종료하고 sudo reboot 명령어를 입력하여 Raspberry Pi를 재시작합니다
 
-##### 3, "vcgencmd get_camera"를 입력하여 현재 카메라와 활성화가 사용 가능한지 확인합니다
+## 3, "vcgencmd get_camera"를 입력하여 현재 카메라와 활성화가 사용 가능한지 확인합니다
 
 ![그림 6](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/6.png)
 

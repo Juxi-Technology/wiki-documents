@@ -29,7 +29,7 @@ If you would rather skip the fun of tightening screws, you can also buy the [pre
 
 ## 1. Configure the Servos
 
-||Quantity|Servo ID|Purpose|
+| Item | Quantity | Servo ID | Purpose |
 |---|---|---|---|
 |Feetech STS3215-C018 servo|3|7、8、9|Omni-wheel chassis car|
 |Feetech STS3215-C018 servo|2|7、8|Upper-limb kit-camera tower|

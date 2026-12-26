@@ -60,7 +60,7 @@ este kit é um alvo de primeira classe, não uma reflexão tardia.
 
 A decisão que realmente importa é qual **distribuição do ROS 2** você adota:
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| Item | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | Lançado | 2026-08-18 | 2026-09-21 |
 | Distribuição do ROS 2 | **Jazzy** — a versão padrão do Ubuntu 24.04 | **Lyrical Luth** — a NVIDIA compila os pacotes ROS 2 Noble por conta própria e os serve a partir do CDN da sua buildfarm |

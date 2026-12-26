@@ -7,13 +7,13 @@ description: "Interação de voz ROS1 com o módulo de voz: ambiente Noetic ou M
 
 ## 1、Preparação do ambiente
 
-#### Requisitos do sistema
+### Requisitos do sistema
 
 - **Sistema operacional**: Ubuntu 20.04 ou 18.04
 
 - **Versão do ROS1**: Noetic (recomendado) ou Melodic
 
-#### Instalação das bibliotecas de dependência
+### Instalação das bibliotecas de dependência
 
 ```Bash
 # 1. Atualizar as fontes
@@ -42,7 +42,7 @@ sudo apt install python3-smbus2 -y
 
 O módulo de interação por voz oferece suporte aos três modos de cabeamento a seguir:
 
-#### Mecanismo de detecção automática
+### Mecanismo de detecção automática
 
 Ao iniciar, o nó ROS1 detecta automaticamente o modo de cabeamento na seguinte ordem:
 
@@ -58,19 +58,19 @@ Assim que qualquer um dos modos é detectado, a detecção é interrompida e ess
 
 ## 3、Descrição do protocolo IIC
 
-#### Configuração do escravo IIC
+### Configuração do escravo IIC
 
-#### Definição dos registradores
+### Definição dos registradores
 
 ---
 
 ## 4、Descrição do protocolo da porta serial (Type-C / UART)
 
-#### Formato do quadro
+### Formato do quadro
 
 Cada quadro tem tamanho fixo de **5 bytes**:
 
-#### Taxa de transmissão
+### Taxa de transmissão
 
 Fixada em **115200** bps.
 
@@ -78,20 +78,20 @@ Fixada em **115200** bps.
 
 ## 5、Criação do espaço de trabalho e da estrutura de diretórios
 
-#### Criar o espaço de trabalho catkin
+### Criar o espaço de trabalho catkin
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Criar o pacote ROS
+### Criar o pacote ROS
 
 ```Bash
 catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 ```
 
-#### Estrutura final de diretórios
+### Estrutura final de diretórios
 
 Coloque os arquivos fornecidos por este projeto nos locais correspondentes:
 
@@ -115,7 +115,7 @@ Coloque os arquivos fornecidos por este projeto nos locais correspondentes:
 
 ## 6、Conteúdo dos arquivos e posicionamento
 
-#### Arquivo 1: `voice_node.py` (nó de controle de voz)
+### Arquivo 1: `voice_node.py` (nó de controle de voz)
 
 **Local**: `~/juxi_speech_ws/src/juxi_voice/scripts/voice_node.py`
 
@@ -148,7 +148,7 @@ def detect_connection():
 
 (Consulte o arquivo `voice_node.py` fornecido com o projeto para ver o código completo)
 
-#### Arquivo 2: `rviz_control.py` (nó de controle do RViz)
+### Arquivo 2: `rviz_control.py` (nó de controle do RViz)
 
 **Local**: `~/juxi_speech_ws/src/juxi_voice/scripts/rviz_control.py`
 
@@ -156,7 +156,7 @@ Assina o tópico `/juxi_voice_cmd` para receber o texto dos comandos e atualiza 
 
 (Consulte o arquivo `rviz_control.py` fornecido com o projeto para ver o código completo)
 
-#### Arquivo 3: `CMakeLists.txt` e `package.xml`
+### Arquivo 3: `CMakeLists.txt` e `package.xml`
 
 Já fornecidos neste projeto; basta substituir diretamente os arquivos padrão gerados automaticamente pelo `catkin_create_pkg`.
 
@@ -164,14 +164,14 @@ Já fornecidos neste projeto; basta substituir diretamente os arquivos padrão g
 
 ## 7、Compilação e execução
 
-#### Compilação
+### Compilação
 
 ```Bash
 cd ~/juxi_speech_ws
 catkin_make
 ```
 
-#### Variáveis de ambiente
+### Variáveis de ambiente
 
 ```Bash
 source ~/juxi_speech_ws/devel/setup.bash
@@ -179,7 +179,7 @@ source ~/juxi_speech_ws/devel/setup.bash
 echo "source ~/juxi_speech_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-#### Configuração de permissões
+### Configuração de permissões
 
 ```Bash
 # Permissões do I2C
@@ -194,7 +194,7 @@ sudo usermod -aG i2c $USER
 # Após configurar, é preciso fazer login novamente para aplicar
 ```
 
-#### Executar os nós
+### Executar os nós
 
 **Modo 1: inicialização com um clique (recomendado)**
 
@@ -282,11 +282,11 @@ rviz
 
 ## 9、Modo de uso
 
-#### Ativação
+### Ativação
 
 Diga **"你好小犀"** ao módulo → o módulo responde "我在"
 
-#### Enviar comandos
+### Enviar comandos
 
 - "小车前进" → o bloco avança
 
@@ -298,7 +298,7 @@ Diga **"你好小犀"** ao módulo → o módulo responde "我在"
 
 - "显示电量" → texto do nível da bateria
 
-#### Reprodução acionada pelo host
+### Reprodução acionada pelo host
 
 ```Bash
 # Reprodução passiva (I2C → gravar 0xD1, porta serial → enviar FE EF FF XX EE)

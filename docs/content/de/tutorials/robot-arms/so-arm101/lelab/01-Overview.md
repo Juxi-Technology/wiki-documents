@@ -30,7 +30,7 @@ LeRobot ist die Bibliothek — Robotertreiber, Dataset-Format, Trainingscode. Le
 
 ## Voraussetzungen
 
-| | |
+| Element | Wert |
 |---|---|
 | Roboter | **SO-101 leader- + follower-Arme** — die einzige unterstützte Konfiguration |
 | Computer | Linux, macOS oder Windows |

@@ -30,7 +30,7 @@ LeRobot is the library — robot drivers, dataset format, training code. LeLab i
 
 ## Requirements
 
-| | |
+| Item | Value |
 |---|---|
 | Robot | **SO-101 leader + follower arms** — the only supported configuration |
 | Computer | Linux, macOS or Windows |

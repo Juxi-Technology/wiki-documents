@@ -7,11 +7,11 @@ description: "Tracer la trajectoire du module GPS BeiDou sous ROS2 et l'afficher
 
 **Cette fonction trace les informations de données GPS en temps réel et les affiche dans rviz2.**
 
-#### 1. Principe de mise en œuvre
+## 1. Principe de mise en œuvre
 
 La visualisation directe des informations GPS est impossible ; nous devons convertir le système de coordonnées et transformer la trajectoire GPS du système de coordonnées WGS-84 (latitude/longitude) vers le système de coordonnées xyz du monde réel. Avec les coordonnées xyz dans le monde réel, nous pouvons afficher le chemin via rviz2 et simuler la trajectoire GPS. La trajectoire consiste à cumuler la position de chaque coordonnée gps par rapport à la première coordonnée, puis à additionner pour obtenir la trajectoire.
 
-#### 2. Étapes de démarrage
+## 2. Étapes de démarrage
 
 Saisissez dans le terminal,
 
@@ -25,7 +25,7 @@ Dans l'interface affichée par rviz2, nous pouvons voir que la ligne verte s'ét
 
 ![Image 2](../../../../../public/images/tutorials/sensors/gps/ROS-Draw-GPS-Track/2.png)
 
-#### 3. Analyse du code launch
+## 3. Analyse du code launch
 
 ```python
 from launch import LaunchDescription

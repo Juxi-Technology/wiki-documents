@@ -30,7 +30,7 @@ O LeRobot é a biblioteca — drivers de robô, formato de dataset, código de t
 
 ## Requisitos
 
-| | |
+| Item | Valor |
 |---|---|
 | Robô | **Braços SO-101 leader + follower** — a única configuração suportada |
 | Computador | Linux, macOS ou Windows |

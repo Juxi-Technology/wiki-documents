@@ -7,7 +7,7 @@ description: "ROS reading GPS data tutorial: launch the NMEA driver node and ech
 
 **This function reads GPS module data through the terminal and parses the GPS data to obtain latitude, longitude, and altitude data.**
 
-#### 1. Reading GPS Data Through the Terminal
+## 1. Reading GPS Data Through the Terminal
 
 In the terminal, enter,
 
@@ -54,7 +54,7 @@ The terminal will print the following data,
 
 Here, latitude, longitude, and altitude represent the latitude, longitude, and altitude respectively.
 
-#### 2. Reading the Latitude, Longitude, and Altitude of the GPS Data
+## 2. Reading the Latitude, Longitude, and Altitude of the GPS Data
 
 Run in the terminal,
 

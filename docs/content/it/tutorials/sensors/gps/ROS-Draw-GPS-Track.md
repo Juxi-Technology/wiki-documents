@@ -7,11 +7,11 @@ description: "Tracciare il percorso GPS con ROS: convertire latitudine e longitu
 
 **Questa funzione traccia le informazioni dei dati GPS in tempo reale e le visualizza in rviz2.**
 
-#### 1、Principio di implementazione
+## 1、Principio di implementazione
 
 Non è possibile visualizzare direttamente le informazioni del GPS; è necessario convertire il sistema di coordinate, trasformando la traiettoria GPS dalle coordinate di latitudine e longitudine WGS-84 al sistema di coordinate xyz del mondo reale. Una volta ottenute le coordinate xyz nel mondo reale, possiamo visualizzare il percorso tramite rviz2 e simulare la traiettoria del GPS. La traiettoria consiste nell'accumulare la posizione di ciascuna coordinata gps rispetto alla prima coordinata; sommandole si ottiene la traiettoria.
 
-#### 2、Passaggi di avvio
+## 2、Passaggi di avvio
 
 Digitare nel terminale,
 
@@ -25,7 +25,7 @@ Nell'interfaccia mostrata da rviz2 possiamo vedere che la linea verde si estende
 
 ![Immagine 2](../../../../../public/images/tutorials/sensors/gps/ROS-Draw-GPS-Track/2.png)
 
-#### 3、Analisi del codice launch
+## 3、Analisi del codice launch
 
 ```python
 from launch import LaunchDescription

@@ -29,7 +29,7 @@ Se preferisci saltare il divertimento di avvitare le viti, puoi anche acquistare
 
 ## 1. Configurazione dei servomotori
 
-||Quantità|ID servo|Scopo|
+| Elemento | Quantità | ID servo | Scopo |
 |---|---|---|---|
 |Servo Feetech STS3215-C018|3|7、8、9|Telaio mobile a ruote omnidirezionali|
 |Servo Feetech STS3215-C018|2|7、8|Kit per arti superiori-torre della telecamera|

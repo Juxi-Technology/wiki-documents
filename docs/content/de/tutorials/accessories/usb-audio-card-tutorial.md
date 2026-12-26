@@ -322,7 +322,7 @@ CONFIG_SND_USB_CAIAQ=y
 sudo modprobe snd_usb_audio
 ```
 
-##### Schritt 2: Basis-Audiotools installieren (in der Minimalversion nicht enthalten)
+### Schritt 2: Basis-Audiotools installieren (in der Minimalversion nicht enthalten)
 
 Minimalsysteme haben oft kein `alsa-utils` – manuell installieren:
 
@@ -333,7 +333,7 @@ sudo apt update && sudo apt install -y alsa-utils usbutils
 # Ohne Netzwerk: Offline-Paket von alsa-utils herunterladen und mit dpkg -i installieren
 ```
 
-##### Schritt 3: Erkennung und Funktion der USB-Soundkarte prüfen
+### Schritt 3: Erkennung und Funktion der USB-Soundkarte prüfen
 
 1. USB-Soundkarte einstecken und Geräteerkennung prüfen:
 
@@ -354,7 +354,7 @@ Erscheint ein Eintrag `card X` mit `USB Audio`, ist die Erkennung erfolgreich.
 speaker-test -c 2 -D plughw:X,0
 ```
 
-##### Schritt 4: (Optional) Audiodienst installieren (für Desktop/Hintergrundwiedergabe)
+### Schritt 4: (Optional) Audiodienst installieren (für Desktop/Hintergrundwiedergabe)
 
 Für Hintergrundwiedergabe oder Desktop-Umgebungen muss in Minimalversionen ein Audiodienst installiert werden:
 
@@ -366,7 +366,7 @@ sudo apt install -y pulseaudio
 sudo apt install -y pipewire pipewire-alsa
 ```
 
-#### Typische Probleme der Minimalversion und Lösungen
+### Typische Probleme der Minimalversion und Lösungen
 
 **1. Fehlende Berechtigungen – Normalnutzer kann nicht auf die Soundkarte zugreifen**
 

@@ -58,7 +58,7 @@ primeira classe, e não uma nota de rodapé.
 
 A decisão que realmente importa é qual a **distribuição do ROS 2** a adotar:
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| Item | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | Lançado | 2026-08-18 | 2026-09-21 |
 | Distribuição do ROS 2 | **Jazzy** — a versão padrão do Ubuntu 24.04 | **Lyrical Luth** — a própria NVIDIA compila os pacotes ROS 2 Noble e serve-os a partir do CDN da sua buildfarm |

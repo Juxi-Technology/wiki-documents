@@ -12,7 +12,7 @@ description: "IMU-Attitüdensensor unter ROS2: Umgebung mit Ubuntu 22.04 konfigu
 
 **ROS2-Version: humble**
 
-### ROS2-Umgebung konfigurieren
+## ROS2-Umgebung konfigurieren
 
 1. **Download-Quellen aktualisieren**
 
@@ -26,7 +26,7 @@ sudo apt update
 wget http://fishros.com/install -O fishros && . fishros
 ```
 
-### Gerät mit der VM verbinden
+## Gerät mit der VM verbinden
 
 1. **Gerät prüfen**
 
@@ -66,7 +66,7 @@ sudo service udev restart
 ll /dev/imu-serial
 ```
 
-### Vorbereitetes Archiv importieren
+## Vorbereitetes Archiv importieren
 
 1. **Im gleichen Verzeichnis wie die Feishu-Dateien**: [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)
 
@@ -83,14 +83,14 @@ pip install -e .
 python setup.py install
 ```
 
-### Python-Bibliotheken installieren
+## Python-Bibliotheken installieren
 
 ```PowerShell
 sudo pip3 install pyserial
 sudo pip3 install smbus2
 ```
 
-### ROS2-Projekt bauen
+## ROS2-Projekt bauen
 
 1. **Zurück zum ~/IMU_ROS2-Verzeichnis**
 
@@ -111,14 +111,14 @@ source ~/IMU_ROS2/install/setup.bash
 Nach erfolgreicher Kompilierung mit folgendem Befehl prüfen, ob das Funktionspaket imu_ros2 ausführbare Dateien enthält
 `ros2 pkg executables imu_ros2`
 
-### ROS2-Node starten
+## ROS2-Node starten
 
 ```PowerShell
 source install/setup.bash
 ros2 run imu_ros2 imu_publisher
 ```
 
-### IMU-Daten ausgeben
+## IMU-Daten ausgeben
 
 1. **Neues Terminal öffnen, imu-Topic anzeigen**
 
@@ -138,7 +138,7 @@ ros2 topic echo /imu/data
 ros2 topic echo /imu/mag
 ```
 
-### RViz2-Visualisierung
+## RViz2-Visualisierung
 
 1. **Befehl ausführen, um die rviz-Oberfläche zu öffnen**
 
@@ -146,7 +146,7 @@ ros2 topic echo /imu/mag
 ros2 launch imu_ros2 imu_visualization.launch.py
 ```
 
-### Häufige Fragen
+## Häufige Fragen
 
 1. Falls der Node nicht startet, folgende Befehle versuchen
 

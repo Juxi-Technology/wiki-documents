@@ -30,7 +30,7 @@ LeRobot è la libreria — driver dei robot, formato dei dataset, codice di adde
 
 ## Requisiti
 
-| | |
+| Elemento | Valore |
 |---|---|
 | Robot | **Braccia SO-101 leader + follower** — l'unica configurazione supportata |
 | Computer | Linux, macOS o Windows |

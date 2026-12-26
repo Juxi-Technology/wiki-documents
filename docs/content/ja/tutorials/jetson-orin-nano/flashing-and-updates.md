@@ -37,7 +37,7 @@ review_owner: cheny
 
 NVIDIA は、Jetson Orin Nano Super Developer Kit に BSP(Jetson Linux)をインストールまたは更新する 3 つの公式な方法を提供しています。2 つのハードウェア上の事実がそのすべてに影響します:箱に**ストレージがない**こと(eMMC も microSD カードも SSD もなし)、そして JetPack 7.2 が **SD カードイメージを廃止**したことです — USB メモリ上の統合 ISO がそれに代わり、microSD カード自体は有効なインストール先として残ります。
 
-| | Jetson ISO(推奨) | NVIDIA SDK Manager | Linux_for_Tegra 書き込みスクリプト |
+| 項目 | Jetson ISO(推奨) | NVIDIA SDK Manager | Linux_for_Tegra 書き込みスクリプト |
 |---|---|---|---|
 | 概要 | 任意の PC で作成した USB インストーラーからキットを起動し、キット上でインストール先ストレージを選択 | ホスト PC 上の GUI ツール。USB-C 経由で選択したストレージに BSP を書き込む | ホスト PC 上のコマンドライン書き込みツール。インストール先を直接制御できる |
 | Ubuntu ホスト PC | 不要 | 必要(x86_64) | 必要(x86_64) |
@@ -106,7 +106,7 @@ SDK Manager はホスト PC 経由の方法です:USB-C 経由で BSP を書き�
 
 インストーラーは、起動時に**すでに接続されている**ストレージしか提示しません。先に決めて、ストレージを取り付けてから、インストーラーを開始してください。
 
-| | microSD カード | NVMe SSD |
+| 項目 | microSD カード | NVMe SSD |
 |---|---|---|
 | 仕様 | 64 GB UHS-1 以上を推奨 | M.2 Key-M スロットの PCIe NVMe ドライブ |
 | 装着場所 | **モジュールの裏面**のスロット | M.2 Key-M 2280 スロット(PCIe 3.0 ×4)または 2230 スロット(PCIe 3.0 ×2) |

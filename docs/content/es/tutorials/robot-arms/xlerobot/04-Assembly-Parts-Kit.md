@@ -29,7 +29,7 @@ Si prefiere saltarse la diversión de apretar tornillos, también puede adquirir
 
 ## 1. Configurar los servomotores
 
-||Cantidad|ID del servomotor|Uso|
+| Elemento | Cantidad | ID del servomotor | Uso |
 |---|---|---|---|
 |Servomotor Feetech STS3215-C018|3|7、8、9|Chasis rodante de ruedas omnidireccionales|
 |Servomotor Feetech STS3215-C018|2|7、8|Kit de extremidad superior-torre de cámara|

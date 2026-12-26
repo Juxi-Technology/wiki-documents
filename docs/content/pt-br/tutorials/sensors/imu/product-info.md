@@ -14,9 +14,8 @@ Sensor de atitude IMU de alta precisão integrado com **processador de 32 bits d
 
 ## 1. Visão Geral das Versões
 
-| Comparação de Desempenho |                                                     |                                                              |                                                              |
+| Comparação de Desempenho | 6 eixos | 9 eixos | 10 eixos |
 | ------------------------ | --------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-|                          | 6 eixos                                             | 9 eixos                                                       | 10 eixos                                                      |
 | Processador de 32 bits de alto desempenho | √                                      | √                                                            | √                                                            |
 | Giroscópio de 3 eixos   | √                                                    | √                                                            | √                                                            |
 | Acelerômetro de 3 eixos  | √                                                    | √                                                            | √                                                            |
@@ -42,9 +41,8 @@ Sensor de atitude IMU de alta precisão integrado com **processador de 32 bits d
 
 ## 2. Parâmetros do Produto
 
-| Parâmetros do Produto |                                                              |
+| Parâmetros do Produto | Observações |
 | --------------------- | ------------------------------------------------------------ |
-|                       | Observações                                                 |
 | Taxa de transmissão serial | 115200bps                                                |
 | Frequência de saída serial | Padrão 25Hz, ajustável de 10Hz a 100Hz                 |
 | Taxa de clock IIC     | 100KHz                                                       |
@@ -74,7 +72,7 @@ Parâmetros de desempenho dos dados do IMU
 
 Parâmetros de desempenho dos dados de navegação
 
-| Parâmetro                          | Valor Típico |             |
+| Parâmetro | Valor Típico | Valor |
 | ---------------------------------- | ------------ | ----------- |
 | Ângulo de inclinação/rolagem (posicionamento horizontal) | Faixa | X:±180°, Y:±90° |
 | Precisão                           | 0.0055°      |             |

@@ -25,7 +25,7 @@ A aba transmite o log de treinamento e mostra os checkpoints conforme são grava
 
 ### Local ou nuvem
 
-| | Local | Job na nuvem da Hugging Face |
+| Item | Local | Job na nuvem da Hugging Face |
 |---|---|---|
 | Precisa | De uma GPU nesta máquina | De uma conta da Hugging Face com acesso |
 | Velocidade | Depende da sua GPU | Máquina fixa, escolhida por job |

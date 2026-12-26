@@ -10,13 +10,13 @@ description: "KWS-Spracherkennungsmodul unter ROS2: Umgebung und Workspace vorbe
 
 ## 1. Umgebungsvorbereitung
 
-#### Systemanforderungen
+### Systemanforderungen
 
 - **Betriebssystem**: Ubuntu 22.04
 
 - **ROS2-Version**: Humble
 
-#### Abhängigkeiten installieren
+### Abhängigkeiten installieren
 
 Terminal öffnen und die folgenden Befehle nacheinander ausführen:
 
@@ -37,7 +37,7 @@ pip3 install pyserial
 
 ## 2. Workspace und Verzeichnisstruktur erstellen
 
-#### Verzeichnisse erstellen
+### Verzeichnisse erstellen
 
 Im Terminal ausführen:
 
@@ -47,14 +47,14 @@ mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### ROS2-Paket erstellen
+### ROS2-Paket erstellen
 
 ```PowerShell
 # Create a Python package named juxi_voice
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### Endgültige Verzeichnisstruktur
+### Endgültige Verzeichnisstruktur
 
 Danach sollte Ihr Verzeichnisbaum wie folgt aussehen (Dateien exakt in dieser Struktur ablegen):
 
@@ -81,7 +81,7 @@ Danach sollte Ihr Verzeichnisbaum wie folgt aussehen (Dateien exakt in dieser St
 
 In das Verzeichnis `~/juxi_speech_ws/src/juxi_voice/juxi_voice/` wechseln und die folgenden zwei Python-Dateien dort ablegen.
 
-#### Datei 1: `voice_node.py` (Sprachsteuerungs-Node)
+### Datei 1: `voice_node.py` (Sprachsteuerungs-Node)
 
 **Ort**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -196,7 +196,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### Datei 2: `rviz_control.py` (RViz-Steuerungs-Node)
+### Datei 2: `rviz_control.py` (RViz-Steuerungs-Node)
 
 **Ort**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -283,7 +283,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### Datei 3: `setup.py` ändern
+### Datei 3: `setup.py` ändern
 
 **Ort**: `~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -302,14 +302,14 @@ entry_points={
 
 ## 4. Kompilieren und ausführen
 
-#### Kompilieren
+### Kompilieren
 
 ```Python
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### Umgebungsvariablen aktualisieren
+### Umgebungsvariablen aktualisieren
 
 **Dieser Schritt muss in jedem neuen Terminal ausgeführt werden** – oder in `~/.bashrc` aufnehmen:
 
@@ -320,7 +320,7 @@ source install/setup.bash
 source ~/juxi_speech_ws/install/setup.bash
 ```
 
-#### Nodes ausführen (3 Terminals nötig)
+### Nodes ausführen (3 Terminals nötig)
 
 Terminal 1: Sprach-Node starten
 

@@ -10,13 +10,13 @@ description: "Módulo de voz KWS en ROS2: prepara RViz2 en Ubuntu 22.04 con ROS2
 
 ## 1. Preparación del entorno
 
-#### Requisitos del sistema
+### Requisitos del sistema
 
 - **Sistema operativo**: Ubuntu 22.04
 
 - **Versión ROS2**: Humble
 
-#### Instalar bibliotecas de dependencias
+### Instalar bibliotecas de dependencias
 
 Abrir una terminal y ejecutar en orden:
 
@@ -37,7 +37,7 @@ pip3 install pyserial
 
 ## 2. Crear el espacio de trabajo y la estructura de directorios
 
-#### Crear directorios
+### Crear directorios
 
 En la terminal:
 
@@ -47,14 +47,14 @@ mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Crear el paquete ROS2
+### Crear el paquete ROS2
 
 ```PowerShell
 # Create a Python package named juxi_voice
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### Estructura final de directorios
+### Estructura final de directorios
 
 Al terminar, el árbol de directorios debe ser el siguiente (coloque los archivos estrictamente según esta estructura):
 
@@ -81,7 +81,7 @@ Al terminar, el árbol de directorios debe ser el siguiente (coloque los archivo
 
 Entre en el directorio `~/juxi_speech_ws/src/juxi_voice/juxi_voice/`, descargue los dos archivos Python siguientes y colóquelos en este directorio.
 
-#### Archivo 1: `voice_node.py` (nodo de control de voz)
+### Archivo 1: `voice_node.py` (nodo de control de voz)
 
 **Ubicación**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -196,7 +196,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### Archivo 2: `rviz_control.py` (nodo de control RViz)
+### Archivo 2: `rviz_control.py` (nodo de control RViz)
 
 **Ubicación**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -283,7 +283,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### Archivo 3: modificar `setup.py`
+### Archivo 3: modificar `setup.py`
 
 **Ubicación**: `~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -302,14 +302,14 @@ entry_points={
 
 ## 4. Compilación y ejecución
 
-#### Compilar
+### Compilar
 
 ```Python
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### Actualizar variables de entorno
+### Actualizar variables de entorno
 
 **Debe ejecutarse en cada terminal nueva**, o añadirse a `~/.bashrc`:
 
@@ -320,7 +320,7 @@ source install/setup.bash
 source ~/juxi_speech_ws/install/setup.bash
 ```
 
-#### Ejecutar nodos (se necesitan 3 terminales)
+### Ejecutar nodos (se necesitan 3 terminales)
 
 Terminal 1: ejecutar el nodo de voz
 

@@ -7,13 +7,13 @@ description: "ROS2 voice interaction node for the AI Voice Interaction Module on
 
 ## 1、Environment Preparation
 
-#### System Requirements
+### System Requirements
 
 - **Operating System**: Ubuntu 22.04
 
 - **ROS2 Version**: Humble
 
-#### Install Dependencies
+### Install Dependencies
 
 ```Bash
 # 1. Update sources
@@ -37,7 +37,7 @@ sudo apt install python3-smbus2 i2c-tools -y
 
 The AI voice interaction module supports the following three wiring methods:
 
-#### Automatic Detection Mechanism
+### Automatic Detection Mechanism
 
 When the ROS2 node starts, it automatically detects the wiring method in the following order:
 
@@ -53,19 +53,19 @@ Once any one method is detected, detection stops and that method is locked in fo
 
 ## 3、IIC Protocol Description
 
-#### IIC Slave Configuration
+### IIC Slave Configuration
 
-#### Register Definitions
+### Register Definitions
 
 ---
 
 ## 4、Serial Port Protocol Description (Type-C / UART)
 
-#### Frame Format
+### Frame Format
 
 Each frame is fixed at **5 bytes**:
 
-#### Baud Rate
+### Baud Rate
 
 Fixed at **115200** bps.
 
@@ -73,20 +73,20 @@ Fixed at **115200** bps.
 
 ## 5、Create the Workspace and Directory Structure
 
-#### Create the Directory
+### Create the Directory
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Create the ROS2 Package
+### Create the ROS2 Package
 
 ```Bash
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### Final Directory Structure
+### Final Directory Structure
 
 ```Bash
 ~/juxi_speech_ws/
@@ -110,7 +110,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 ## 6、File Contents and Placement
 
-#### File 1: `voice_node.py` (Voice Control Node)
+### File 1: `voice_node.py` (Voice Control Node)
 
 **Location**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -143,7 +143,7 @@ def detect_connection(logger):
 
 (For the complete code, see the `voice_node.py` file provided with the project)
 
-#### File 2: `rviz_control.py` (RViz Control Node)
+### File 2: `rviz_control.py` (RViz Control Node)
 
 **Location**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -151,7 +151,7 @@ Subscribes to the `/juxi_voice_cmd` topic to receive command text and updates th
 
 (For the complete code, see the `rviz_control.py` file provided with the project)
 
-#### File 3: Modify `setup.py`
+### File 3: Modify `setup.py`
 
 **Location**: `~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -168,14 +168,14 @@ entry_points={
 
 ## 7、Build and Run
 
-#### Build
+### Build
 
 ```Bash
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### Environment Variables
+### Environment Variables
 
 ```Bash
 source ~/juxi_speech_ws/install/setup.bash
@@ -183,7 +183,7 @@ source ~/juxi_speech_ws/install/setup.bash
 echo "source ~/juxi_speech_ws/install/setup.bash" >> ~/.bashrc
 ```
 
-#### Permission Setup
+### Permission Setup
 
 ```Bash
 # I2C permissions
@@ -197,7 +197,7 @@ sudo usermod -aG dialout $USER
 sudo usermod -aG i2c $USER
 ```
 
-#### Run the Nodes (3 Terminals)
+### Run the Nodes (3 Terminals)
 
 **Terminal 1**: Voice node
 
@@ -260,11 +260,11 @@ rviz2
 
 ## 9、Usage
 
-#### Wake-up
+### Wake-up
 
 Say **"你好小犀"** to the module → the module replies "我在"
 
-#### Issuing Commands
+### Issuing Commands
 
 - "小车前进" → the cube moves forward
 
@@ -276,7 +276,7 @@ Say **"你好小犀"** to the module → the module replies "我在"
 
 - "显示电量" → battery level text
 
-#### Host-triggered Playback
+### Host-triggered Playback
 
 ```Bash
 # Passive playback

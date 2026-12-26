@@ -5,7 +5,7 @@ description: "高精度 IMU 姿勢センサーの使用チュートリアル。�
 
 # 高精度IMU姿勢センサー 使用チュートリアル
 
-### 圧縮パッケージ [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb) または [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb) をダウンロードし、解凍後に ~/IMU_Library に移動してください
+## 圧縮パッケージ [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb) または [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb) をダウンロードし、解凍後に ~/IMU_Library に移動してください
 
 1. **コード実行に必要なpythonライブラリをインストール**
 
@@ -54,7 +54,7 @@ ll /dev/imu-serial
 lrwxrwxrwx 1 root root 7 1月 22 10:00 /dev/imu-serial -> ttyUSB0
 ```
 
-### シリアル通信
+## シリアル通信
 
 1. **~/IMU_Library/IMU_Libraryディレクトリに入り、IMU_Serial_Library.pyファイルを実行します**
 
@@ -67,7 +67,7 @@ cd ~/imu_ros2/src/IMU_ROS2/IMU_Library/IMU_Library
 python3 IMU_Serial_Library.py
 ```
 
-### I2C 通信
+## I2C 通信
 
 1. **~/IMU_Library/IMU_Libraryディレクトリに入り、IMU_I2C_Library.pyファイルを実行します**
 
@@ -78,7 +78,7 @@ cd ~/IMU_Library/IMU_Library
 python3 IMU_I2C_Library.py
 ```
 
-### imu 校正
+## imu 校正
 
 1. **~/IMU_Library/IMU_Libraryディレクトリに入り、imu_calibration_tool.pyファイルを実行します**
 

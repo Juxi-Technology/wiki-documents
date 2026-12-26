@@ -7,13 +7,13 @@ description: "AI-Sprachinteraktionsmodul unter ROS2 Humble einbinden: Abhängigk
 
 ## 1、Umgebungsvorbereitung
 
-#### Systemanforderungen
+### Systemanforderungen
 
 - **Betriebssystem**: Ubuntu 22.04
 
 - **ROS2-Version**: Humble
 
-#### Abhängigkeiten installieren
+### Abhängigkeiten installieren
 
 ```Bash
 # 1. Quellen aktualisieren
@@ -37,7 +37,7 @@ sudo apt install python3-smbus2 i2c-tools -y
 
 Das AI-Sprachinteraktionsmodul unterstützt die folgenden drei Verkabelungsmethoden:
 
-#### Automatischer Erkennungsmechanismus
+### Automatischer Erkennungsmechanismus
 
 Beim Start des ROS2-Knotens wird die Verkabelungsmethode automatisch in der folgenden Reihenfolge erkannt:
 
@@ -53,19 +53,19 @@ Sobald eine der Methoden erkannt wird, wird die Erkennung beendet und diese Meth
 
 ## 3、IIC-Protokollbeschreibung
 
-#### IIC-Slave-Konfiguration
+### IIC-Slave-Konfiguration
 
-#### Registerdefinitionen
+### Registerdefinitionen
 
 ---
 
 ## 4、Beschreibung des seriellen Protokolls (Type-C / UART)
 
-#### Rahmenformat
+### Rahmenformat
 
 Jeder Rahmen umfasst fest **5 Byte**:
 
-#### Baudrate
+### Baudrate
 
 Fest auf **115200** bps.
 
@@ -73,20 +73,20 @@ Fest auf **115200** bps.
 
 ## 5、Arbeitsbereich und Verzeichnisstruktur erstellen
 
-#### Verzeichnis erstellen
+### Verzeichnis erstellen
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### ROS2-Paket erstellen
+### ROS2-Paket erstellen
 
 ```Bash
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### Endgültige Verzeichnisstruktur
+### Endgültige Verzeichnisstruktur
 
 ```Bash
 ~/juxi_speech_ws/
@@ -110,7 +110,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 ## 6、Dateiinhalte und Platzierung
 
-#### Datei 1: `voice_node.py` (Sprachsteuerungsknoten)
+### Datei 1: `voice_node.py` (Sprachsteuerungsknoten)
 
 **Speicherort**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -143,7 +143,7 @@ def detect_connection(logger):
 
 (Den vollständigen Code finden Sie in der von diesem Projekt bereitgestellten Datei `voice_node.py`)
 
-#### Datei 2: `rviz_control.py` (RViz-Steuerungsknoten)
+### Datei 2: `rviz_control.py` (RViz-Steuerungsknoten)
 
 **Speicherort**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -151,7 +151,7 @@ Abonniert das Topic `/juxi_voice_cmd`, empfängt den Befehlstext und aktualisier
 
 (Den vollständigen Code finden Sie in der von diesem Projekt bereitgestellten Datei `rviz_control.py`)
 
-#### Datei 3: `setup.py` ändern
+### Datei 3: `setup.py` ändern
 
 **Speicherort**: `~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -168,14 +168,14 @@ entry_points={
 
 ## 7、Kompilieren und Ausführen
 
-#### Kompilieren
+### Kompilieren
 
 ```Bash
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### Umgebungsvariablen
+### Umgebungsvariablen
 
 ```Bash
 source ~/juxi_speech_ws/install/setup.bash
@@ -183,7 +183,7 @@ source ~/juxi_speech_ws/install/setup.bash
 echo "source ~/juxi_speech_ws/install/setup.bash" >> ~/.bashrc
 ```
 
-#### Berechtigungseinstellungen
+### Berechtigungseinstellungen
 
 ```Bash
 # I2C-Berechtigungen
@@ -197,7 +197,7 @@ sudo usermod -aG dialout $USER
 sudo usermod -aG i2c $USER
 ```
 
-#### Knoten ausführen (3 Terminals)
+### Knoten ausführen (3 Terminals)
 
 **Terminal 1**: Sprachknoten
 
@@ -260,11 +260,11 @@ rviz2
 
 ## 9、Verwendung
 
-#### Aufwecken
+### Aufwecken
 
 Sagen Sie **"你好小犀"** zum Modul → das Modul antwortet mit "我在"
 
-#### Befehle senden
+### Befehle senden
 
 - "小车前进" → der Würfel bewegt sich vorwärts
 
@@ -276,7 +276,7 @@ Sagen Sie **"你好小犀"** zum Modul → das Modul antwortet mit "我在"
 
 - "显示电量" → Text des Batteriestands
 
-#### Vom Host ausgelöste Ansage
+### Vom Host ausgelöste Ansage
 
 ```Bash
 # Passive Ansage

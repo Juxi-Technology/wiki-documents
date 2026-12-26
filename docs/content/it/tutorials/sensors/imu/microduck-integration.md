@@ -9,7 +9,7 @@ Questo modulo può sostituire l'IMU del tronco di MicroDuck — la scheda `imu_t
 
 ## Stato
 
-| | |
+| Elemento | Valore |
 |---|---|
 | Catena dati IMU: campionamento, decodifica, slot di osservazione | **verificata su hardware reale** |
 | Integrazione nel runtime di MicroDuck (`robotd`) | **prevista per la fase di integrazione** |
@@ -22,7 +22,7 @@ Quel repository è la versione autorevole di questa pagina: cablaggio esatto, pr
 
 ## Cablaggio
 
-| | |
+| Elemento | Valore |
 |---|---|
 | Modulo | ICM-42670-P, slave I²C **0x23** |
 | Pin | GND / 3V3 / SDA / SCL |
@@ -46,7 +46,7 @@ cargo run -p duck-control --example imu_probe -- /dev/i2c-7 20
 cargo run -p duck-control --example imu_to_observation -- /dev/i2c-7 20
 ```
 
-| Atteso | |
+| Atteso | Valore |
 |---|---|
 | Frequenza di campionamento | ~100 Hz, nessun errore di lettura |
 | Secondo comando | nessuna discrepanza in `obs[0..3]` (giroscopio), `obs[3..6]` (gravità) e nei blocchi delle articolazioni |

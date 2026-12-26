@@ -7,11 +7,11 @@ description: "Desenhe o trajeto GPS no ROS2 e visualize-o no rviz2: conversão d
 
 **Esta função traça informações de dados de GPS em tempo real e apresenta-as no rviz2.**
 
-#### 1. Princípio de implementação
+## 1. Princípio de implementação
 
 Não é possível visualizar diretamente as informações de GPS; precisamos de converter o sistema de coordenadas, convertendo a trajetória de GPS das coordenadas de latitude e longitude WGS-84 para o sistema de coordenadas xyz do mundo real. Com as coordenadas xyz no mundo real, podemos apresentar o caminho através do rviz2, simulando a trajetória do GPS. A trajetória é o acumular da posição de cada coordenada de gps em relação à primeira coordenada; somando, obtém-se a trajetória.
 
-#### 2. Passos de arranque
+## 2. Passos de arranque
 
 No terminal, introduza,
 
@@ -25,7 +25,7 @@ Na interface apresentada no rviz2, podemos ver que a linha verde se estende lent
 
 ![Imagem 2](../../../../../public/images/tutorials/sensors/gps/ROS-Draw-GPS-Track/2.png)
 
-#### 3. Análise do código de launch
+## 3. Análise do código de launch
 
 ```python
 from launch import LaunchDescription

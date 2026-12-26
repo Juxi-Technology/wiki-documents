@@ -5,13 +5,13 @@ description: "Ative e teste a câmara CSI IMX219 no Raspberry Pi: nó de disposi
 
 # IMX219 no Raspberry Pi
 
-##### 1. Primeiro, utilize a instrução "ls" para verificar se existe o nó de dispositivo vchiq: introduza ls /dev
+## 1. Primeiro, utilize a instrução "ls" para verificar se existe o nó de dispositivo vchiq: introduza ls /dev
 
 ![Imagem 1](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/1.png)
 
 Se não existir, pode ser que haja um problema no kernel ou no hardware do dispositivo; pode tentar reinstalar o sistema ou substituir o hardware.
 
-##### 2. Execute o comando "sudo raspi-config" para ativar a câmara CSI do Raspberry Pi
+## 2. Execute o comando "sudo raspi-config" para ativar a câmara CSI do Raspberry Pi
 
 ![Imagem 2](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/2.png)
 
@@ -23,7 +23,7 @@ Se não existir, pode ser que haja um problema no kernel ou no hardware do dispo
 
 Depois saia e introduza o comando sudo reboot para reiniciar o Raspberry Pi
 
-##### 3. Introduza "vcgencmd get_camera" para verificar se a câmara atual e a ativação estão disponíveis
+## 3. Introduza "vcgencmd get_camera" para verificar se a câmara atual e a ativação estão disponíveis
 
 ![Imagem 6](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/6.png)
 

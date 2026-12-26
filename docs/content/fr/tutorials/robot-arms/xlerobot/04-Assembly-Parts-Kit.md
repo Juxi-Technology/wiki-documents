@@ -29,7 +29,7 @@ Si vous préférez éviter le plaisir de serrer des vis, vous pouvez aussi achet
 
 ## 1. Configurer les servos
 
-||Quantité|ID du servo|Utilisation|
+| Élément | Quantité | ID du servo | Utilisation |
 |---|---|---|---|
 |Servo Feetech STS3215-C018|3|7、8、9|Châssis mobile à roues omnidirectionnelles|
 |Servo Feetech STS3215-C018|2|7、8|Kit de membre supérieur-tour de caméra|

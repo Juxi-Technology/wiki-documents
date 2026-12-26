@@ -29,7 +29,7 @@ Se preferir dispensar o prazer de apertar parafusos, também pode comprar o [kit
 
 ## 1. Configurar os servos
 
-||Quantidade|ID do servo|Utilização|
+| Item | Quantidade | ID do servo | Utilização |
 |---|---|---|---|
 |Servo Feetech STS3215-C018|3|7、8、9|Chassis de rodas omnidirecionais|
 |Servo Feetech STS3215-C018|2|7、8|Kit do membro superior-torre da câmara|

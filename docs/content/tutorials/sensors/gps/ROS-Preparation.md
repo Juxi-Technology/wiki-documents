@@ -5,7 +5,7 @@ description: "ROS GPS preparation tutorial: compile the workspace packages for t
 
 # ROS: Preparation
 
-#### 1. GPS Module Compilation Instructions
+## 1. GPS Module Compilation Instructions
 
 (1) After setting up the workspace, copy the contents of the gps_src folder into the src of the workspace, then compile with colcon build; if no errors appear, the compilation has passed;
 
@@ -28,7 +28,7 @@ source install/setup.bash
 - imu_gps_localization: IMU and GPS data fusion function
 - gps_goal: converts latitude and longitude data into Nav2 goal navigation data
 
-#### 2. Bind the GPS Port
+## 2. Bind the GPS Port
 
 The GPS module connects to the computer or the main controller through a serial port, so we need to bind the port for the GPS, to avoid the GPS module failing to be recognized by the computer or the main controller due to port number issues.
 

@@ -10,13 +10,13 @@ description: "KWS 語音識別模組教程——在 Ubuntu 22.04 安裝 ROS2,並
 
 ## 1、環境準備
 
-#### 系統要求
+### 系統要求
 
 - **操作系統**：Ubuntu 22.04
 
 - **ROS2 版本**：Humble
 
-#### 安裝依賴庫
+### 安裝依賴庫
 
 打開終端，依次執行以下命令：
 
@@ -37,7 +37,7 @@ pip3 install pyserial
 
 ## 2、創建工作空間與目錄結構
 
-#### 創建目錄
+### 創建目錄
 
 在終端執行：
 
@@ -47,14 +47,14 @@ mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### 創建 ROS2 功能包
+### 創建 ROS2 功能包
 
 ```PowerShell
 # 創建一個名為 juxi_voice 的 Python 功能包
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### 最終目錄結構
+### 最終目錄結構
 
 完成後，你的目錄樹應該如下（請嚴格按照此結構放置文件）：
 
@@ -81,7 +81,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 請進入 `~/juxi_speech_ws/src/juxi_voice/juxi_voice/` 目錄，下載以下兩個 Python 文件，並放到這個目錄下。
 
-#### 文件 1：`voice_node.py` (語音控制節點)
+### 文件 1：`voice_node.py` (語音控制節點)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -196,7 +196,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### 文件 2：`rviz_control.py` (RViz 控制節點)
+### 文件 2：`rviz_control.py` (RViz 控制節點)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -283,7 +283,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### 文件 3：修改 `setup.py`
+### 文件 3：修改 `setup.py`
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -302,14 +302,14 @@ entry_points={
 
 ## 4、編譯與運行
 
-#### 編譯
+### 編譯
 
 ```Python
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### 刷新環境變量
+### 刷新環境變量
 
 **每次打開新終端都必須執行這一步**，或者將其添加到 `~/.bashrc`：
 
@@ -320,7 +320,7 @@ source install/setup.bash
 source ~/juxi_speech_ws/install/setup.bash
 ```
 
-#### 運行節點（需要 3 個終端）
+### 運行節點（需要 3 個終端）
 
 終端 1：運行語音節點
 

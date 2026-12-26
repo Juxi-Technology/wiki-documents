@@ -7,11 +7,11 @@ description: "Dibuja la trayectoria GPS en ROS2: convierte las coordenadas WGS-8
 
 **Esta función traza la información de datos GPS en tiempo real y la muestra en rviz2.**
 
-#### 1、Principio de implementación
+## 1、Principio de implementación
 
 No es posible visualizar directamente la información del GPS; necesitamos convertir el sistema de coordenadas, transformando la trayectoria GPS desde las coordenadas de latitud y longitud WGS-84 al sistema de coordenadas xyz del mundo real. Con las coordenadas xyz en el mundo real, podemos mostrar la ruta mediante rviz2 y simular la trayectoria del GPS. La trayectoria consiste en acumular la posición de cada coordenada gps respecto a la primera coordenada; sumándolas se obtiene la trayectoria.
 
-#### 2、Pasos de inicio
+## 2、Pasos de inicio
 
 Introduzca en la terminal,
 
@@ -25,7 +25,7 @@ En la interfaz que muestra rviz2 podemos ver que la línea verde se va extendien
 
 ![Imagen 2](../../../../../public/images/tutorials/sensors/gps/ROS-Draw-GPS-Track/2.png)
 
-#### 3、Análisis del código launch
+## 3、Análisis del código launch
 
 ```python
 from launch import LaunchDescription

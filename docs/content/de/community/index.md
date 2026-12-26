@@ -76,7 +76,7 @@ Vielen Dank an alle Beitragenden!
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <h3><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h3>
     <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">Live-Liste auf GitHub ansehen</a></p>
   </div>
 </div>
@@ -135,7 +135,7 @@ Unser ausführlicher [Mitwirkungsleitfaden](/de/community/contributing) erklärt
   margin-bottom: 12px;
 }
 
-.contributor-card h4 {
+.contributor-card h3 {
   margin: 0 0 8px 0;
 }
 

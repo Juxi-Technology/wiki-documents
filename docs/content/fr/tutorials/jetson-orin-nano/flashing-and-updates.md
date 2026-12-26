@@ -43,7 +43,7 @@ ni SSD), et JetPack 7.2 a **supprimé les images pour carte SD** — l'ISO unifi
 USB les remplace, tandis que la carte microSD elle-même reste une cible d'installation
 valide.
 
-| | Jetson ISO (recommandée) | NVIDIA SDK Manager | Script de flashage Linux_for_Tegra |
+| Élément | Jetson ISO (recommandée) | NVIDIA SDK Manager | Script de flashage Linux_for_Tegra |
 |---|---|---|---|
 | En bref | Démarrez le kit depuis une clé d'installation créée sur n'importe quel PC ; choisissez le stockage cible sur le kit | Outil graphique sur un PC hôte ; flashe le BSP vers le stockage choisi via USB-C | Outils de flashage en ligne de commande sur un PC hôte ; contrôle direct de la cible |
 | PC hôte Ubuntu | Non requis | Requis (x86_64) | Requis (x86_64) |
@@ -149,7 +149,7 @@ le Guide du développeur Jetson Linux.
 L'installateur ne propose que le stockage **déjà connecté** au moment où il démarre. Décidez d'abord,
 installez le stockage, puis lancez l'installateur.
 
-| | Carte microSD | SSD NVMe |
+| Élément | Carte microSD | SSD NVMe |
 |---|---|---|
 | Spécification | 64 GB UHS-1 ou plus, recommandé | Un disque PCIe NVMe dans un logement M.2 Key-M |
 | Où il se branche | Logement sur la **face inférieure du module** | Logement M.2 Key-M 2280 (PCIe 3.0 x4) ou 2230 (PCIe 3.0 x2) |

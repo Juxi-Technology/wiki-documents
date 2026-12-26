@@ -7,7 +7,7 @@ description: "ROS 读取 GPS 数据教程：启动 NMEA 驱动读取 GPS 模块�
 
 **该功能是通过终端读取GPS模块数据以及解析GPS数据得到经纬度和海拔数据。**
 
-#### 1、通过终端读取GPS数据
+## 1、通过终端读取GPS数据
 
 终端输入，
 
@@ -54,7 +54,7 @@ ros2 topic echo /fix
 
 其中，latitude，longitude，altitude分别代表的是纬度、经度和海拔。
 
-#### 2、读取GPS数据的经纬度和海拔
+## 2、读取GPS数据的经纬度和海拔
 
 终端运行，
 

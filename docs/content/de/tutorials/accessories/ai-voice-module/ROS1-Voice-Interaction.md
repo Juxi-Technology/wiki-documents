@@ -7,13 +7,13 @@ description: "AI-Sprachinteraktionsmodul unter ROS1 mit Noetic oder Melodic: Umg
 
 ## 1、Umgebungsvorbereitung
 
-#### Systemanforderungen
+### Systemanforderungen
 
 - **Betriebssystem**: Ubuntu 20.04 oder 18.04
 
 - **ROS1-Version**: Noetic (empfohlen) oder Melodic
 
-#### Abhängigkeiten installieren
+### Abhängigkeiten installieren
 
 ```Bash
 # 1. Quellen aktualisieren
@@ -42,7 +42,7 @@ sudo apt install python3-smbus2 -y
 
 Das AI-Sprachinteraktionsmodul unterstützt die folgenden drei Verkabelungsmethoden:
 
-#### Automatischer Erkennungsmechanismus
+### Automatischer Erkennungsmechanismus
 
 Beim Start des ROS1-Knotens wird die Verkabelungsmethode automatisch in der folgenden Reihenfolge erkannt:
 
@@ -58,19 +58,19 @@ Sobald eine der Methoden erkannt wird, wird die Erkennung beendet und diese Meth
 
 ## 3、IIC-Protokollbeschreibung
 
-#### IIC-Slave-Konfiguration
+### IIC-Slave-Konfiguration
 
-#### Registerdefinitionen
+### Registerdefinitionen
 
 ---
 
 ## 4、Beschreibung des seriellen Protokolls (Type-C / UART)
 
-#### Rahmenformat
+### Rahmenformat
 
 Jeder Rahmen umfasst fest **5 Byte**:
 
-#### Baudrate
+### Baudrate
 
 Fest auf **115200** bps.
 
@@ -78,20 +78,20 @@ Fest auf **115200** bps.
 
 ## 5、Arbeitsbereich und Verzeichnisstruktur erstellen
 
-#### Catkin-Arbeitsbereich erstellen
+### Catkin-Arbeitsbereich erstellen
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### ROS-Paket erstellen
+### ROS-Paket erstellen
 
 ```Bash
 catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 ```
 
-#### Endgültige Verzeichnisstruktur
+### Endgültige Verzeichnisstruktur
 
 Platzieren Sie die von diesem Projekt bereitgestellten Dateien an den entsprechenden Stellen:
 
@@ -115,7 +115,7 @@ Platzieren Sie die von diesem Projekt bereitgestellten Dateien an den entspreche
 
 ## 6、Dateiinhalte und Platzierung
 
-#### Datei 1: `voice_node.py` (Sprachsteuerungsknoten)
+### Datei 1: `voice_node.py` (Sprachsteuerungsknoten)
 
 **Speicherort**: `~/juxi_speech_ws/src/juxi_voice/scripts/voice_node.py`
 
@@ -148,7 +148,7 @@ def detect_connection():
 
 (Den vollständigen Code finden Sie in der von diesem Projekt bereitgestellten Datei `voice_node.py`)
 
-#### Datei 2: `rviz_control.py` (RViz-Steuerungsknoten)
+### Datei 2: `rviz_control.py` (RViz-Steuerungsknoten)
 
 **Speicherort**: `~/juxi_speech_ws/src/juxi_voice/scripts/rviz_control.py`
 
@@ -156,7 +156,7 @@ Abonniert das Topic `/juxi_voice_cmd`, empfängt den Befehlstext und aktualisier
 
 (Den vollständigen Code finden Sie in der im Projekt bereitgestellten Datei `rviz_control.py`)
 
-#### Datei 3: `CMakeLists.txt` und `package.xml`
+### Datei 3: `CMakeLists.txt` und `package.xml`
 
 Wird bereits in diesem Projekt bereitgestellt; ersetzen Sie einfach die von `catkin_create_pkg` automatisch erzeugten Standarddateien.
 
@@ -164,14 +164,14 @@ Wird bereits in diesem Projekt bereitgestellt; ersetzen Sie einfach die von `cat
 
 ## 7、Kompilieren und Ausführen
 
-#### Kompilieren
+### Kompilieren
 
 ```Bash
 cd ~/juxi_speech_ws
 catkin_make
 ```
 
-#### Umgebungsvariablen
+### Umgebungsvariablen
 
 ```Bash
 source ~/juxi_speech_ws/devel/setup.bash
@@ -179,7 +179,7 @@ source ~/juxi_speech_ws/devel/setup.bash
 echo "source ~/juxi_speech_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-#### Berechtigungseinstellungen
+### Berechtigungseinstellungen
 
 ```Bash
 # I2C-Berechtigungen
@@ -194,7 +194,7 @@ sudo usermod -aG i2c $USER
 # Nach der Einstellung ist ein erneutes Anmelden erforderlich
 ```
 
-#### Knoten ausführen
+### Knoten ausführen
 
 **Methode 1: Ein-Klick-Start (empfohlen)**
 
@@ -282,11 +282,11 @@ rviz
 
 ## 9、Verwendung
 
-#### Aufwecken
+### Aufwecken
 
 Sagen Sie **"你好小犀"** zum Modul → das Modul antwortet mit "我在"
 
-#### Befehle senden
+### Befehle senden
 
 - "小车前进" → der Würfel bewegt sich vorwärts
 
@@ -298,7 +298,7 @@ Sagen Sie **"你好小犀"** zum Modul → das Modul antwortet mit "我在"
 
 - "显示电量" → Text des Batteriestands
 
-#### Vom Host ausgelöste Ansage
+### Vom Host ausgelöste Ansage
 
 ```Bash
 # Passive Ansage (I2C → 0xD1 schreiben, Seriell → FE EF FF XX EE senden)

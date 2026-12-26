@@ -46,7 +46,7 @@ Drag the decompressed files onto Raspberry Pi 5 via MobaXterm software.
 
 ## 4. View IMU data
 
-**Enter the ~/IMU_Library directory and run the IMU_Serial_Library.py file **
+**Enter the ~/IMU_Library directory and run the IMU_Serial_Library.py file**
 
 ```PowerShell
 cd ~/imu_ros1/src/IMU_ROS1/IMU_Library
@@ -63,7 +63,7 @@ Attention: The above is the data reading of 10-axis IMU, 6-axis without magnetom
 
 ## **5. IMU Calibration**
 
-**Enter the ~/IMU_Library directory and run the imu_calibration_tool.py file **
+**Enter the ~/IMU_Library directory and run the imu_calibration_tool.py file**
 
 ```PowerShell
 cd ~/IMU_Library

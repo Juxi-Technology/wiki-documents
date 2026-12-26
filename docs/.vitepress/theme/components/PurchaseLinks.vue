@@ -89,14 +89,19 @@ const copy = computed(() => {
   }
   return T[localeIndex.value] || { buy: 'Buy This Product', store: 'Official Store', site: 'Official Website' }
 })
+const linksLabel = computed(() => ({
+  'zh-hans': '购买与官网链接', 'zh-hant': '購買與官網連結', ja: '購入・公式サイトへのリンク', ko: '구매 및 공식 사이트 링크',
+  de: 'Kauf- und Website-Links', fr: 'Liens d’achat et du site officiel', es: 'Enlaces de compra y sitio oficial',
+  it: 'Link per acquisto e sito ufficiale', 'pt-br': 'Links de compra e site oficial', 'pt-pt': 'Ligações de compra e site oficial',
+}[localeIndex.value] || 'Purchase and website links'))
 </script>
 
 <template>
-  <div v-if="isVisible" class="purchase-bar">
+  <aside v-if="isVisible" class="purchase-bar" :aria-label="linksLabel">
     <span v-if="matched" class="purchase-text">{{ copy.buy }}</span>
     <a v-if="matched" :href="productUrl" target="_blank" rel="noopener" class="purchase-btn primary">{{ copy.store }}</a>
     <a :href="siteUrl" target="_blank" rel="noopener" class="purchase-btn">{{ copy.site }}</a>
-  </div>
+  </aside>
 </template>
 
 <style scoped>

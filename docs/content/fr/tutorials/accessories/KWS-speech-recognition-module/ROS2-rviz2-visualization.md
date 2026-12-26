@@ -10,13 +10,13 @@ description: "Visualiser les mots d'éveil du module vocal KWS sous ROS2 RViz2 :
 
 ## 1. Préparation de l'environnement
 
-#### Prérequis système
+### Prérequis système
 
 - **Système d'exploitation** : Ubuntu 22.04
 
 - **Version de ROS2** : Humble
 
-#### Installer les bibliothèques de dépendances
+### Installer les bibliothèques de dépendances
 
 Ouvrir un terminal et exécuter successivement :
 
@@ -37,7 +37,7 @@ pip3 install pyserial
 
 ## 2. Créer l'espace de travail et la structure de répertoires
 
-#### Créer les répertoires
+### Créer les répertoires
 
 Dans le terminal :
 
@@ -47,14 +47,14 @@ mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Créer le paquet ROS2
+### Créer le paquet ROS2
 
 ```PowerShell
 # Create a Python package named juxi_voice
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### Structure finale des répertoires
+### Structure finale des répertoires
 
 Une fois terminé, votre arborescence doit ressembler à ceci (placez strictement les fichiers selon cette structure) :
 
@@ -81,7 +81,7 @@ Une fois terminé, votre arborescence doit ressembler à ceci (placez strictemen
 
 Entrer dans le répertoire `~/juxi_speech_ws/src/juxi_voice/juxi_voice/`, télécharger les deux fichiers Python suivants et les placer dans ce répertoire.
 
-#### Fichier 1 : `voice_node.py` (nœud de contrôle vocal)
+### Fichier 1 : `voice_node.py` (nœud de contrôle vocal)
 
 **Emplacement** : `~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -196,7 +196,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### Fichier 2 : `rviz_control.py` (nœud de contrôle RViz)
+### Fichier 2 : `rviz_control.py` (nœud de contrôle RViz)
 
 **Emplacement** : `~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -283,7 +283,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### Fichier 3 : modifier `setup.py`
+### Fichier 3 : modifier `setup.py`
 
 **Emplacement** : `~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -302,14 +302,14 @@ entry_points={
 
 ## 4. Compilation et exécution
 
-#### Compiler
+### Compiler
 
 ```Python
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### Actualiser les variables d'environnement
+### Actualiser les variables d'environnement
 
 **À exécuter à chaque nouveau terminal**, ou à ajouter dans `~/.bashrc` :
 
@@ -320,7 +320,7 @@ source install/setup.bash
 source ~/juxi_speech_ws/install/setup.bash
 ```
 
-#### Exécuter les nœuds (3 terminaux nécessaires)
+### Exécuter les nœuds (3 terminaux nécessaires)
 
 Terminal 1 : lancer le nœud vocal
 

@@ -12,7 +12,7 @@ description: "高精度 IMU 姿勢センサーの ROS2 応用チュートリア�
 
 **ROS2バージョン：humble**
 
-### ROS2環境設定
+## ROS2環境設定
 
 1. **ダウンロードソースの更新**
 
@@ -26,7 +26,7 @@ sudo apt update
 wget http://fishros.com/install -O fishros && . fishros
 ```
 
-### デバイスを仮想マシンに接続
+## デバイスを仮想マシンに接続
 
 1. **デバイスの確認**
 
@@ -66,7 +66,7 @@ sudo service udev restart
 ll /dev/imu-serial
 ```
 
-### 準備済みの圧縮パッケージのインポート
+## 準備済みの圧縮パッケージのインポート
 
 1. **飞书の同级ディレクトリにあります**[IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)
 
@@ -83,14 +83,14 @@ pip install -e .
 python setup.py install
 ```
 
-### python関連ライブラリのインストール
+## python関連ライブラリのインストール
 
 ```PowerShell
 sudo pip3 install pyserial
 sudo pip3 install smbus2
 ```
 
-### ROS2プロジェクトの構築
+## ROS2プロジェクトの構築
 
 1. **~/IMU_ROS2ディレクトリに戻ります**
 
@@ -111,14 +111,14 @@ source ~/IMU_ROS2/install/setup.bash
 コンパイル成功後、以下のコマンドでimu_ros2機能パッケージに実行可能ファイルがあるか確認します
 `ros2 pkg executables imu_ros2`
 
-### ROS2ノードの起動
+## ROS2ノードの起動
 
 ```PowerShell
 source install/setup.bash
 ros2 run imu_ros2 imu_publisher
 ```
 
-### IMUデータの出力
+## IMUデータの出力
 
 1. **新しいターミナルを開き、imuトピックを確認**
 
@@ -138,7 +138,7 @@ ros2 topic echo /imu/data
 ros2 topic echo /imu/mag
 ```
 
-### RViz2可視化
+## RViz2可視化
 
 1. **コマンドを実行し、rviz可視化インターフェースを開く**
 
@@ -146,7 +146,7 @@ ros2 topic echo /imu/mag
 ros2 launch imu_ros2 imu_visualization.launch.py
 ```
 
-### よくある質問
+## よくある質問
 
 1. ノード起動時に失敗する場合は、以下のコマンドを試してください
 

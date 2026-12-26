@@ -58,7 +58,7 @@ afterthought.
 
 The decision that actually matters is which **ROS 2 distribution** you adopt:
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| Item | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | Released | 2026-08-18 | 2026-09-21 |
 | ROS 2 distribution | **Jazzy** — the standard Ubuntu 24.04 release | **Lyrical Luth** — NVIDIA builds the ROS 2 Noble packages itself and serves them from its buildfarm CDN |

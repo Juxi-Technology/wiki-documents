@@ -7,13 +7,13 @@ description: "Interazione vocale del modulo IA su ROS1: nodo ROS che rileva il c
 
 ## 1、Preparazione dell'ambiente
 
-#### Requisiti di sistema
+### Requisiti di sistema
 
 - **Sistema operativo**: Ubuntu 20.04 o 18.04
 
 - **Versione ROS1**: Noetic (consigliata) o Melodic
 
-#### Installazione delle dipendenze
+### Installazione delle dipendenze
 
 ```Bash
 # 1. Aggiorna le sorgenti
@@ -42,7 +42,7 @@ sudo apt install python3-smbus2 -y
 
 Il modulo di interazione vocale AI supporta le seguenti tre modalità di cablaggio:
 
-#### Meccanismo di rilevamento automatico
+### Meccanismo di rilevamento automatico
 
 All'avvio, il nodo ROS1 rileva automaticamente la modalità di cablaggio nel seguente ordine:
 
@@ -58,19 +58,19 @@ Una volta rilevata una qualsiasi delle modalità, il rilevamento si interrompe e
 
 ## 3、Descrizione del protocollo IIC
 
-#### Configurazione dello slave IIC
+### Configurazione dello slave IIC
 
-#### Definizione dei registri
+### Definizione dei registri
 
 ---
 
 ## 4、Descrizione del protocollo della porta seriale (Type-C / UART)
 
-#### Formato del frame
+### Formato del frame
 
 Ogni frame è fisso a **5 byte**:
 
-#### Baud rate
+### Baud rate
 
 Fisso a **115200** bps.
 
@@ -78,20 +78,20 @@ Fisso a **115200** bps.
 
 ## 5、Creazione dello workspace e della struttura di directory
 
-#### Creazione dello workspace catkin
+### Creazione dello workspace catkin
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Creazione del pacchetto ROS
+### Creazione del pacchetto ROS
 
 ```Bash
 catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 ```
 
-#### Struttura di directory finale
+### Struttura di directory finale
 
 Posizionare i file forniti con questo progetto nelle posizioni corrispondenti:
 
@@ -115,7 +115,7 @@ Posizionare i file forniti con questo progetto nelle posizioni corrispondenti:
 
 ## 6、Contenuto dei file e posizionamento
 
-#### File 1：`voice_node.py` (nodo di controllo vocale)
+### File 1：`voice_node.py` (nodo di controllo vocale)
 
 **Posizione**: `~/juxi_speech_ws/src/juxi_voice/scripts/voice_node.py`
 
@@ -148,7 +148,7 @@ def detect_connection():
 
 (Per il codice completo, consultare il file `voice_node.py` fornito con il progetto)
 
-#### File 2：`rviz_control.py` (nodo di controllo RViz)
+### File 2：`rviz_control.py` (nodo di controllo RViz)
 
 **Posizione**: `~/juxi_speech_ws/src/juxi_voice/scripts/rviz_control.py`
 
@@ -156,7 +156,7 @@ Si sottoscrive al topic `/juxi_voice_cmd` per ricevere il testo dei comandi e ag
 
 (Per il codice completo, consultare il file `rviz_control.py` fornito con il progetto)
 
-#### File 3：`CMakeLists.txt` e `package.xml`
+### File 3：`CMakeLists.txt` e `package.xml`
 
 Sono già forniti in questo progetto; è sufficiente sostituire i file predefiniti generati automaticamente da `catkin_create_pkg`.
 
@@ -164,14 +164,14 @@ Sono già forniti in questo progetto; è sufficiente sostituire i file predefini
 
 ## 7、Compilazione ed esecuzione
 
-#### Compilazione
+### Compilazione
 
 ```Bash
 cd ~/juxi_speech_ws
 catkin_make
 ```
 
-#### Variabili d'ambiente
+### Variabili d'ambiente
 
 ```Bash
 source ~/juxi_speech_ws/devel/setup.bash
@@ -179,7 +179,7 @@ source ~/juxi_speech_ws/devel/setup.bash
 echo "source ~/juxi_speech_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-#### Impostazione delle autorizzazioni
+### Impostazione delle autorizzazioni
 
 ```Bash
 # Permessi I2C
@@ -194,7 +194,7 @@ sudo usermod -aG i2c $USER
 # Dopo l'impostazione serve un nuovo login
 ```
 
-#### Esecuzione dei nodi
+### Esecuzione dei nodi
 
 **Metodo 1: avvio con un solo comando (consigliato)**
 
@@ -282,11 +282,11 @@ rviz
 
 ## 9、Modalità d'uso
 
-#### Attivazione
+### Attivazione
 
 Dire **"你好小犀"** al modulo → il modulo risponde "我在"
 
-#### Invio di comandi
+### Invio di comandi
 
 - "小车前进" → il cubo avanza
 
@@ -298,7 +298,7 @@ Dire **"你好小犀"** al modulo → il modulo risponde "我在"
 
 - "显示电量" → testo del livello della batteria
 
-#### Riproduzione attivata dal controller host
+### Riproduzione attivata dal controller host
 
 ```Bash
 # Riproduzione passiva (I2C → scrivi 0xD1, seriale → invia FE EF FF XX EE)

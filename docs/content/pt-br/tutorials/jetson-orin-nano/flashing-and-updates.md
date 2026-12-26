@@ -42,7 +42,7 @@ armazenamento na caixa** (nem eMMC, nem cartão microSD, nem SSD), e o JetPack 7
 imagens de cartão SD** — a ISO unificada em um pen drive USB as substitui, enquanto o cartão
 microSD em si continua sendo um destino de instalação válido.
 
-| | Jetson ISO (recomendada) | NVIDIA SDK Manager | Script de gravação Linux_for_Tegra |
+| Item | Jetson ISO (recomendada) | NVIDIA SDK Manager | Script de gravação Linux_for_Tegra |
 |---|---|---|---|
 | Resumo | Inicie o kit a partir de um USB de instalação criado em qualquer PC; escolha o armazenamento de destino no kit | Ferramenta com GUI em um PC host; grava o BSP no armazenamento escolhido via USB-C | Ferramentas de gravação de linha de comando em um PC host; controle direto do destino |
 | PC host com Ubuntu | Não necessário | Necessário (x86_64) | Necessário (x86_64) |
@@ -152,7 +152,7 @@ Guide.
 O instalador só oferece armazenamento que já esteja **conectado** quando ele inicializa. Decida
 primeiro, instale o armazenamento e só então inicie o instalador.
 
-| | Cartão microSD | SSD NVMe |
+| Item | Cartão microSD | SSD NVMe |
 |---|---|---|
 | Especificação | 64 GB UHS-1 ou maior, recomendado | Uma unidade NVMe PCIe em um slot M.2 Key-M |
 | Onde fica | Slot na **parte inferior do módulo** | Slot M.2 Key-M 2280 (PCIe 3.0 x4) ou slot 2230 (PCIe 3.0 x2) |

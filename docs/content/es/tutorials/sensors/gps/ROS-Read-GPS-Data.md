@@ -7,7 +7,7 @@ description: "Lectura de datos del módulo GPS/BeiDou en ROS2: lanza el driver p
 
 **Esta función consiste en leer los datos del módulo GPS a través del terminal y analizar los datos GPS para obtener los datos de latitud, longitud y altitud.**
 
-#### 1、Lectura de datos GPS a través del terminal
+## 1、Lectura de datos GPS a través del terminal
 
 Introduzca en la terminal,
 
@@ -54,7 +54,7 @@ La terminal imprimirá los siguientes datos,
 
 Entre ellos, latitude, longitude y altitude representan respectivamente la latitud, la longitud y la altitud.
 
-#### 2、Lectura de la latitud, longitud y altitud de los datos GPS
+## 2、Lectura de la latitud, longitud y altitud de los datos GPS
 
 Ejecute en la terminal,
 

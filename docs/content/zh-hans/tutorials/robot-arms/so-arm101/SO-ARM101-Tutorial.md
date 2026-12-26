@@ -813,19 +813,19 @@ lerobot-rollout \
 
 以 AutoDL算力云 为例，www.autodl.com，注册登录充值余额
 
-#### **1.点击“算力市场”，选择需要的显卡，尽量选多核心**
+### **1.点击“算力市场”，选择需要的显卡，尽量选多核心**
 
 ![1.点击“算力市场”，选择需要的显卡，尽量选多核心 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/8.png)
 
-#### **2.选择“按量计费”，基础镜像选择“Miniconda/conda3/3.8(ubuntu20.04)/11.8”，点击“立即创建”**
+### **2.选择“按量计费”，基础镜像选择“Miniconda/conda3/3.8(ubuntu20.04)/11.8”，点击“立即创建”**
 
 ![2.选择“按量计费”，基础镜像选择“Miniconda/conda3/3.8ubuntu20.04/11.8”，点击“立即创建” – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/9.png)
 
-#### **3.点击“JupyterLab”进入控制界面，打开终端**
+### **3.点击“JupyterLab”进入控制界面，打开终端**
 
 ![3.点击“JupyterLab”进入控制界面，打开终端 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/10.png)
 
-#### **4.初始化conda环境**
+### **4.初始化conda环境**
 
 ```Plain Text
 conda env list
@@ -841,7 +841,7 @@ conda init
 
 ![4.初始化conda环境 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/11.png)
 
-#### **5.关闭此终端，打开新的终端**
+### **5.关闭此终端，打开新的终端**
 
 参考https://www.autodl.com/docs/network_turbo/
 
@@ -851,7 +851,7 @@ source /etc/network_turbo
 
 ![5.关闭此终端，打开新的终端 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/12.png)
 
-#### **6.创建lerobot环境**
+### **6.创建lerobot环境**
 
 ```PowerShell
 conda create -y -n lerobot python=3.10
@@ -873,13 +873,13 @@ git clone https://github.com/Juxi-Technology/lerobot.git
 conda install ffmpeg -c conda-forge
 ```
 
-#### **7.进入src目录下的lerobot，安装带有 feetech 电机依赖的 LeRobot：**
+### **7.进入src目录下的lerobot，安装带有 feetech 电机依赖的 LeRobot：**
 
 ```PowerShell
 cd ~/lerobot && pip install -e ".[feetech]"
 ```
 
-#### **8.数据集导入到云服务器里**
+### **8.数据集导入到云服务器里**
 
 分为两种情况，一种是**数据采集 时已上传数据集到huggingface数据库里，一种是**
 
@@ -943,11 +943,11 @@ filezilla
 
 ![8.数据集导入到云服务器里 – 11](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/23.png)
 
-#### 9.数据集训练
+### 9.数据集训练
 
 参考本教程的 [E.数据集训练及评估](https://juxitech.feishu.cn/wiki/Wztzw95Cui2F9LkbMk8cnAoanCc#share-Rpd1dD4H6ovlDexOxJVcBMSxnFb)，在云服务器中运行训练命令
 
-#### 10.模型文件导出
+### 10.模型文件导出
 
 训练完成后，将对应train目录下的训练模型导出
 

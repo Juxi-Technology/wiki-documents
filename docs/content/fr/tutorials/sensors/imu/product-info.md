@@ -14,9 +14,8 @@ Capteur d'attitude IMU haute précision intégrant un **processeur 32 bits haute
 
 ## 1. Présentation des versions
 
-| Comparaison des performances |                                                     |                                                              |                                                              |
+| Comparaison des performances | 6 axes | 9 axes | 10 axes |
 | ---------------------------- | --------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-|                              | 6 axes                                              | 9 axes                                                       | 10 axes                                                      |
 | Processeur 32 bits haute performance | √                                            | √                                                            | √                                                            |
 | Gyroscope 3 axes             | √                                                    | √                                                            | √                                                            |
 | Accéléromètre 3 axes         | √                                                    | √                                                            | √                                                            |
@@ -42,9 +41,8 @@ Capteur d'attitude IMU haute précision intégrant un **processeur 32 bits haute
 
 ## 2. Paramètres du produit
 
-| Paramètres du produit |                                                              |
+| Paramètres du produit | Remarques |
 | --------------------- | ------------------------------------------------------------ |
-|                       | Remarques                                                    |
 | Débit en bauds série  | 115200bps                                                    |
 | Fréquence de sortie série | 25Hz par défaut, réglable de 10Hz à 100Hz                 |
 | Fréquence d'horloge IIC | 100KHz                                                      |
@@ -74,7 +72,7 @@ Paramètres de performance des données IMU
 
 Paramètres de performance des données de navigation
 
-| Paramètre                           | Valeur typique |                 |
+| Paramètre | Valeur typique | Valeur |
 | ----------------------------------- | -------------- | --------------- |
 | Angle de tangage/roulis (placement horizontal) | Plage | X:±180°, Y:±90° |
 | Précision                           | 0.0055°        |                 |

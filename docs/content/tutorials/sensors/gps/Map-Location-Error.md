@@ -7,7 +7,6 @@ description: "Map location error explained: why GPS/BeiDou coordinates are offse
 
 # Map Location Error
 
-[toc]
 
 ## Preface
 
@@ -15,14 +14,17 @@ The coordinates used by Tencent and Amap differ from those of our host computer.
 
 ## Introduction to Common Coordinate Systems
 
-    WGS-84(GPS)
-    International standard. Generally, the coordinates obtained from international-standard GPS devices are all WGS-84, and it is the coordinate system used by international map providers.
-    
-    GCJ-02
-    Chinese standard, released by the State Bureau of Surveying and Mapping in 2002. Also known as the "Mars coordinates". In China, "GCJ-02" must be used at least once to encrypt geographic locations. For example, Google China, Amap, and Tencent all use this coordinate system.
-    
-    BD-09
-    Baidu standard, which performs a second encryption on top of "GCJ-02".
+**WGS-84(GPS)**
+
+International standard. Generally, the coordinates obtained from international-standard GPS devices are all WGS-84, and it is the coordinate system used by international map providers.
+
+**GCJ-02**
+
+Chinese standard, released by the State Bureau of Surveying and Mapping in 2002. Also known as the "Mars coordinates". In China, "GCJ-02" must be used at least once to encrypt geographic locations. For example, Google China, Amap, and Tencent all use this coordinate system.
+
+**BD-09**
+
+Baidu standard, which performs a second encryption on top of "GCJ-02".
 
 ![Image 1](../../../../public/images/tutorials/sensors/gps/Map-Location-Error/1.png)
 

@@ -5,7 +5,7 @@ description: "Preparazione dell'ambiente ROS per il modulo GPS: creare il worksp
 
 # ROS: preparazione
 
-#### 1、Compilazione del modulo GPS
+## 1、Compilazione del modulo GPS
 
 （1）Dopo aver creato lo spazio di lavoro, copiare il contenuto della cartella gps_src nella directory src dello spazio di lavoro, quindi compilare con colcon build; se non compaiono errori la compilazione è andata a buon fine;
 
@@ -28,7 +28,7 @@ source install/setup.bash
 - imu_gps_localization: funzione di fusione dei dati IMU e GPS
 - gps_goal: converte i dati di latitudine e longitudine in dati di navigazione di destinazione Nav2
 
-#### 2、Associazione della porta del GPS
+## 2、Associazione della porta del GPS
 
 Il modulo GPS si collega al computer o al controllore principale tramite la porta seriale, pertanto è necessario associare correttamente la porta del GPS per evitare che problemi legati al numero di porta impediscano al computer o al controllore principale di riconoscere il modulo GPS.
 

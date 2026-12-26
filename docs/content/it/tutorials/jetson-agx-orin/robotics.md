@@ -59,7 +59,7 @@ questo kit è un target di prima classe, non un ripiego.
 
 La decisione che conta davvero è quale **distribuzione ROS 2** adottare:
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| Elemento | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | Rilasciato | 2026-08-18 | 2026-09-21 |
 | Distribuzione ROS 2 | **Jazzy** — il rilascio standard di Ubuntu 24.04 | **Lyrical Luth** — NVIDIA compila da sé i pacchetti ROS 2 Noble e li pubblica sul proprio CDN buildfarm |

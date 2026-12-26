@@ -7,11 +7,11 @@ description: "ROS drawing GPS tracks tutorial: convert WGS-84 latitude and longi
 
 **This function draws real-time GPS data information and displays it in rviz2.**
 
-#### 1. Implementation Principle
+## 1. Implementation Principle
 
 It is impossible to visualize the GPS information directly; we need to convert the coordinate system, converting the GPS track from latitude and longitude WGS-84 coordinates to the real-world xyz coordinate system. With the real-world xyz coordinates, we can display the path through rviz2 and simulate the GPS track. The track is obtained by accumulating the position of each GPS coordinate relative to the first coordinate, and then adding them up to obtain the track.
 
-#### 2. Startup Steps
+## 2. Startup Steps
 
 In the terminal, enter,
 
@@ -25,7 +25,7 @@ In the interface displayed by rviz2, we can see that the green line is slowly ex
 
 ![Image 2](../../../../public/images/tutorials/sensors/gps/ROS-Draw-GPS-Track/2.png)
 
-#### 3. Analysis of the launch Code
+## 3. Analysis of the launch Code
 
 ```python
 from launch import LaunchDescription

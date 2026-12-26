@@ -14,7 +14,7 @@ Este tutorial foi atualizado até 15 de dezembro. Você pode optar por seguir a 
 
 ## A. Instruções do tutorial
 
-**O braço ativo preto da versão Pro usa um adaptador de energia 5V6A, enquanto o braço passivo branco usa um adaptador de energia 12V5A! **
+**O braço ativo preto da versão Pro usa um adaptador de energia 5V6A, enquanto o braço passivo branco usa um adaptador de energia 12V5A!**
 
 A instalação dos servos e a calibração dos ângulos devem ser concluídas antecipadamente; você pode consultar o [tutorial oficial de montagem](https://huggingface.co/docs/lerobot/so101), que não é abordado neste tutorial! 
 
@@ -822,19 +822,19 @@ Consulte o tutorial oficial [GR00T N1.5](https://huggingface.co/docs/lerobot/gro
 
 Tomando como exemplo a nuvem de poder computacional AutoDL, www.autodl.com: cadastre-se, faça login e recarregue o saldo
 
-#### **1. Clique em "Mercado de poder computacional", selecione a placa de vídeo desejada e tente escolher uma com mais núcleos.**
+### **1. Clique em "Mercado de poder computacional", selecione a placa de vídeo desejada e tente escolher uma com mais núcleos.**
 
 ![1. Clique em "Mercado de poder computacional", selecione a placa de vídeo desejada e tente escolher uma com mais núcleos. – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/8.png)
 
-#### **2. Selecione "Pagamento por uso", escolha "Miniconda/conda3/3.8(ubuntu20.04)/11.8" como imagem base e clique em "Criar agora".**
+### **2. Selecione "Pagamento por uso", escolha "Miniconda/conda3/3.8(ubuntu20.04)/11.8" como imagem base e clique em "Criar agora".**
 
 ![2. Selecione "Pagamento por uso", escolha "Miniconda/conda3/3.8ubuntu20.04/11.8" como imagem base e clique em "Criar agora". – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/9.png)
 
-#### **3. Clique em "JupyterLab" para entrar na interface de controle e abrir o terminal**
+### **3. Clique em "JupyterLab" para entrar na interface de controle e abrir o terminal**
 
 ![3. Clique em "JupyterLab" para entrar na interface de controle e abrir o terminal – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/10.png)
 
-#### **4. Inicialize o ambiente conda**
+### **4. Inicialize o ambiente conda**
 
 ```Plain Text
 conda env list
@@ -850,7 +850,7 @@ conda init
 
 ![4. Inicialize o ambiente conda – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/11.png)
 
-#### **5. Feche este terminal e abra um novo terminal**
+### **5. Feche este terminal e abra um novo terminal**
 
 Referência: https://www.autodl.com/docs/network_turbo/
 
@@ -860,7 +860,7 @@ source /etc/network_turbo
 
 ![5. Feche este terminal e abra um novo terminal – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/12.png)
 
-#### **6. Crie o ambiente lerobot**
+### **6. Crie o ambiente lerobot**
 
 ```PowerShell
 conda create -y -n lerobot python=3.10
@@ -882,13 +882,13 @@ Observação: os comandos da versão mais recente podem variar!
 conda install ffmpeg -c conda-forge
 ```
 
-#### **7. Entre no diretório lerobot em src e instale o LeRobot com as dependências de motores feetech:**
+### **7. Entre no diretório lerobot em src e instale o LeRobot com as dependências de motores feetech:**
 
 ```PowerShell
 cd ~/lerobot && pip install -e ".[feetech]"
 ```
 
-#### **8. Importe o dataset para o servidor na nuvem**
+### **8. Importe o dataset para o servidor na nuvem**
 
 Há dois cenários: um é quando o dataset foi enviado ao banco de dados do Hugging Face durante a coleta de dados, e o outro é quando o dataset está apenas armazenado localmente no seu computador.
 
@@ -952,11 +952,11 @@ Arraste a pasta do dataset para o lado direito para transferir e aguarde a trans
 
 ![8. Importe o dataset para o servidor na nuvem – 11](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/23.png)
 
-#### 9. Treinamento do dataset
+### 9. Treinamento do dataset
 
 Consulte [E. Treinamento e avaliação do dataset](https://juxitech.feishu.cn/docx/PsgFdioh2olGRmxgAqCcQM9znCc#doxcnHPqbNP74wfV6gZqtbPVytb) neste tutorial e execute o comando de treinamento no servidor na nuvem
 
-#### 10. Exportação do arquivo do modelo
+### 10. Exportação do arquivo do modelo
 
 Após a conclusão do treinamento, exporte o modelo treinado correspondente na pasta train 
 

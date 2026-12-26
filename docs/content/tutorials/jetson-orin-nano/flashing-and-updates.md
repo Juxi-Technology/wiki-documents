@@ -41,7 +41,7 @@ the box** (no eMMC, no microSD card, no SSD), and JetPack 7.2 **removed SD-card 
 unified ISO on a USB stick replaces them, while the microSD card itself remains a valid install
 target.
 
-| | Jetson ISO (recommended) | NVIDIA SDK Manager | Linux_for_Tegra flash script |
+| Item | Jetson ISO (recommended) | NVIDIA SDK Manager | Linux_for_Tegra flash script |
 |---|---|---|---|
 | Short summary | Boot the kit from a USB installer created on any PC; pick the target storage on the kit | GUI tool on a host PC; flashes the BSP to your chosen storage over USB-C | Command-line flashing tools on a host PC; direct control of the target |
 | Ubuntu host PC | Not required | Required (x86_64) | Required (x86_64) |
@@ -145,7 +145,7 @@ the Jetson Linux Developer Guide.
 The installer only offers storage that is **already attached** when it boots. Decide first,
 install the storage, then start the installer.
 
-| | microSD card | NVMe SSD |
+| Item | microSD card | NVMe SSD |
 |---|---|---|
 | Specification | 64 GB UHS-1 or larger, recommended | A PCIe NVMe drive in an M.2 Key-M slot |
 | Where it goes | Slot on the **underside of the module** | M.2 Key-M 2280 slot (PCIe 3.0 x4) or 2230 slot (PCIe 3.0 x2) |

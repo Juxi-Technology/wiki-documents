@@ -37,7 +37,7 @@ review_owner: cheny
 
 NVIDIA는 Jetson Orin Nano Super 개발자 키트에 BSP(Jetson Linux)를 설치하거나 업데이트하는 세 가지 공식 방식을 지원합니다. 두 가지 하드웨어 사실이 이 모두를 규정합니다: **박스에 스토리지가 없고**(eMMC도, microSD 카드도, SSD도 없음), JetPack 7.2에서 **SD 카드 이미지가 제거**되었습니다 — USB 스틱에 담긴 통합 ISO가 이를 대체하며, microSD 카드 자체는 여전히 유효한 설치 대상입니다.
 
-| | Jetson ISO(권장) | NVIDIA SDK Manager | Linux_for_Tegra 플래시 스크립트 |
+| 항목 | Jetson ISO(권장) | NVIDIA SDK Manager | Linux_for_Tegra 플래시 스크립트 |
 |---|---|---|---|
 | 간단 요약 | 아무 PC에서나 만든 USB 설치 프로그램으로 키트를 부팅; 대상 스토리지는 키트에서 선택 | 호스트 PC의 GUI 도구; USB-C를 통해 선택한 스토리지에 BSP를 플래싱 | 호스트 PC의 명령줄 플래싱 도구; 대상에 대한 직접 제어 |
 | Ubuntu 호스트 PC | 불필요 | 필요(x86_64) | 필요(x86_64) |
@@ -93,7 +93,7 @@ SDK Manager는 호스트 PC 방식입니다: USB-C를 통해 BSP를 플래싱하
 
 설치 프로그램은 부팅 시점에 **이미 연결되어 있는** 스토리지만 제시합니다. 먼저 결정하고, 스토리지를 설치한 다음, 설치 프로그램을 시작하십시오.
 
-| | microSD 카드 | NVMe SSD |
+| 항목 | microSD 카드 | NVMe SSD |
 |---|---|---|
 | 사양 | 64 GB UHS-1 이상 권장 | M.2 Key-M 슬롯에 장착하는 PCIe NVMe 드라이브 |
 | 장착 위치 | **모듈 하단면**의 슬롯 | M.2 Key-M 2280 슬롯(PCIe 3.0 x4) 또는 2230 슬롯(PCIe 3.0 x2) |

@@ -28,7 +28,7 @@ review_owner: cheny
 A NVIDIA suporta três formas oficiais de instalar ou atualizar o BSP no
 kit de desenvolvimento. Escolha consoante a situação:
 
-| | 💾 Começar com o eMMC | 🛠️ SDK Manager | 📜 Script de gravação |
+| Item | 💾 Começar com o eMMC | 🛠️ SDK Manager | 📜 Script de gravação |
 |---|---|---|---|
 | Resumo | Arrancar com o eMMC pré-gravado e atualizar com o Jetson ISO | Ferramenta GUI num PC host; grava o BSP e pode instalar pacotes JetPack | Script `flash.sh` num PC host |
 | PC host Ubuntu | **Não é necessário** | Necessário | Necessário |

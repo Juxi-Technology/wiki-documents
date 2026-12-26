@@ -7,13 +7,13 @@ description: "Módulo de voz IA en ROS1: entorno Ubuntu 20.04 con ROS1 Noetic, d
 
 ## 1、Preparación del entorno
 
-#### Requisitos del sistema
+### Requisitos del sistema
 
 - **Sistema operativo**: Ubuntu 20.04 u 18.04
 
 - **Versión de ROS1**: Noetic (recomendado) o Melodic
 
-#### Instalar las bibliotecas de dependencias
+### Instalar las bibliotecas de dependencias
 
 ```Bash
 # 1. Actualizar las fuentes
@@ -42,7 +42,7 @@ sudo apt install python3-smbus2 -y
 
 El módulo de interacción por voz de IA admite los siguientes tres métodos de cableado:
 
-#### Mecanismo de detección automática
+### Mecanismo de detección automática
 
 Cuando se inicia el nodo de ROS1, detecta automáticamente el método de cableado en el siguiente orden:
 
@@ -58,19 +58,19 @@ Una vez detectado cualquiera de los métodos, la detección se detiene y se fija
 
 ## 3、Descripción del protocolo IIC
 
-#### Configuración del esclavo IIC
+### Configuración del esclavo IIC
 
-#### Definición de registros
+### Definición de registros
 
 ---
 
 ## 4、Descripción del protocolo de puerto serie (Type-C / UART)
 
-#### Formato de trama
+### Formato de trama
 
 Cada trama es fija de **5 bytes**:
 
-#### Velocidad en baudios
+### Velocidad en baudios
 
 Fija de **115200** bps.
 
@@ -78,20 +78,20 @@ Fija de **115200** bps.
 
 ## 5、Crear el espacio de trabajo y la estructura de directorios
 
-#### Crear el espacio de trabajo catkin
+### Crear el espacio de trabajo catkin
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Crear el paquete de ROS
+### Crear el paquete de ROS
 
 ```Bash
 catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 ```
 
-#### Estructura de directorios final
+### Estructura de directorios final
 
 Coloque los archivos proporcionados con este proyecto en las ubicaciones correspondientes:
 
@@ -115,7 +115,7 @@ Coloque los archivos proporcionados con este proyecto en las ubicaciones corresp
 
 ## 6、Contenido y ubicación de los archivos
 
-#### Archivo 1: `voice_node.py` (Nodo de control por voz)
+### Archivo 1: `voice_node.py` (Nodo de control por voz)
 
 **Ubicación**: `~/juxi_speech_ws/src/juxi_voice/scripts/voice_node.py`
 
@@ -148,7 +148,7 @@ def detect_connection():
 
 (Para ver el código completo, consulte el archivo `voice_node.py` proporcionado con el proyecto)
 
-#### Archivo 2: `rviz_control.py` (Nodo de control de RViz)
+### Archivo 2: `rviz_control.py` (Nodo de control de RViz)
 
 **Ubicación**: `~/juxi_speech_ws/src/juxi_voice/scripts/rviz_control.py`
 
@@ -156,7 +156,7 @@ Se suscribe al tema `/juxi_voice_cmd` para recibir el texto del comando y actual
 
 (Para ver el código completo, consulte el archivo `rviz_control.py` proporcionado con el proyecto)
 
-#### Archivo 3: `CMakeLists.txt` y `package.xml`
+### Archivo 3: `CMakeLists.txt` y `package.xml`
 
 Ya se proporcionan en este proyecto; simplemente reemplace los archivos predeterminados generados automáticamente por `catkin_create_pkg`.
 
@@ -164,14 +164,14 @@ Ya se proporcionan en este proyecto; simplemente reemplace los archivos predeter
 
 ## 7、Compilar y ejecutar
 
-#### Compilar
+### Compilar
 
 ```Bash
 cd ~/juxi_speech_ws
 catkin_make
 ```
 
-#### Variables de entorno
+### Variables de entorno
 
 ```Bash
 source ~/juxi_speech_ws/devel/setup.bash
@@ -179,7 +179,7 @@ source ~/juxi_speech_ws/devel/setup.bash
 echo "source ~/juxi_speech_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-#### Configuración de permisos
+### Configuración de permisos
 
 ```Bash
 # Permisos de I2C
@@ -194,7 +194,7 @@ sudo usermod -aG i2c $USER
 # Después de configurarlo, hay que volver a iniciar sesión para que surta efecto
 ```
 
-#### Ejecutar los nodos
+### Ejecutar los nodos
 
 **Método 1: Inicio con un solo clic (recomendado)**
 
@@ -282,11 +282,11 @@ rviz
 
 ## 9、Método de uso
 
-#### Activación
+### Activación
 
 Diga **"你好小犀"** al módulo → el módulo responde "我在"
 
-#### Enviar comandos
+### Enviar comandos
 
 - "小车前进" → el cubo avanza
 
@@ -298,7 +298,7 @@ Diga **"你好小犀"** al módulo → el módulo responde "我在"
 
 - "显示电量" → texto del nivel de batería
 
-#### Reproducción activada por el anfitrión
+### Reproducción activada por el anfitrión
 
 ```Bash
 # Reproducción pasiva (I2C → escribir 0xD1; puerto serie → enviar FE EF FF XX EE)

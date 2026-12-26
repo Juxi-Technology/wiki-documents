@@ -7,7 +7,7 @@ description: "Leitura de dados GPS no ROS2: arranque do nó de controlo NMEA, co
 
 **Esta função lê os dados do módulo GPS através do terminal e analisa os dados de GPS para obter os dados de latitude, longitude e altitude.**
 
-#### 1. Ler dados de GPS através do terminal
+## 1. Ler dados de GPS através do terminal
 
 No terminal, introduza,
 
@@ -54,7 +54,7 @@ O terminal imprimirá os seguintes dados,
 
 Entre eles, latitude, longitude e altitude representam, respetivamente, a latitude, a longitude e a altitude.
 
-#### 2. Ler a latitude, longitude e altitude dos dados de GPS
+## 2. Ler a latitude, longitude e altitude dos dados de GPS
 
 Execute no terminal,
 

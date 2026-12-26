@@ -7,13 +7,13 @@ description: "钜犀科技 AI 语音交互模块教程——从 ROS1 节点自�
 
 ## 1、环境准备
 
-#### 系统要求
+### 系统要求
 
 - **操作系统**：Ubuntu 20.04 或 18.04
 
 - **ROS1 版本**：Noetic (推荐) 或 Melodic
 
-#### 安装依赖库
+### 安装依赖库
 
 ```Bash
 # 1. 更新源
@@ -42,7 +42,7 @@ sudo apt install python3-smbus2 -y
 
 AI语音交互模块支持以下三种接线方式：
 
-#### 自动检测机制
+### 自动检测机制
 
 ROS1节点启动时会按以下顺序自动检测接线方式：
 
@@ -58,19 +58,19 @@ ROS1节点启动时会按以下顺序自动检测接线方式：
 
 ## 3、IIC 协议说明
 
-#### IIC 从机配置
+### IIC 从机配置
 
-#### 寄存器定义
+### 寄存器定义
 
 ---
 
 ## 4、串口协议说明 (Type-C / UART)
 
-#### 帧格式
+### 帧格式
 
 每帧固定为 **5字节**：
 
-#### 波特率
+### 波特率
 
 固定 **115200** bps。
 
@@ -78,20 +78,20 @@ ROS1节点启动时会按以下顺序自动检测接线方式：
 
 ## 5、创建工作空间与目录结构
 
-#### 创建 catkin 工作空间
+### 创建 catkin 工作空间
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### 创建 ROS 功能包
+### 创建 ROS 功能包
 
 ```Bash
 catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 ```
 
-#### 最终目录结构
+### 最终目录结构
 
 将本项目提供的文件放置到对应位置：
 
@@ -115,7 +115,7 @@ catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 
 ## 6、文件内容与放置
 
-#### 文件 1：`voice_node.py` (语音控制节点)
+### 文件 1：`voice_node.py` (语音控制节点)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/scripts/voice_node.py`
 
@@ -148,7 +148,7 @@ def detect_connection():
 
 （完整代码请查看项目提供的 `voice_node.py` 文件）
 
-#### 文件 2：`rviz_control.py` (RViz 控制节点)
+### 文件 2：`rviz_control.py` (RViz 控制节点)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/scripts/rviz_control.py`
 
@@ -156,7 +156,7 @@ def detect_connection():
 
 （完整代码请查看项目提供的 `rviz_control.py` 文件）
 
-#### 文件 3：`CMakeLists.txt` 和 `package.xml`
+### 文件 3：`CMakeLists.txt` 和 `package.xml`
 
 已在本项目中提供，直接替换 `catkin_create_pkg` 自动生成的默认文件即可。
 
@@ -164,14 +164,14 @@ def detect_connection():
 
 ## 7、编译与运行
 
-#### 编译
+### 编译
 
 ```Bash
 cd ~/juxi_speech_ws
 catkin_make
 ```
 
-#### 环境变量
+### 环境变量
 
 ```Bash
 source ~/juxi_speech_ws/devel/setup.bash
@@ -179,7 +179,7 @@ source ~/juxi_speech_ws/devel/setup.bash
 echo "source ~/juxi_speech_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-#### 权限设置
+### 权限设置
 
 ```Bash
 # I2C 权限
@@ -194,7 +194,7 @@ sudo usermod -aG i2c $USER
 # 设置后需要重新登录生效
 ```
 
-#### 运行节点
+### 运行节点
 
 **方式一：一键启动（推荐）**
 
@@ -282,11 +282,11 @@ rviz
 
 ## 9、使用方法
 
-#### 唤醒
+### 唤醒
 
 对着模块说 **"你好小犀"** → 模块回复 "我在"
 
-#### 发指令
+### 发指令
 
 - "小车前进" → 方块前进
 
@@ -298,7 +298,7 @@ rviz
 
 - "显示电量" → 电量文字
 
-#### 主机触发播报
+### 主机触发播报
 
 ```Bash
 # 被动播报 (I2C → 写 0xD1, 串口 → 发 FE EF FF XX EE)

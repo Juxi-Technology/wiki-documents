@@ -17,11 +17,11 @@ uartassist5.0.2.zip
 
 ## 3. Configurar el asistente serie
 
-#### Seleccionar el puerto serie correspondiente, velocidad 115200
+### Seleccionar el puerto serie correspondiente, velocidad 115200
 
 ![1. Descargar el asistente serie – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/PC-serial-communication/2.png)
 
-#### Abrir el archivo « 命令词播报词协议列表V1_中文模板 »
+### Abrir el archivo « 命令词播报词协议列表V1_中文模板 »
 
 > Seleccionar la plantilla de idioma correspondiente al firmware grabado
 >

@@ -17,11 +17,11 @@ uartassist5.0.2.zip
 
 ## 3. 시리얼 어시스턴트 설정
 
-#### 해당 시리얼 포트 번호 선택, 보율은 115200
+### 해당 시리얼 포트 번호 선택, 보율은 115200
 
 ![1. 시리얼 어시스턴트 다운로드 – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/PC-serial-communication/2.png)
 
-#### "命令词播报词协议列表V1_中文模板" 파일 열기
+### "命令词播报词协议列表V1_中文模板" 파일 열기
 
 > 구운 펌웨어에 해당하는 언어 템플릿 선택
 >

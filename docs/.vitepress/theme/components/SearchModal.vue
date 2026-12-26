@@ -14,6 +14,7 @@ const loadFailed = ref(false)
 
 let pagefind = null
 let pagefindLoad = null
+let lastFocused = null
 let searchTimer = null
 let searchTrackTimer = null
 let searchSeq = 0
@@ -100,6 +101,7 @@ watch(query, () => {
 })
 
 function openSearch() {
+  lastFocused = document.activeElement
   showModal.value = true
   clearTimeout(searchTrackTimer)
   trackedSearchQueries.clear()
@@ -121,6 +123,9 @@ function closeSearch() {
   loading.value = false
   loadFailed.value = false
   selectedIndex.value = 0
+  const target = lastFocused
+  lastFocused = null
+  if (target && typeof target.focus === 'function') setTimeout(() => target.focus(), 0)
 }
 
 function logSearch() {
@@ -154,6 +159,20 @@ function onKeyDown(e) {
     }
   } else if (e.key === 'Escape') {
     closeSearch()
+  } else if (e.key === 'Tab') {
+    const modal = e.currentTarget
+    const focusables = [...modal.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+      .filter((el) => el.getClientRects().length > 0)
+    if (!focusables.length) return
+    const first = focusables[0]
+    const last = focusables[focusables.length - 1]
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault()
+      last.focus()
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault()
+      first.focus()
+    }
   }
 }
 
@@ -230,6 +249,11 @@ const SEARCH_ERROR = {
 }
 
 const placeholder = computed(() => PLACEHOLDERS[localeIndex.value] || 'Search docs...')
+const CLOSE_LABELS = {
+  'zh-hans': '关闭搜索', 'zh-hant': '關閉搜尋', ja: '検索を閉じる', ko: '검색 닫기', de: 'Suche schließen',
+  fr: 'Fermer la recherche', es: 'Cerrar búsqueda', it: 'Chiudi ricerca', 'pt-br': 'Fechar pesquisa', 'pt-pt': 'Fechar pesquisa',
+}
+const closeLabel = computed(() => CLOSE_LABELS[localeIndex.value] || 'Close search')
 const noResultsText = computed(() => NO_RESULTS[localeIndex.value] || 'No results found')
 const searchingText = computed(() => SEARCHING[localeIndex.value] || 'Searching…')
 const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is currently unavailable. Please reload the page.')
@@ -237,18 +261,18 @@ const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is c
 
 <template>
   <!-- 导航栏搜索按钮 -->
-  <div class="search-trigger" @click="openSearch" @mouseenter="preloadSearch" title="Search ( / or Ctrl/Cmd+K )">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+  <button type="button" class="search-trigger" @click="openSearch" @mouseenter="preloadSearch" title="Search ( / or Ctrl/Cmd+K )" :aria-label="placeholder">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
       <circle cx="11" cy="11" r="6" />
       <path d="M21 21l-4.35-4.35" />
     </svg>
-    <span class="search-hint">/</span>
-  </div>
+    <span class="search-hint" aria-hidden="true">/</span>
+  </button>
 
   <!-- 搜索弹窗遮罩 -->
   <Teleport to="body">
     <div v-if="showModal" class="search-overlay" @click.self="closeSearch">
-      <div class="search-modal" @keydown="onKeyDown">
+      <div class="search-modal" role="dialog" aria-modal="true" :aria-label="placeholder" @keydown="onKeyDown">
         <div class="search-input-wrapper">
           <svg class="search-input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="11" cy="11" r="6" />
@@ -259,10 +283,11 @@ const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is c
             v-model="query"
             type="text"
             :placeholder="placeholder"
+            :aria-label="placeholder"
             class="search-modal-input"
           />
-          <button class="search-close-btn" @click="closeSearch">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <button type="button" class="search-close-btn" :aria-label="closeLabel" @click="closeSearch">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="18" y1="6" x2="6" y2="18" />
               <line x1="6" y1="6" x2="18" y2="18" />
             </svg>
@@ -309,6 +334,13 @@ const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is c
   transition: all 0.2s;
   min-width: 120px;
   justify-content: space-between;
+  font: inherit;
+  text-align: left;
+}
+
+.search-trigger:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
 }
 
 /* <1280:导航空间紧张,压缩为纯图标按钮并隐藏 "/" 提示,
@@ -333,7 +365,7 @@ const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is c
   padding: 2px 6px;
   border: 1px solid var(--vp-c-gutter);
   border-radius: 4px;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
 }
 
 .search-overlay {
@@ -367,6 +399,10 @@ const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is c
   border-bottom: 1px solid var(--vp-c-gutter);
 }
 
+.search-input-wrapper:focus-within {
+  box-shadow: inset 0 -2px 0 var(--vp-c-brand-1);
+}
+
 .search-input-icon {
   color: var(--vp-c-text-3);
   flex-shrink: 0;
@@ -382,13 +418,13 @@ const errorText = computed(() => SEARCH_ERROR[localeIndex.value] || 'Search is c
 }
 
 .search-modal-input::placeholder {
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
 }
 
 .search-close-btn {
   border: none;
   background: none;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
   cursor: pointer;
   padding: 4px;
   border-radius: 4px;

@@ -12,7 +12,7 @@ description: "IMU-Attitüdensensor unter ROS1: Umgebung mit Ubuntu 20.04 konfigu
 
 **ROS1-Version: noetic**
 
-### ROS1-Umgebung konfigurieren
+## ROS1-Umgebung konfigurieren
 
 1. **ROS1-Installationsquelle einrichten**
 
@@ -49,7 +49,7 @@ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### Gerät mit der VM verbinden
+## Gerät mit der VM verbinden
 
 1. **Gerät prüfen**
 
@@ -93,7 +93,7 @@ ll /dev/imu-serial
 sudo usermod -aG dialout ash
 ```
 
-### Vorbereitetes Archiv importieren
+## Vorbereitetes Archiv importieren
 
 1. **Im gleichen Verzeichnis wie die Feishu-Dateien**: [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb)
 
@@ -111,7 +111,7 @@ pip install -e .
 python setup.py install
 ```
 
-### Python-Bibliotheken installieren
+## Python-Bibliotheken installieren
 
 ```PowerShell
 sudo pip3 install pyserial
@@ -125,7 +125,7 @@ sudo apt-get install ros-noetic-imu-filter-madgwick
 sudo apt-get install ros-noetic-rviz-imu-plugin
 ```
 
-### ROS1-Projekt bauen
+## ROS1-Projekt bauen
 
 1. **Im /home-Verzeichnis neues Terminal öffnen, ros1-Workspace erstellen**
 
@@ -156,7 +156,7 @@ source ~/imu_ros1/devel/setup.bash
 source ~/.bashrc
 ```
 
-### ROS1-Node starten
+## ROS1-Node starten
 
 1. **Terminal öffnen, roscore eingeben zum Starten des Nodes**
 
@@ -188,7 +188,7 @@ cd ~/imu_ros1
 rosrun IMU_ROS1 imu_driver.py
 ```
 
-### IMU-Daten ausgeben
+## IMU-Daten ausgeben
 
 1. **Neues Terminal öffnen, imu-Topic anzeigen**
 
@@ -206,7 +206,7 @@ rostopic echo /imu/data_raw
 rostopic echo /imu/mag
 ```
 
-### RViz-Visualisierung
+## RViz-Visualisierung
 
 1. **Befehl ausführen, um rviz zu starten**
 
@@ -214,7 +214,7 @@ rostopic echo /imu/mag
 roslaunch IMU_ROS1 imu_display.launch
 ```
 
-### Häufige Fragen
+## Häufige Fragen
 
 1. Falls der Node nicht startet, folgende Befehle versuchen
 

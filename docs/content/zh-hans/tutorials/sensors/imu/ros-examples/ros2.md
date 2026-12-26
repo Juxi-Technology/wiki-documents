@@ -12,7 +12,7 @@ description: "IMU 姿态传感器 ROS2 应用教程：基于 Ubuntu 22.04 与 RO
 
 **ROS2版本：humble**
 
-### ROS2环境配置
+## ROS2环境配置
 
 1. **更新下载源**
 
@@ -26,7 +26,7 @@ sudo apt update
 wget http://fishros.com/install -O fishros && . fishros
 ```
 
-### 设备连接至虚拟机
+## 设备连接至虚拟机
 
 1. **查看设备**
 
@@ -60,7 +60,7 @@ sudo service udev restart
 ll /dev/imu-serial
 ```
 
-### 导入准备好的压缩包
+## 导入准备好的压缩包
 
 1. **飞书同级目录下有**[IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)
 
@@ -79,14 +79,14 @@ pip install -e .
 python setup.py install
 ```
 
-### python相关库安装
+## python相关库安装
 
 ```PowerShell
 sudo pip3 install pyserial
 sudo pip3 install smbus2
 ```
 
-### 构建ROS2项目
+## 构建ROS2项目
 
 1. **返回到~/IMU_ROS2目录**
 
@@ -109,14 +109,14 @@ source ~/IMU_ROS2/install/setup.bash
 
 `ros2 pkg executables imu_ros2`
 
-### 开启ROS2节点
+## 开启ROS2节点
 
 ```PowerShell
 source install/setup.bash
 ros2 run imu_ros2 imu_publisher
 ```
 
-### IMU数据打印
+## IMU数据打印
 
 1. **打开新的终端，查看imu话题**
 
@@ -136,7 +136,7 @@ ros2 topic echo /imu/data
 ros2 topic echo /imu/mag
 ```
 
-### RViz2可视化
+## RViz2可视化
 
 1. **运行命令，打开rviz可视化界面**
 
@@ -144,7 +144,7 @@ ros2 topic echo /imu/mag
 ros2 launch imu_ros2 imu_visualization.launch.py
 ```
 
-### 常见问题
+## 常见问题
 
 1. 启动节点如出现打开失败，请尝试以下指令
 

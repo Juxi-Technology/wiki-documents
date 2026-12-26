@@ -12,7 +12,7 @@ description: "IMU 慣導模組 ROS2 應用教程：Ubuntu 22.04 環境配置、�
 
 **ROS2版本：humble**
 
-### ROS2環境配置
+## ROS2環境配置
 
 1. **更新下載源**
 
@@ -26,7 +26,7 @@ sudo apt update
 wget http://fishros.com/install -O fishros && . fishros
 ```
 
-### 設備連接至虛擬機
+## 設備連接至虛擬機
 
 1. **查看設備**
 
@@ -60,7 +60,7 @@ sudo service udev restart
 ll /dev/imu-serial
 ```
 
-### 導入準備好的壓縮包
+## 導入準備好的壓縮包
 
 1. **飛書同級目錄下有**[IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ElvZwpfqniF9EikmSVoc3xMgn5c)
 
@@ -79,14 +79,14 @@ pip install -e .
 python setup.py install
 ```
 
-### python相關庫安裝
+## python相關庫安裝
 
 ```PowerShell
 sudo pip3 install pyserial
 sudo pip3 install smbus2
 ```
 
-### 構建ROS2項目
+## 構建ROS2項目
 
 1. **返回到~/IMU_ROS2目錄**
 
@@ -109,14 +109,14 @@ source ~/IMU_ROS2/install/setup.bash
 
 `ROS2 pkg可執行文件imu_ros2`
 
-### 開啓ROS2節點
+## 開啓ROS2節點
 
 ```PowerShell
 source install/setup.bash
 ros2 run imu_ros2 imu_publisher
 ```
 
-### IMU數據打印
+## IMU數據打印
 
 1. **打開新的終端，查看imu話題**
 
@@ -136,7 +136,7 @@ ros2 topic echo /imu/data
 ros2 topic echo /imu/mag
 ```
 
-### RViz2可視化
+## RViz2可視化
 
 1. **運行命令，打開rviz可視化界面**
 
@@ -144,7 +144,7 @@ ros2 topic echo /imu/mag
 ros2 launch imu_ros2 imu_visualization.launch.py
 ```
 
-### 常見問題
+## 常見問題
 
 1. 啓動節點如出現打開失敗，請嘗試以下指令
 

@@ -14,33 +14,33 @@ description: "O módulo já vem gravado de fábrica com o firmware de reconhecim
 
 ## Entrar na [Plataforma de IA de voz Qiying Tairen](https://aiplatform.chipintelli.com/home/index.html)
 
-#### Cadastrar uma conta no site oficial da Qiying Tailun
+### Cadastrar uma conta no site oficial da Qiying Tailun
 
-#### Clique no menu superior "Plataforma de Funcionalidades" e selecione "Desenvolvimento aprofundado de firmware de produto e SDK"
+### Clique no menu superior "Plataforma de Funcionalidades" e selecione "Desenvolvimento aprofundado de firmware de produto e SDK"
 
 ![Clique no menu superior "Plataforma de Funcionalidades" e selecione "Desenvolvimento aprofundado de firmware de produto e SDK" – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/1.png)
 
 ---
 
-#### Clique em "Aplicação de modelo de grande porte de reconhecimento de voz offline"
+### Clique em "Aplicação de modelo de grande porte de reconhecimento de voz offline"
 
 ![Clique no menu superior "Plataforma de Funcionalidades" e selecione "Desenvolvimento aprofundado de firmware de produto e SDK" – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/2.png)
 
 ---
 
-#### Clique em "Desenvolvimento de firmware de reconhecimento de voz e SDK"
+### Clique em "Desenvolvimento de firmware de reconhecimento de voz e SDK"
 
 ![Clique em "Desenvolvimento de firmware de reconhecimento de voz e SDK" – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/3.png)
 
 ---
 
-#### Novo projeto
+### Novo projeto
 
 ![Clique em "Desenvolvimento de firmware de reconhecimento de voz e SDK" – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/4.png)
 
 ---
 
-#### Preenchimento das informações do produto
+### Preenchimento das informações do produto
 
 1. **Nome do produto:** siga suas próprias regras de nomenclatura
 
@@ -60,7 +60,7 @@ description: "O módulo já vem gravado de fábrica com o firmware de reconhecim
 
 ---
 
-#### Seleção das informações do firmware
+### Seleção das informações do firmware
 
 > Aqui você pode escolher chinês ou inglês
 > 
@@ -82,13 +82,13 @@ description: "O módulo já vem gravado de fábrica com o firmware de reconhecim
 
 ---
 
-#### Configuração do firmware
+### Configuração do firmware
 
 ![Configuração do firmware – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/7.png)
 
 ---
 
-#### Baixar o firmware de palavras de ativação
+### Baixar o firmware de palavras de ativação
 
 1. Enviar - Selecione a tabela de palavras de ativação do idioma correspondente
 
@@ -110,7 +110,7 @@ description: "O módulo já vem gravado de fábrica com o firmware de reconhecim
 
 ## Gravação do firmware do módulo de voz
 
-#### Baixar o pacote compactado do software de gravação do módulo de voz
+### Baixar o pacote compactado do software de gravação do módulo de voz
 
 语音模块固件烧录软件.7z
 
@@ -138,9 +138,9 @@ description: "O módulo já vem gravado de fábrica com o firmware de reconhecim
 
 ![Baixar o pacote compactado do software de gravação do módulo de voz – 5](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/14.png)
 
-#### Após a conclusão, você pode ir para os outros tutoriais correspondentes à esquerda
+### Após a conclusão, você pode ir para os outros tutoriais correspondentes à esquerda
 
-#### Aqui estão os materiais de firmware preparados, que podem ser gravados diretamente
+### Aqui estão os materiais de firmware preparados, que podem ser gravados diretamente
 
 CI1302_中文_单麦_V00681_UART0_115200_2M.bin
 

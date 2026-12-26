@@ -17,11 +17,11 @@ uartassist5.0.2.zip
 
 ## 3、設置串口助手配置
 
-#### 選擇對應串口號，波特率選擇115200
+### 選擇對應串口號，波特率選擇115200
 
 ![1、下載串口助手 – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/PC-serial-communication/2.png)
 
-#### 打開“命令詞播報詞協議列表V1_中文模板”文件
+### 打開“命令詞播報詞協議列表V1_中文模板”文件
 
 > 選擇燒錄固件對應的語言模板
 > 

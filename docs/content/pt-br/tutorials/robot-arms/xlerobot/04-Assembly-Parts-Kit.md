@@ -29,7 +29,7 @@ Se você preferir pular a diversão de apertar parafusos, você também pode com
 
 ## 1. Configurar os servos
 
-||Quantidade|id do servo|Uso|
+| Item | Quantidade | id do servo | Uso |
 |---|---|---|---|
 |Servo Feetech STS3215-C018|3|7、8、9|Carrinho do chassi com rodas omnidirecionais|
 |Servo Feetech STS3215-C018|2|7、8|Kit do membro superior - torre de câmeras|

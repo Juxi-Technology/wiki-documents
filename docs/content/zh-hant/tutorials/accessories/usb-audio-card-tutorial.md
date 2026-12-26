@@ -345,7 +345,7 @@ CONFIG_SND_USB_CAIAQ=y
 sudo modprobe snd_usb_audio
 ```
 
-##### 步驟 2： 安裝基礎音頻工具（精簡版默認無）
+### 步驟 2： 安裝基礎音頻工具（精簡版默認無）
 
 精簡版系統通常沒有 `alsa-utils` 這類工具，需手動安裝：
 
@@ -356,7 +356,7 @@ sudo apt update && sudo apt install -y alsa-utils usbutils
 # 無網絡環境： 下載 alsa-utils 離線包，用 dpkg -i 安裝
 ```
 
-##### 步驟 3： 驗證 USB 聲卡識別與功能
+### 步驟 3： 驗證 USB 聲卡識別與功能
 
 1.插入 USB 聲卡，執行命令確認設備識別：
 
@@ -377,7 +377,7 @@ aplay -l
 speaker-test -c 2 -D plughw:X,0
 ```
 
-##### 步驟 4： （可選）安裝音頻服務（桌面 / 後臺播放需求）
+### 步驟 4： （可選）安裝音頻服務（桌面 / 後臺播放需求）
 
 若需要在後臺播放音頻、或搭配桌面環境使用，精簡版需額外安裝音頻服務：
 
@@ -389,7 +389,7 @@ sudo apt install -y pulseaudio
 sudo apt install -y pipewire pipewire-alsa
 ```
 
-#### 精簡版系統的常見坑點及解決
+### 精簡版系統的常見坑點及解決
 
 **1.權限不足，普通用戶無法訪問聲卡**
 

@@ -5,7 +5,7 @@ description: "High-precision IMU attitude sensor tutorial: install the Python li
 
 # High-precision IMU Attitude Sensor Usage Tutorial
 
-### Download the Compressed Packet[IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/GNgWwGnYIiBd4Gk81yccEN6jnNf), unzip it, and then enter ~/IMU_Library
+## Download the Compressed Packet[IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/GNgWwGnYIiBd4Gk81yccEN6jnNf), unzip it, and then enter ~/IMU_Library
 
 1. **Install the required Python libraries for the code **
 
@@ -54,7 +54,7 @@ ll /dev/imu-serial
 lrwxrwxrwx 1 root root 7 1月 22 10:00 /dev/imu-serial -> ttyUSB0
 ```
 
-### Serial Communication
+## Serial Communication
 
 1. **Enter the ~/IMU_Library/IMU_Library directory and run the IMU_Serial_Library.py file**
 
@@ -67,7 +67,7 @@ cd ~/imu_ros2/src/IMU_ROS2/IMU_Library/IMU_Library
 python3 IMU_Serial_Library.py
 ```
 
-### I2C Communication
+## I2C Communication
 
 1. **Enter the ~/IMU_Library/IMU_Library directory and run the IMU_I2C_Library.py file**
 
@@ -78,7 +78,7 @@ cd ~/IMU_Library/IMU_Library
 python3 IMU_I2C_Library.py
 ```
 
-### IMU Calibration
+## IMU Calibration
 
 1. **Enter the ~/IMU_Library/IMU_Library directory and run the imu_calibration_tool.py file**
 

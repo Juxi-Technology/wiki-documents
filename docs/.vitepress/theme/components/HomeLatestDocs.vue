@@ -174,7 +174,7 @@ const filtered = computed(() =>
   gap: 8px;
   margin: 10px 16px 16px;
   font-size: 12px;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
 }
 
 /* 分类做成高对比小胶囊按钮 */

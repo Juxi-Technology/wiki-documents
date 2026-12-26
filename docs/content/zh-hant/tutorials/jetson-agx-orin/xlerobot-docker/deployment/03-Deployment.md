@@ -21,7 +21,7 @@ description: "下載 Jetson AGX Orin 的 XLeRobot Docker 映像，設定 GPU 存
 docker pull chenyang310/xlerobot:jetson
 ```
 
-| | |
+| 項目 | 值 |
 |---|---|
 | 架構 | `arm64` |
 | 執行平台 | Jetson + JetPack 7.2 |

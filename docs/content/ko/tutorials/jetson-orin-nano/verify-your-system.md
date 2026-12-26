@@ -124,7 +124,7 @@ sudo /usr/sbin/nvpmodel -q
 
 모드를 전환하려면 조회에서 표시된 ID를 사용하십시오(`sudo /usr/sbin/nvpmodel -m <mode_id>`). Super와 non-Super를 구별하는 방법:
 
-| | Super 구성 | non-Super 구성 |
+| 항목 | Super 구성 | non-Super 구성 |
 |---|---|---|
 | 사용 가능한 모드 | 15W, 25W, **MAXN SUPER** | 7W, 15W만 |
 | 모드 ID(커뮤니티 관찰) | 0 = 15W, 1 = 25W, 2 = MAXN_SUPER; 기본값 25W | 0 = 15W, 1 = 7W |

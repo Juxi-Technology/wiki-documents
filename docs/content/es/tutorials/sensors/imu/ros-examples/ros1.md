@@ -12,7 +12,7 @@ description: "Módulo IMU en ROS1: configura el entorno Noetic en Ubuntu 20.04, 
 
 **Versión ROS1: noetic**
 
-### Configuración del entorno ROS1
+## Configuración del entorno ROS1
 
 1. **Configurar la fuente de instalación de ROS1**
 
@@ -49,7 +49,7 @@ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### Conectar el dispositivo a la máquina virtual
+## Conectar el dispositivo a la máquina virtual
 
 1. **Comprobar el dispositivo**
 
@@ -93,7 +93,7 @@ ll /dev/imu-serial
 sudo usermod -aG dialout ash
 ```
 
-### Importar el paquete comprimido preparado
+## Importar el paquete comprimido preparado
 
 1. **En el mismo directorio que Feishu**: [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb)
 
@@ -111,7 +111,7 @@ pip install -e .
 python setup.py install
 ```
 
-### Instalar bibliotecas Python
+## Instalar bibliotecas Python
 
 ```PowerShell
 sudo pip3 install pyserial
@@ -125,7 +125,7 @@ sudo apt-get install ros-noetic-imu-filter-madgwick
 sudo apt-get install ros-noetic-rviz-imu-plugin
 ```
 
-### Construir el proyecto ROS1
+## Construir el proyecto ROS1
 
 1. **Abrir un terminal nuevo en /home, crear el workspace ros1**
 
@@ -156,7 +156,7 @@ source ~/imu_ros1/devel/setup.bash
 source ~/.bashrc
 ```
 
-### Iniciar el nodo ROS1
+## Iniciar el nodo ROS1
 
 1. **Abrir un terminal, escribir roscore para iniciar el nodo**
 
@@ -188,7 +188,7 @@ cd ~/imu_ros1
 rosrun IMU_ROS1 imu_driver.py
 ```
 
-### Imprimir datos IMU
+## Imprimir datos IMU
 
 1. **Abrir un terminal nuevo, ver los topics imu**
 
@@ -206,7 +206,7 @@ rostopic echo /imu/data_raw
 rostopic echo /imu/mag
 ```
 
-### Visualización RViz
+## Visualización RViz
 
 1. **Ejecutar el comando para iniciar rviz**
 
@@ -214,7 +214,7 @@ rostopic echo /imu/mag
 roslaunch IMU_ROS1 imu_display.launch
 ```
 
-### Preguntas frecuentes
+## Preguntas frecuentes
 
 1. Si el nodo no arranca, probar estos comandos
 

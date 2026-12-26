@@ -7,11 +7,11 @@ description: "ROS2에서 GPS 궤적 그리기 — WGS-84 위경도 좌표를 xyz
 
 **이 기능은 실시간 GPS 데이터 정보를 그리고 rviz2에서 표시합니다.**
 
-#### 1、구현 원리
+## 1、구현 원리
 
 GPS 정보를 직접 시각화하는 것은 불가능합니다. 좌표계를 변환해야 하며, GPS 궤적을 위도 경도 WGS-84 좌표에서 실제 세계 xyz 좌표계로 변환합니다. 실제 세계의 xyz 좌표가 있으면 rviz2를 통해 경로를 표시하여 GPS의 궤적을 모사할 수 있습니다. 궤적이란 각 gps 좌표와 첫 번째 좌표의 상대 위치를 누적하고, 이를 더해가면 얻을 수 있는 것입니다.
 
-#### 2、시작 단계
+## 2、시작 단계
 
 터미널에 입력하고,
 
@@ -25,7 +25,7 @@ rviz2에 표시되는 화면에서는 녹색 선이 점점 천천히 연장되�
 
 ![그림 2](../../../../../public/images/tutorials/sensors/gps/ROS-Draw-GPS-Track/2.png)
 
-#### 3、launch 코드 분석
+## 3、launch 코드 분석
 
 ```python
 from launch import LaunchDescription

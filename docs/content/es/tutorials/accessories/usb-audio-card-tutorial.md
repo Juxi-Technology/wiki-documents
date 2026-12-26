@@ -324,7 +324,7 @@ CONFIG_SND_USB_CAIAQ=y
 sudo modprobe snd_usb_audio
 ```
 
-##### Paso 2: instalar las herramientas de audio básicas (ausentes por defecto en la versión ligera)
+### Paso 2: instalar las herramientas de audio básicas (ausentes por defecto en la versión ligera)
 
 Los sistemas ligeros normalmente no tienen `alsa-utils`; hay que instalarlos manualmente:
 
@@ -335,7 +335,7 @@ sudo apt update && sudo apt install -y alsa-utils usbutils
 # Sin red: descargar el paquete offline de alsa-utils e instalarlo con dpkg -i
 ```
 
-##### Paso 3: verificar el reconocimiento y funcionamiento de la tarjeta de sonido USB
+### Paso 3: verificar el reconocimiento y funcionamiento de la tarjeta de sonido USB
 
 1. Insertar la tarjeta de sonido USB y comprobar el reconocimiento:
 
@@ -356,7 +356,7 @@ Si en la salida aparece una entrada `card X` relacionada con `USB Audio`, el rec
 speaker-test -c 2 -D plughw:X,0
 ```
 
-##### Paso 4: (opcional) instalar un servicio de audio (para escritorio / reproducción en segundo plano)
+### Paso 4: (opcional) instalar un servicio de audio (para escritorio / reproducción en segundo plano)
 
 Para reproducir en segundo plano o con entorno de escritorio, en versiones ligeras hay que instalar un servicio de audio adicional:
 
@@ -368,7 +368,7 @@ sudo apt install -y pulseaudio
 sudo apt install -y pipewire pipewire-alsa
 ```
 
-#### Problemas comunes de los sistemas ligeros y soluciones
+### Problemas comunes de los sistemas ligeros y soluciones
 
 **1. Permisos insuficientes: el usuario normal no puede acceder a la tarjeta de sonido**
 

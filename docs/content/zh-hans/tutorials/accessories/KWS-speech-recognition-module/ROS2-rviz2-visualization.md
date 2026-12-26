@@ -10,13 +10,13 @@ description: "KWS 语音识别模块教程——在 Ubuntu 22.04 与 ROS2 Humble
 
 ## 1、环境准备
 
-#### 系统要求
+### 系统要求
 
 - **操作系统**：Ubuntu 22.04
 
 - **ROS2 版本**：Humble
 
-#### 安装依赖库
+### 安装依赖库
 
 打开终端，依次执行以下命令：
 
@@ -37,7 +37,7 @@ pip3 install pyserial
 
 ## 2、创建工作空间与目录结构
 
-#### 创建目录
+### 创建目录
 
 在终端执行：
 
@@ -47,14 +47,14 @@ mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### 创建 ROS2 功能包
+### 创建 ROS2 功能包
 
 ```PowerShell
 # 创建一个名为 juxi_voice 的 Python 功能包
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### 最终目录结构
+### 最终目录结构
 
 完成后，你的目录树应该如下（请严格按照此结构放置文件）：
 
@@ -81,7 +81,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 请进入 `~/juxi_speech_ws/src/juxi_voice/juxi_voice/` 目录，下载以下两个 Python 文件，并放到这个目录下。
 
-#### 文件 1：`voice_node.py` (语音控制节点)
+### 文件 1：`voice_node.py` (语音控制节点)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -196,7 +196,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### 文件 2：`rviz_control.py` (RViz 控制节点)
+### 文件 2：`rviz_control.py` (RViz 控制节点)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -283,7 +283,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### 文件 3：修改 `setup.py`
+### 文件 3：修改 `setup.py`
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -302,14 +302,14 @@ entry_points={
 
 ## 4、编译与运行
 
-#### 编译
+### 编译
 
 ```Python
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### 刷新环境变量
+### 刷新环境变量
 
 **每次打开新终端都必须执行这一步**，或者将其添加到 `~/.bashrc`：
 
@@ -320,7 +320,7 @@ source install/setup.bash
 source ~/juxi_speech_ws/install/setup.bash
 ```
 
-#### 运行节点（需要 3 个终端）
+### 运行节点（需要 3 个终端）
 
 终端 1：运行语音节点
 

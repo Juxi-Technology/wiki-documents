@@ -9,7 +9,7 @@ description: "I²C로 이 모듈을 MicroDuck의 몸통 IMU로 교체: 상태, �
 
 ## 상태
 
-| | |
+| 항목 | 값 |
 |---|---|
 | IMU 데이터 경로: 샘플링, 디코딩, 관측 슬롯 | **실제 하드웨어에서 검증 완료** |
 | MicroDuck 런타임(`robotd`) 연결 | **통합 단계에서 진행 예정** |
@@ -22,7 +22,7 @@ description: "I²C로 이 모듈을 MicroDuck의 몸통 IMU로 교체: 상태, �
 
 ## 배선
 
-| | |
+| 항목 | 값 |
 |---|---|
 | 모듈 | ICM-42670-P, I²C 슬레이브 **0x23** |
 | 핀 | GND / 3V3 / SDA / SCL |
@@ -46,7 +46,7 @@ cargo run -p duck-control --example imu_probe -- /dev/i2c-7 20
 cargo run -p duck-control --example imu_to_observation -- /dev/i2c-7 20
 ```
 
-| 기대값 | |
+| 기대값 | 값 |
 |---|---|
 | 샘플레이트 | 약 100 Hz, 읽기 실패 0회 |
 | 두 번째 명령 | `obs[0..3]`(자이로), `obs[3..6]`(중력), 관절 블록 **불일치 0** |

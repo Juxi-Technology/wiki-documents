@@ -7,7 +7,6 @@ description: "Corriger les erreurs de localisation du module GPS BeiDou sur les 
 
 # Erreur de localisation sur la carte
 
-[toc]
 
 ## Avant-propos
 
@@ -15,14 +14,17 @@ Les coordonnées utilisées par Tencent et Amap diffèrent de celles de l'ordina
 
 ## Présentation des systèmes de coordonnées courants
 
-    WGS-84(GPS)
-    Norme internationale. Les coordonnées obtenues à partir d'appareils GPS conformes à la norme internationale sont généralement en WGS-84, ainsi que le système de coordonnées utilisé par les fournisseurs de cartes internationaux.
-    
-    GCJ-02
-    Norme chinoise, système de coordonnées publié en 2002 par le bureau national de cartographie. Également appelé « coordonnées Mars ». En Chine, il faut au moins utiliser une première fois « GCJ-02 » pour chiffrer la position géographique. Par exemple, Google Chine, Amap et Tencent utilisent tous ce système de coordonnées.
-    
-    BD-09
-    Norme Baidu, un deuxième chiffrement effectué sur la base de « GCJ-02 ».
+**WGS-84(GPS)**
+
+Norme internationale. Les coordonnées obtenues à partir d'appareils GPS conformes à la norme internationale sont généralement en WGS-84, ainsi que le système de coordonnées utilisé par les fournisseurs de cartes internationaux.
+
+**GCJ-02**
+
+Norme chinoise, système de coordonnées publié en 2002 par le bureau national de cartographie. Également appelé « coordonnées Mars ». En Chine, il faut au moins utiliser une première fois « GCJ-02 » pour chiffrer la position géographique. Par exemple, Google Chine, Amap et Tencent utilisent tous ce système de coordonnées.
+
+**BD-09**
+
+Norme Baidu, un deuxième chiffrement effectué sur la base de « GCJ-02 ».
 
 ![Image 1](../../../../../public/images/tutorials/sensors/gps/Map-Location-Error/1.png)
 

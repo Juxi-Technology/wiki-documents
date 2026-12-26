@@ -5,13 +5,13 @@ description: "IMX219-Kamera am Raspberry Pi aktivieren und nutzen: Geräteknoten
 
 # IMX219 am Raspberry Pi
 
-##### 1、Verwenden Sie zunächst den Befehl "ls", um zu prüfen, ob ein vchiq-Geräteknoten vorhanden ist: geben Sie ls /dev ein
+## 1、Verwenden Sie zunächst den Befehl "ls", um zu prüfen, ob ein vchiq-Geräteknoten vorhanden ist: geben Sie ls /dev ein
 
 ![Abb. 1](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/1.png)
 
 Wenn nicht, liegt möglicherweise ein Problem mit dem Kernel oder der Gerätehardware vor; versuchen Sie, das System neu zu flashen oder die Hardware auszutauschen.
 
-##### 2、Führen Sie den Befehl "sudo raspi-config" aus, um die CSI-Kamera des Raspberry Pi zu aktivieren
+## 2、Führen Sie den Befehl "sudo raspi-config" aus, um die CSI-Kamera des Raspberry Pi zu aktivieren
 
 ![Abb. 2](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/2.png)
 
@@ -23,7 +23,7 @@ Wenn nicht, liegt möglicherweise ein Problem mit dem Kernel oder der Gerätehar
 
 Beenden Sie dann und geben Sie den Befehl sudo reboot ein, um den Raspberry Pi neu zu starten
 
-##### 3、Geben Sie "vcgencmd get_camera" ein, um zu prüfen, ob die aktuelle Kamera und deren Aktivierung verfügbar sind
+## 3、Geben Sie "vcgencmd get_camera" ein, um zu prüfen, ob die aktuelle Kamera und deren Aktivierung verfügbar sind
 
 ![Abb. 6](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/6.png)
 

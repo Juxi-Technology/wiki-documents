@@ -772,19 +772,19 @@ lerobot-rollout \
 
 ## F. 클라우드 서버 훈련 배포 및 모델 내보내기
 
-#### **1.「AI 시장」을 클릭해 필요한 GPU 선택, 가능한 한 멀티코어 선택**
+### **1.「AI 시장」을 클릭해 필요한 GPU 선택, 가능한 한 멀티코어 선택**
 ![1.「AI 시장」을 클릭해 필요한 GPU 선택, 가능한 한 멀티코어 선택 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/8.png)
 
 
-#### **2.「사용량제」선택, 기본 이미지「Miniconda/conda3/3.8(ubuntu20.04)/11.8」선택,「즉시 생성」클릭**
+### **2.「사용량제」선택, 기본 이미지「Miniconda/conda3/3.8(ubuntu20.04)/11.8」선택,「즉시 생성」클릭**
 ![2.「사용량제」선택, 기본 이미지「Miniconda/conda3/3.8ubuntu20.04/11.8」선택,「즉시 생성」클릭 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/9.png)
 
 
-#### **3.「JupyterLab」클릭해 제어 화면 진입, 터미널 열기**
+### **3.「JupyterLab」클릭해 제어 화면 진입, 터미널 열기**
 ![3.「JupyterLab」클릭해 제어 화면 진입, 터미널 열기 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/10.png)
 
 
-#### **4.conda 환경 초기화**
+### **4.conda 환경 초기화**
 
 ```Plain Text
 conda env list
@@ -800,7 +800,7 @@ conda init
 ![4.conda 환경 초기화 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/11.png)
 
 
-#### **5.이 터미널 닫고 새 터미널 열기**
+### **5.이 터미널 닫고 새 터미널 열기**
 
 https://www.autodl.com/docs/network_turbo/ 참조
 
@@ -812,7 +812,7 @@ source /etc/network_turbo
 
 
 
-#### **6.lerobot 환경 생성**
+### **6.lerobot 환경 생성**
 
 ```PowerShell
 conda create -y -n lerobot python=3.10
@@ -835,13 +835,13 @@ conda install ffmpeg -c conda-forge
 ![6.lerobot 환경 생성 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/13.png)
 
 
-#### **7.src 디렉터리의 lerobot에 들어가 feetech 모터 의존성 포함 LeRobot 설치:**
+### **7.src 디렉터리의 lerobot에 들어가 feetech 모터 의존성 포함 LeRobot 설치:**
 
 ```PowerShell
 cd ~/lerobot && pip install -e ".[feetech]"
 ```
 
-#### **8.데이터셋을 클라우드 서버로 가져오기**
+### **8.데이터셋을 클라우드 서버로 가져오기**
 
 두 가지 경우가 있습니다. 하나는 **데이터 수집 시 이미 huggingface 데이터베이스에 업로드한 경우**, 다른 하나는 아닌 경우입니다.
 
@@ -925,11 +925,11 @@ AutoDL AI 클라우드로 돌아가「로그인 명령」을 복사해 보기 �
 
 
 
-#### 9.데이터셋 훈련
+### 9.데이터셋 훈련
 
 본 튜토리얼 [E.데이터셋 훈련 및 평가]를 참조해 클라우드 서버에서 훈련 명령 실행
 
-#### 10.모델 파일 내보내기
+### 10.모델 파일 내보내기
 
 훈련 완료 후 해당 train 디렉터리의 훈련 모델을 내보냅니다
 ![10.모델 파일 내보내기 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/24.png)

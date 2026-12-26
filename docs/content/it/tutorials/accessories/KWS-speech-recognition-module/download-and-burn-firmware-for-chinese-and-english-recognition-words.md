@@ -13,33 +13,33 @@ description: "Il modulo viene di fabbrica con il firmware di riconoscimento voca
 
 ## Accedere alla [piattaforma IA vocale Chipintelli](https://aiplatform.chipintelli.com/home/index.html)
 
-#### Registrare un account sul sito ufficiale Chipintelli
+### Registrare un account sul sito ufficiale Chipintelli
 
-#### Cliccare su « 平台功能 » nel menu in alto, scegliere « 产品固件及SDK深度开发 »
+### Cliccare su « 平台功能 » nel menu in alto, scegliere « 产品固件及SDK深度开发 »
 
 ![Cliccare su « 平台功能 » nel menu in alto, scegliere « 产品固件及SDK深度开发 » – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/1.png)
 
 ---
 
-#### Cliccare su « 离线语音识别大模型应用 »
+### Cliccare su « 离线语音识别大模型应用 »
 
 ![Cliccare su « 平台功能 » nel menu in alto, scegliere « 产品固件及SDK深度开发 » – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/2.png)
 
 ---
 
-#### Cliccare su « 语音识别固件及SDK开发 »
+### Cliccare su « 语音识别固件及SDK开发 »
 
 ![Cliccare su « 语音识别固件及SDK开发 » – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/3.png)
 
 ---
 
-#### Creare un nuovo progetto
+### Creare un nuovo progetto
 
 ![Cliccare su « 语音识别固件及SDK开发 » – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/4.png)
 
 ---
 
-#### Compilare le informazioni del prodotto
+### Compilare le informazioni del prodotto
 
 1. **Nome prodotto:** secondo le proprie regole di denominazione
 
@@ -59,7 +59,7 @@ description: "Il modulo viene di fabbrica con il firmware di riconoscimento voca
 
 ---
 
-#### Scegliere le informazioni del firmware
+### Scegliere le informazioni del firmware
 
 > Qui si può scegliere cinese o inglese
 >
@@ -80,13 +80,13 @@ description: "Il modulo viene di fabbrica con il firmware di riconoscimento voca
 
 ---
 
-#### Configurazione del firmware
+### Configurazione del firmware
 
 ![Configurazione del firmware – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/7.png)
 
 ---
 
-#### Scaricare il firmware delle parole di attivazione
+### Scaricare il firmware delle parole di attivazione
 
 1. Caricare – scegliere la tabella delle parole di attivazione nella lingua corrispondente
 
@@ -108,7 +108,7 @@ description: "Il modulo viene di fabbrica con il firmware di riconoscimento voca
 
 ## Flashing del firmware del modulo vocale
 
-#### Scaricare l'archivio del software di flashing
+### Scaricare l'archivio del software di flashing
 
 Software di flashing firmware modulo vocale.7z
 
@@ -134,9 +134,9 @@ Software di flashing firmware modulo vocale.7z
 
 ![Scaricare l'archivio del software di flashing – 5](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/14.png)
 
-#### Dopo il flashing, passare agli altri tutorial a sinistra
+### Dopo il flashing, passare agli altri tutorial a sinistra
 
-#### Qui sono forniti file di firmware pronti da flashati direttamente
+### Qui sono forniti file di firmware pronti da flashati direttamente
 
 CI1302_中文_单麦_V00681_UART0_115200_2M.bin
 

@@ -48,7 +48,7 @@ JetPack 7.2 將 Orin 帶入了新一代平台(Ubuntu 24.04、內核 6.8、CUDA 1
 
 真正重要的決定，是你採用哪個 **ROS 2 發行版**：
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| 項目 | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | 發布日期 | 2026-08-18 | 2026-09-21 |
 | ROS 2 發行版 | **Jazzy**——Ubuntu 24.04 的標準發行版 | **Lyrical Luth**——NVIDIA 自行構建 ROS 2 Noble 套件，並由其 buildfarm CDN 分發 |

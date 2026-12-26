@@ -5,13 +5,13 @@ description: "IMX219 攝像頭樹莓派教程——啟用 CSI 攝像頭、以 vc
 
 # IMX219(樹莓派)教程
 
-##### 1、首先使用"ls"指令來查看是否存在vchiq裝置節點：輸入 ls /dev
+## 1、首先使用"ls"指令來查看是否存在vchiq裝置節點：輸入 ls /dev
 
 ![圖 1](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/1.png)
 
 如果沒有，則可能是核心或者裝置硬件存在問題，可嘗試重刷系統或更換硬件。
 
-##### 2、執行"sudo raspi-config"命令啟用樹莓派CSI攝像頭
+## 2、執行"sudo raspi-config"命令啟用樹莓派CSI攝像頭
 
 ![圖 2](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/2.png)
 
@@ -23,7 +23,7 @@ description: "IMX219 攝像頭樹莓派教程——啟用 CSI 攝像頭、以 vc
 
 然後退出，輸入命令sudo reboot重啟下樹莓派
 
-##### 3、輸入"vcgencmd get_camera"查看當前攝像頭跟啟用是否可用
+## 3、輸入"vcgencmd get_camera"查看當前攝像頭跟啟用是否可用
 
 ![圖 6](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/6.png)
 

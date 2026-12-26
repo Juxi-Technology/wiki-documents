@@ -12,7 +12,7 @@ description: "IMU 慣導模組 ROS1 應用教程：Ubuntu 20.04 環境配置、�
 
 **ROS1**版本：noetic**
 
-### ROS1環境配置
+## ROS1環境配置
 
 1. **設置ROS1**
 
@@ -50,7 +50,7 @@ echo "source /opt/ros/noetic/setup.bash">> ~/.bashrc
 source ~/.bashrc
 ```
 
-### 設備連接至虛擬機
+## 設備連接至虛擬機
 
 1. **查看設備**
 
@@ -94,7 +94,7 @@ ll /dev/imu-serial
 sudo usermod -aG dialout ash
 ```
 
-### 導入準備好的壓縮包
+## 導入準備好的壓縮包
 
 1. **飛書同級目錄下有**[IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/GNgWwGnYIiBd4Gk81yccEN6jnNf)
 
@@ -114,7 +114,7 @@ pip install -e .
 python setup.py install
 ```
 
-### python相關庫安裝
+## python相關庫安裝
 
 ```PowerShell
 sudo pip3 install pyserial
@@ -128,7 +128,7 @@ sudo apt-get install ros-noetic-imu-filter-madgwick
 sudo apt-get install ros-noetic-rviz-imu-plugin
 ```
 
-### 構建ROS1項目
+## 構建ROS1項目
 
 1. **在/home目錄下新開終端，新建ros1工作空間**
 
@@ -161,7 +161,7 @@ source ~/imu_ros1/devel/setup.bash
 source ~/.bashrc
 ```
 
-### 開啓ROS1節點
+## 開啓ROS1節點
 
 1. **打開終端，輸入roscore啓動節點**
 
@@ -196,7 +196,7 @@ cd ~/imu_ros1
 rosrun IMU_ROS1 imu_driver.py
 ```
 
-### IMU數據打印
+## IMU數據打印
 
 1. **打開新的終端，查看imu話題**
 
@@ -215,7 +215,7 @@ rostopic echo /imu/data_raw
 rostopic echo /imu/mag
 ```
 
-### RViz可視化
+## RViz可視化
 
 1. **運行命令啓動rviz**()**
 
@@ -223,7 +223,7 @@ rostopic echo /imu/mag
 roslaunch IMU_ROS1 imu_display.launch
 ```
 
-### 常見問題
+## 常見問題
 
 1. 啓動節點如出現打開失敗，請嘗試以下指令
 

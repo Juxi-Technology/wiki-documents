@@ -7,13 +7,13 @@ description: "AI 語音互動模組教程(ROS2 環境)——在 Ubuntu 22.04 與
 
 ## 1、環境準備
 
-#### 系統要求
+### 系統要求
 
 - **作業系統**：Ubuntu 22.04
 
 - **ROS2 版本**：Humble
 
-#### 安裝相依性函式庫
+### 安裝相依性函式庫
 
 ```Bash
 # 1. 更新源
@@ -37,7 +37,7 @@ sudo apt install python3-smbus2 i2c-tools -y
 
 AI語音互動模組支援以下三種接線方式：
 
-#### 自動偵測機制
+### 自動偵測機制
 
 ROS2節點啟動時會按以下順序自動偵測接線方式：
 
@@ -53,19 +53,19 @@ ROS2節點啟動時會按以下順序自動偵測接線方式：
 
 ## 3、IIC 協定說明
 
-#### IIC 從機配置
+### IIC 從機配置
 
-#### 暫存器定義
+### 暫存器定義
 
 ---
 
 ## 4、串列埠協定說明 (Type-C / UART)
 
-#### 訊框格式
+### 訊框格式
 
 每個訊框固定為 **5位元組**：
 
-#### 鮑率
+### 鮑率
 
 固定 **115200** bps。
 
@@ -73,20 +73,20 @@ ROS2節點啟動時會按以下順序自動偵測接線方式：
 
 ## 5、建立工作空間與目錄結構
 
-#### 建立目錄
+### 建立目錄
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### 建立 ROS2 功能包
+### 建立 ROS2 功能包
 
 ```Bash
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### 最終目錄結構
+### 最終目錄結構
 
 ```Bash
 ~/juxi_speech_ws/
@@ -110,7 +110,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 ## 6、檔案內容與放置
 
-#### 檔案 1：`voice_node.py` (語音控制節點)
+### 檔案 1：`voice_node.py` (語音控制節點)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -143,7 +143,7 @@ def detect_connection(logger):
 
 （完整程式碼請查看專案提供的 `voice_node.py` 檔案）
 
-#### 檔案 2：`rviz_control.py` (RViz 控制節點)
+### 檔案 2：`rviz_control.py` (RViz 控制節點)
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -151,7 +151,7 @@ def detect_connection(logger):
 
 （完整程式碼請查看專案提供的 `rviz_control.py` 檔案）
 
-#### 檔案 3：修改 `setup.py`
+### 檔案 3：修改 `setup.py`
 
 **位置**：`~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -168,14 +168,14 @@ entry_points={
 
 ## 7、編譯與執行
 
-#### 編譯
+### 編譯
 
 ```Bash
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### 環境變數
+### 環境變數
 
 ```Bash
 source ~/juxi_speech_ws/install/setup.bash
@@ -183,7 +183,7 @@ source ~/juxi_speech_ws/install/setup.bash
 echo "source ~/juxi_speech_ws/install/setup.bash" >> ~/.bashrc
 ```
 
-#### 權限設定
+### 權限設定
 
 ```Bash
 # I2C 權限
@@ -197,7 +197,7 @@ sudo usermod -aG dialout $USER
 sudo usermod -aG i2c $USER
 ```
 
-#### 執行節點（3 個終端）
+### 執行節點（3 個終端）
 
 **終端 1**：語音節點
 
@@ -260,11 +260,11 @@ rviz2
 
 ## 9、使用方法
 
-#### 喚醒
+### 喚醒
 
 對著模組說 **"你好小犀"** → 模組回覆 "我在"
 
-#### 發指令
+### 發指令
 
 - "小車前進" → 方塊前進
 
@@ -276,7 +276,7 @@ rviz2
 
 - "顯示電量" → 電量文字
 
-#### 主機觸發播報
+### 主機觸發播報
 
 ```Bash
 # 被動播報

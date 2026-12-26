@@ -14,9 +14,8 @@ Hochpräziser IMU-Attitüdensensor mit integriertem **72-MHz-Hochleistungs-32-Bi
 
 ## 1. Versionsübersicht
 
-| Leistungsvergleich                |                                                      |                                                              |                                                              |
+| Leistungsvergleich | 6-Achsen | 9-Achsen | 10-Achsen |
 | --------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-|                                   | 6-Achsen                                             | 9-Achsen                                                     | 10-Achsen                                                    |
 | Hochleistungs-32-Bit-Prozessor    | √                                                    | √                                                            | √                                                            |
 | 3-Achsen-Gyroskop                 | √                                                    | √                                                            | √                                                            |
 | 3-Achsen-Akzelerometer            | √                                                    | √                                                            | √                                                            |
@@ -42,9 +41,8 @@ Hochpräziser IMU-Attitüdensensor mit integriertem **72-MHz-Hochleistungs-32-Bi
 
 ## 2. Produktparameter
 
-| Produktparameter    |                                                              |
+| Produktparameter | Hinweise |
 | ------------------- | ------------------------------------------------------------ |
-|                     | Hinweise                                                     |
 | Serielle Baudrate   | 115200bps                                                    |
 | Serielle Ausgabefrequenz | Standard 25 Hz, von 10 Hz bis 100 Hz einstellbar        |
 | IIC-Taktrate        | 100KHz                                                       |
@@ -74,7 +72,7 @@ Leistungsparameter der IMU-Daten
 
 Leistungsparameter der Navigationsdaten
 
-| Parameter                                | Typischer Wert |                 |
+| Parameter | Typischer Wert | Wert |
 | ---------------------------------------- | -------------- | --------------- |
 | Nick-/Rollwinkel (bei horizontaler Ausrichtung) | Messbereich | X:±180°, Y:±90° |
 | Genauigkeit                              | 0.0055°        |                 |

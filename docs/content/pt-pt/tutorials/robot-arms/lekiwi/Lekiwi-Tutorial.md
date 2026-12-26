@@ -636,7 +636,6 @@ Para problemas de hardware, contacte o serviço de apoio ao cliente. Para dúvid
 
 [canal Discord do LeRobot](https://discord.gg/8TnwDdjFGU)
 
-##   
   
 Instalar o Miniconda num Mac
 

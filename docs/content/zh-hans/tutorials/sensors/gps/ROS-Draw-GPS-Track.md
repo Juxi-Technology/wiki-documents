@@ -7,11 +7,11 @@ description: "ROS 绘制 GPS 轨迹教程：将经纬度坐标从 WGS-84 转换�
 
 **该功能绘制实时GPS数据信息，并且在rviz2中展示出来。**
 
-#### 1、实现原理
+## 1、实现原理
 
 GPS的信息直接可视化是不可能，我们需要转换下坐标系，将GPS轨迹，从经纬度WGS-84坐标转换到真实世界xyz坐标系下。有了在真实世界的xyz坐标，我们就可以通过rviz2去显示路径，模拟出是GPS的轨迹。轨迹就是累计每个gps坐标相对与第一个坐标的位置，然后累加即可得到轨迹。
 
-#### 2、启动步骤
+## 2、启动步骤
 
 终端输入，
 
@@ -25,7 +25,7 @@ ros2 launch nmea_navsat_driver gps_path_to_rviz.launch.py
 
 ![图 2](../../../../../public/images/tutorials/sensors/gps/ROS-Draw-GPS-Track/2.png)
 
-#### 3、launch代码解析
+## 3、launch代码解析
 
 ```python
 from launch import LaunchDescription

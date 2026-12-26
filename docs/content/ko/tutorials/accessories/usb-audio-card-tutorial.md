@@ -324,7 +324,7 @@ CONFIG_SND_USB_CAIAQ=y
 sudo modprobe snd_usb_audio
 ```
 
-##### 2단계: 기본 오디오 도구 설치(경량 버전에는 기본으로 없음)
+### 2단계: 기본 오디오 도구 설치(경량 버전에는 기본으로 없음)
 
 경량 시스템에는 보통 `alsa-utils` 같은 도구가 없어 수동 설치가 필요합니다:
 
@@ -335,7 +335,7 @@ sudo apt update && sudo apt install -y alsa-utils usbutils
 # 네트워크 없는 환경: alsa-utils 오프라인 패키지를 내려받아 dpkg -i로 설치
 ```
 
-##### 3단계: USB 사운드 카드 인식 및 기능 검증
+### 3단계: USB 사운드 카드 인식 및 기능 검증
 
 1.USB 사운드 카드를 꽂고 장치 인식 확인:
 
@@ -356,7 +356,7 @@ aplay -l
 speaker-test -c 2 -D plughw:X,0
 ```
 
-##### 4단계: (선택) 오디오 서비스 설치(데스크톱/백그라운드 재생 필요 시)
+### 4단계: (선택) 오디오 서비스 설치(데스크톱/백그라운드 재생 필요 시)
 
 백그라운드에서 오디오를 재생하거나 데스크톱 환경과 함께 사용하려면 경량 버전에는 오디오 서비스 추가 설치가 필요합니다:
 
@@ -368,7 +368,7 @@ sudo apt install -y pulseaudio
 sudo apt install -y pipewire pipewire-alsa
 ```
 
-#### 경량 시스템의 흔한 문제 및 해결
+### 경량 시스템의 흔한 문제 및 해결
 
 **1.권한 부족으로 일반 사용자가 사운드 카드에 접근 불가**
 

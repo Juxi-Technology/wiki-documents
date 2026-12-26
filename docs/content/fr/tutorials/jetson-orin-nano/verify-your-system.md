@@ -155,7 +155,7 @@ sudo /usr/sbin/nvpmodel -q
 Pour changer de mode, utilisez l'ID affiché par la requête (`sudo /usr/sbin/nvpmodel -m <mode_id>`).
 Comment distinguer Super de non-Super :
 
-| | Configuration Super | Configuration non-Super |
+| Élément | Configuration Super | Configuration non-Super |
 |---|---|---|
 | Modes disponibles | 15W, 25W, **MAXN SUPER** | 7W, 15W uniquement |
 | ID de mode (observés par la communauté) | 0 = 15W, 1 = 25W, 2 = MAXN_SUPER ; 25W par défaut | 0 = 15W, 1 = 7W |

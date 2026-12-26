@@ -14,9 +14,8 @@ Built-in high-precision IMU attitude sensor **72MHz high-performance 32-bit proc
 
 ## 1. Version Overview
 
-| Performance Comparison |                                                     |                                                              |                                                              |
+| Performance Comparison | 6-Axis | 9-Axis | 10-Axis |
 | ---------------------- | --------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-|                        | 6-Axis                                              | 9-Axis                                                       | 10-Axis                                                      |
 | High-performance 32-bit processor | √                                            | √                                                            | √                                                            |
 | 3-axis gyroscope       | √                                                    | √                                                            | √                                                            |
 | 3-axis accelerometer   | √                                                    | √                                                            | √                                                            |
@@ -42,9 +41,8 @@ Built-in high-precision IMU attitude sensor **72MHz high-performance 32-bit proc
 
 ## 2. Product Parameters
 
-| Product Parameters |                                                              |
+| Product Parameters | Notes |
 | ------------------ | ------------------------------------------------------------ |
-|                    | Notes                                                        |
 | Serial baud rate   | 115200bps                                                    |
 | Serial output frequency | Default 25Hz, adjustable from 10Hz to 100Hz              |
 | IIC clock rate     | 100KHz                                                       |
@@ -74,7 +72,7 @@ IMU Data Performance Parameters
 
 Navigation Data Performance Parameters
 
-| Parameter                          | Typical Value |             |
+| Parameter | Typical Value | Value |
 | ---------------------------------- | ------------- | ----------- |
 | Pitch/Roll angle (horizontal placement) | Range      | X:±180°, Y:±90° |
 | Accuracy                           | 0.0055°       |             |

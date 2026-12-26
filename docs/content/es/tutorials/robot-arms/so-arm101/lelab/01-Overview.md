@@ -30,7 +30,7 @@ LeRobot es la biblioteca — controladores de robots, formato de dataset, códig
 
 ## Requisitos
 
-| | |
+| Elemento | Valor |
 |---|---|
 | Robot | **Brazos SO-101 leader + follower** — la única configuración compatible |
 | Ordenador | Linux, macOS o Windows |

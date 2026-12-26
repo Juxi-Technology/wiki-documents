@@ -5,7 +5,7 @@ description: "Juxi 고정밀 IMU 자세 센서 사용 튜토리얼 — 라이브
 
 # 고정밀 IMU 자세 센서 사용 튜토리얼
 
-### 압축 패키지 [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb) 또는 [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)를 다운로드하고 압축 해제 후 ~/IMU_Library로 이동하세요
+## 압축 패키지 [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb) 또는 [IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)를 다운로드하고 압축 해제 후 ~/IMU_Library로 이동하세요
 
 1. **코드 실행에 필요한 python 라이브러리 설치**
 
@@ -54,7 +54,7 @@ ll /dev/imu-serial
 lrwxrwxrwx 1 root root 7 1月 22 10:00 /dev/imu-serial -> ttyUSB0
 ```
 
-### 시리얼 통신
+## 시리얼 통신
 
 1. **~/IMU_Library/IMU_Library 디렉토리로 들어가 IMU_Serial_Library.py 파일을 실행합니다**
 
@@ -67,7 +67,7 @@ cd ~/imu_ros2/src/IMU_ROS2/IMU_Library/IMU_Library
 python3 IMU_Serial_Library.py
 ```
 
-### I2C 통신
+## I2C 통신
 
 1. **~/IMU_Library/IMU_Library 디렉토리로 들어가 IMU_I2C_Library.py 파일을 실행합니다**
 
@@ -78,7 +78,7 @@ cd ~/IMU_Library/IMU_Library
 python3 IMU_I2C_Library.py
 ```
 
-### imu 보정
+## imu 보정
 
 1. **~/IMU_Library/IMU_Library 디렉토리로 들어가 imu_calibration_tool.py 파일을 실행합니다**
 

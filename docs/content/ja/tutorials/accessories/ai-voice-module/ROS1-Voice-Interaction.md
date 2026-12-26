@@ -7,13 +7,13 @@ description: "AI 音声対話モジュールの ROS1 連携チュートリアル
 
 ## 1、環境準備
 
-#### システム要件
+### システム要件
 
 - **オペレーティングシステム**：Ubuntu 20.04 または 18.04
 
 - **ROS1 バージョン**：Noetic (推奨) または Melodic
 
-#### 依存ライブラリのインストール
+### 依存ライブラリのインストール
 
 ```Bash
 # 1. ソースを更新
@@ -42,7 +42,7 @@ sudo apt install python3-smbus2 -y
 
 AI 音声対話モジュールは以下の 3 種類の配線方法に対応しています：
 
-#### 自動検出メカニズム
+### 自動検出メカニズム
 
 ROS1 ノードの起動時には、以下の順序で配線方法を自動検出します：
 
@@ -58,19 +58,19 @@ ROS1 ノードの起動時には、以下の順序で配線方法を自動検出
 
 ## 3、IIC プロトコルの説明
 
-#### IIC スレーブ設定
+### IIC スレーブ設定
 
-#### レジスタ定義
+### レジスタ定義
 
 ---
 
 ## 4、シリアルポートプロトコルの説明 (Type-C / UART)
 
-#### フレームフォーマット
+### フレームフォーマット
 
 各フレームは固定で **5 バイト**です：
 
-#### ボーレート
+### ボーレート
 
 固定 **115200** bps です。
 
@@ -78,20 +78,20 @@ ROS1 ノードの起動時には、以下の順序で配線方法を自動検出
 
 ## 5、ワークスペースとディレクトリ構造の作成
 
-#### catkin ワークスペースの作成
+### catkin ワークスペースの作成
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### ROS パッケージの作成
+### ROS パッケージの作成
 
 ```Bash
 catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 ```
 
-#### 最終的なディレクトリ構造
+### 最終的なディレクトリ構造
 
 本プロジェクトで提供されるファイルを対応する位置に配置します：
 
@@ -115,7 +115,7 @@ catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 
 ## 6、ファイルの内容と配置
 
-#### ファイル 1：`voice_node.py` (音声制御ノード)
+### ファイル 1：`voice_node.py` (音声制御ノード)
 
 **場所**：`~/juxi_speech_ws/src/juxi_voice/scripts/voice_node.py`
 
@@ -148,7 +148,7 @@ def detect_connection():
 
 （完全なコードはプロジェクトで提供される `voice_node.py` ファイルをご参照ください）
 
-#### ファイル 2：`rviz_control.py` (RViz 制御ノード)
+### ファイル 2：`rviz_control.py` (RViz 制御ノード)
 
 **場所**：`~/juxi_speech_ws/src/juxi_voice/scripts/rviz_control.py`
 
@@ -156,7 +156,7 @@ def detect_connection():
 
 （完全なコードはプロジェクトで提供される `rviz_control.py` ファイルをご参照ください）
 
-#### ファイル 3：`CMakeLists.txt` と `package.xml`
+### ファイル 3：`CMakeLists.txt` と `package.xml`
 
 本プロジェクトで提供済みです。`catkin_create_pkg` が自動生成したデフォルトファイルをそのまま置き換えるだけです。
 
@@ -164,14 +164,14 @@ def detect_connection():
 
 ## 7、ビルドと実行
 
-#### ビルド
+### ビルド
 
 ```Bash
 cd ~/juxi_speech_ws
 catkin_make
 ```
 
-#### 環境変数
+### 環境変数
 
 ```Bash
 source ~/juxi_speech_ws/devel/setup.bash
@@ -179,7 +179,7 @@ source ~/juxi_speech_ws/devel/setup.bash
 echo "source ~/juxi_speech_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-#### 権限設定
+### 権限設定
 
 ```Bash
 # I2C 権限
@@ -194,7 +194,7 @@ sudo usermod -aG i2c $USER
 # 設定後は再ログインで有効になる
 ```
 
-#### ノードの実行
+### ノードの実行
 
 **方法 1：ワンクリック起動（推奨）**
 
@@ -282,11 +282,11 @@ rviz
 
 ## 9、使用方法
 
-#### ウェイクアップ
+### ウェイクアップ
 
 モジュールに向かって **"你好小犀"** と言う → モジュールが "我在" と応答します
 
-#### コマンドの送信
+### コマンドの送信
 
 - "小车前进" → ブロックが前進
 
@@ -298,7 +298,7 @@ rviz
 
 - "显示电量" → バッテリー残量のテキスト
 
-#### ホストからの再生トリガー
+### ホストからの再生トリガー
 
 ```Bash
 # パッシブ再生 (I2C → 0xD1 に書き込み、シリアル → FE EF FF XX EE を送信)

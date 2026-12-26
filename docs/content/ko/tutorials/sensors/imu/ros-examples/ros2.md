@@ -12,7 +12,7 @@ description: "Ubuntu 22.04의 ROS2 humble 환경에서 IMU 자세 센서 사용 
 
 **ROS2 버전: humble**
 
-### ROS2 환경 설정
+## ROS2 환경 설정
 
 1. **다운로드 소스 업데이트**
 
@@ -26,7 +26,7 @@ sudo apt update
 wget http://fishros.com/install -O fishros && . fishros
 ```
 
-### 가상 머신에 디바이스 연결
+## 가상 머신에 디바이스 연결
 
 1. **디바이스 확인**
 
@@ -66,7 +66,7 @@ sudo service udev restart
 ll /dev/imu-serial
 ```
 
-### 준비된 압축 패키지 가져오기
+## 준비된 압축 패키지 가져오기
 
 1. **飞书 같은 레벨 디렉터리에 있음**[IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)
 
@@ -83,14 +83,14 @@ pip install -e .
 python setup.py install
 ```
 
-### python 관련 라이브러리 설치
+## python 관련 라이브러리 설치
 
 ```PowerShell
 sudo pip3 install pyserial
 sudo pip3 install smbus2
 ```
 
-### ROS2 프로젝트 빌드
+## ROS2 프로젝트 빌드
 
 1. **~/IMU_ROS2 디렉터리로 복귀**
 
@@ -111,14 +111,14 @@ source ~/IMU_ROS2/install/setup.bash
 컴파일 성공 후 다음 명령으로 imu_ros2 기능 패키지에 실행 파일이 있는지 확인합니다
 `ros2 pkg executables imu_ros2`
 
-### ROS2 노드 시작
+## ROS2 노드 시작
 
 ```PowerShell
 source install/setup.bash
 ros2 run imu_ros2 imu_publisher
 ```
 
-### IMU 데이터 출력
+## IMU 데이터 출력
 
 1. **새 터미널을 열고 imu 토픽 확인**
 
@@ -138,7 +138,7 @@ ros2 topic echo /imu/data
 ros2 topic echo /imu/mag
 ```
 
-### RViz2 시각화
+## RViz2 시각화
 
 1. **명령 실행으로 rviz 시각화 인터페이스 열기**
 
@@ -146,7 +146,7 @@ ros2 topic echo /imu/mag
 ros2 launch imu_ros2 imu_visualization.launch.py
 ```
 
-### 자주 묻는 질문
+## 자주 묻는 질문
 
 1. 노드 시작 시 실패하면 다음 명령을 시도하세요
 

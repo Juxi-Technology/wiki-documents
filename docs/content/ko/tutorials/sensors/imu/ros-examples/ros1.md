@@ -12,7 +12,7 @@ description: "Ubuntu 20.04의 ROS1 noetic 환경에서 IMU 자세 센서 사용 
 
 **ROS1 버전: noetic**
 
-### ROS1 환경 설정
+## ROS1 환경 설정
 
 1. **ROS1 설치 소스 설정**
 
@@ -49,7 +49,7 @@ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### 가상 머신에 디바이스 연결
+## 가상 머신에 디바이스 연결
 
 1. **디바이스 확인**
 
@@ -93,7 +93,7 @@ ll /dev/imu-serial
 sudo usermod -aG dialout ash
 ```
 
-### 준비된 압축 패키지 가져오기
+## 준비된 압축 패키지 가져오기
 
 1. **飞书 같은 레벨 디렉터리에 있음**[IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb)
 
@@ -111,7 +111,7 @@ pip install -e .
 python setup.py install
 ```
 
-### python 관련 라이브러리 설치
+## python 관련 라이브러리 설치
 
 ```PowerShell
 sudo pip3 install pyserial
@@ -125,7 +125,7 @@ sudo apt-get install ros-noetic-imu-filter-madgwick
 sudo apt-get install ros-noetic-rviz-imu-plugin
 ```
 
-### ROS1 프로젝트 빌드
+## ROS1 프로젝트 빌드
 
 1. **/home 디렉터리에서 새 터미널 열고 ros1 워크스페이스 생성**
 
@@ -156,7 +156,7 @@ source ~/imu_ros1/devel/setup.bash
 source ~/.bashrc
 ```
 
-### ROS1 노드 시작
+## ROS1 노드 시작
 
 1. **터미널을 열고 roscore 입력으로 노드 시작**
 
@@ -188,7 +188,7 @@ cd ~/imu_ros1
 rosrun IMU_ROS1 imu_driver.py
 ```
 
-### IMU 데이터 출력
+## IMU 데이터 출력
 
 1. **새 터미널을 열고 imu 토픽 확인**
 
@@ -206,7 +206,7 @@ rostopic echo /imu/data_raw
 rostopic echo /imu/mag
 ```
 
-### RViz 시각화
+## RViz 시각화
 
 1. **명령 실행으로 rviz 시작**
 
@@ -214,7 +214,7 @@ rostopic echo /imu/mag
 roslaunch IMU_ROS1 imu_display.launch
 ```
 
-### 자주 묻는 질문
+## 자주 묻는 질문
 
 1. 노드 시작 시 실패하면 다음 명령을 시도하세요
 

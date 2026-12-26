@@ -21,7 +21,7 @@ There is exactly one image:
 docker pull chenyang310/xlerobot:jetson
 ```
 
-| | |
+| Item | Value |
 |---|---|
 | Architecture | `arm64` |
 | Runs on | Jetson + JetPack 7.2 |

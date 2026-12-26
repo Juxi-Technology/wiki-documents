@@ -10,13 +10,13 @@ description: "ROS2 rviz2 visualization for the KWS speech recognition module: bu
 
 ## 1. Environment Preparation
 
-#### System Requirements
+### System Requirements
 
 - **Operating System**: Ubuntu 22.04
 
 - **ROS2 Version**: Humble
 
-#### Install the dependency library 
+### Install the dependency library 
 
 Open the terminal and execute the following commands in sequence: 
 
@@ -37,7 +37,7 @@ pip3 install pyserial
 
 ## 2. Create workspace and directory structure
 
-#### Create Directory
+### Create Directory
 
 Execute in the terminal:
 
@@ -47,14 +47,14 @@ mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Create a ROS2 Package
+### Create a ROS2 Package
 
 ```PowerShell
 # Create a Python package named juxi_voice
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### Final Directory Structure
+### Final Directory Structure
 
 After completion, your directory tree should be as follows (please place files strictly according to this structure): 
 
@@ -81,7 +81,7 @@ After completion, your directory tree should be as follows (please place files s
 
 Please enter the `~/juxi_speech_ws/src/juxi_voice/juxi_voice/` directory, download the following two Python files, and place them in this directory.
 
-#### File 1:`voice_node.py` (Voice Control Node)
+### File 1:`voice_node.py` (Voice Control Node)
 
 **Location**:`~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -196,7 +196,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### File 2:`rviz_control.py` (RViz control node)
+### File 2:`rviz_control.py` (RViz control node)
 
 **Location**:`~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -283,7 +283,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### File 3: Modify `setup.py`
+### File 3: Modify `setup.py`
 
 **Location**:`~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -302,14 +302,14 @@ entry_points={
 
 ## 4. Compile and Run
 
-#### Compile
+### Compile
 
 ```Python
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### Refresh environment variables
+### Refresh environment variables
 
 **This step must be executed every time a new terminal is opened **, or add it to `~/.bashrc`: 
 
@@ -320,7 +320,7 @@ source install/setup.bash
 source ~/juxi_speech_ws/install/setup.bash
 ```
 
-#### Run the node (requires 3 terminals)
+### Run the node (requires 3 terminals)
 
 Terminal 1: Run the voice node
 

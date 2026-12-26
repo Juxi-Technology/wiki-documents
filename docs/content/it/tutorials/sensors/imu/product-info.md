@@ -14,9 +14,8 @@ Sensore di assetto IMU ad alta precisione con **processore 32 bit ad alte presta
 
 ## 1. Panoramica delle versioni
 
-| Confronto delle prestazioni |                                                      |                                                              |                                                              |
+| Confronto delle prestazioni | 6 assi | 9 assi | 10 assi |
 | --------------------------- | ---------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-|                             | 6 assi                                               | 9 assi                                                       | 10 assi                                                      |
 | Processore 32 bit ad alte prestazioni | √                                         | √                                                            | √                                                            |
 | Giroscopio 3 assi           | √                                                    | √                                                            | √                                                            |
 | Accelerometro 3 assi        | √                                                    | √                                                            | √                                                            |
@@ -42,9 +41,8 @@ Sensore di assetto IMU ad alta precisione con **processore 32 bit ad alte presta
 
 ## 2. Parametri del prodotto
 
-| Parametri del prodotto |                                                              |
+| Parametri del prodotto | Note |
 | ---------------------- | ------------------------------------------------------------ |
-|                        | Note                                                         |
 | Baudrate seriale       | 115200bps                                                    |
 | Frequenza di uscita seriale | 25Hz di default, regolabile da 10Hz a 100Hz              |
 | Velocità clock IIC     | 100KHz                                                       |
@@ -74,7 +72,7 @@ Parametri prestazionali dei dati IMU
 
 Parametri prestazionali dei dati di navigazione
 
-| Parametro                        | Valore tipico |                 |
+| Parametro | Valore tipico | Valore |
 | -------------------------------- | ------------- | --------------- |
 | Angolo di beccheggio/rollio (posizionamento orizzontale) | Portata | X:±180°, Y:±90° |
 | Precisione                       | 0.0055°       |                 |

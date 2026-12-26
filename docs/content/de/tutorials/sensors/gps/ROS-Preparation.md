@@ -5,7 +5,7 @@ description: "ROS-Vorbereitung für das GPS-Modul: Arbeitsbereich kompilieren un
 
 # ROS: Vorbereitung
 
-#### 1. Hinweise zur Kompilierung des GPS-Moduls
+## 1. Hinweise zur Kompilierung des GPS-Moduls
 
 (1) Nachdem Sie den Arbeitsbereich eingerichtet haben, kopieren Sie den Inhalt des Ordners gps_src in das src-Verzeichnis des Arbeitsbereichs und kompilieren Sie anschließend mit colcon build; wenn keine Fehler auftreten, war die Kompilierung erfolgreich;
 
@@ -28,7 +28,7 @@ source install/setup.bash
 - imu_gps_localization: Funktion zur Fusion von IMU- und GPS-Daten
 - gps_goal: Konvertiert Längen- und Breitengraddaten in Navigationsdaten für das Nav2-Ziel
 
-#### 2. Binden des GPS-Ports
+## 2. Binden des GPS-Ports
 
 Das GPS-Modul wird über eine serielle Schnittstelle mit dem Computer oder der Hauptsteuerung verbunden. Daher müssen wir den Port für das GPS fest binden, damit das GPS-Modul nicht aufgrund von Problemen mit der Portnummer vom Computer oder der Hauptsteuerung nicht erkannt werden kann.
 

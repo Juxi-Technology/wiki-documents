@@ -320,7 +320,7 @@ Whether a USB driverless sound card can be used ** ultimately depends on the ker
 
 As long as the kernel supports it, simply install the basic audio tools to use it normally; if the kernel has been trimmed, you need to recompile the kernel to enable the driver. 
 
-**Step 1: Check if the kernel supports snd_usb_audio **
+**Step 1: Check if the kernel supports snd_usb_audio**
 
 ```Plain Text
 # Method 1: Check whether the driver module has been loaded
@@ -344,7 +344,7 @@ CONFIG_SND_USB_CAIAQ=y
 sudo modprobe snd_usb_audio
 ```
 
-##### Step 2: Install basic audio tools (not included by default in the Lite version) 
+### Step 2: Install basic audio tools (not included by default in the Lite version) 
 
 The stripped-down system usually does not have ` alsa-utils ` and other such tools, which need to be manually installed: 
 
@@ -355,7 +355,7 @@ sudo apt update && sudo apt install -y alsa-utils usbutils
 # Offline environment: Download the alsa-utils offline package and install it with dpkg -i
 ```
 
-##### Step 3: Verify USB Sound Card Recognition and Functionality
+### Step 3: Verify USB Sound Card Recognition and Functionality
 
 1. Insert the USB sound card and execute the command to confirm device recognition:
 
@@ -376,7 +376,7 @@ The appearance of ` USB Audio ` related ` card X ` entries in the output indicat
 speaker-test -c 2 -D plughw:X,0
 ```
 
-##### Step 4: (Optional) Install audio service (for desktop/background playback requirements) 
+### Step 4: (Optional) Install audio service (for desktop/background playback requirements) 
 
 If you need to play audio in the background or use it with a desktop environment, the Lite version requires additional installation of audio services: 
 
@@ -388,7 +388,7 @@ sudo apt install -y pulseaudio
 sudo apt install -y pipewire pipewire-alsa
 ```
 
-#### Common Pitfalls and Solutions of the Lite Version System
+### Common Pitfalls and Solutions of the Lite Version System
 
 **1. Insufficient permissions, ordinary users cannot access the sound card**
 

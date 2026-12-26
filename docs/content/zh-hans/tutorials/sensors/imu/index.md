@@ -5,7 +5,7 @@ description: "高精度 IMU 姿态传感器使用教程：安装驱动库并设�
 
 # 高精度IMU姿态传感器 使用教程
 
-### 下载压缩包 [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb) 或者[IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)，解压后进入~/IMU_Library
+## 下载压缩包 [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb) 或者[IMU_ROS2.zip](https://juxitech.feishu.cn/wiki/ZL8XwrPriifnASk41AhcoPj1nnb)，解压后进入~/IMU_Library
 
 1. **安装代码所需python库**
 
@@ -54,7 +54,7 @@ ll /dev/imu-serial
 lrwxrwxrwx 1 root root 7 1月 22 10:00 /dev/imu-serial -> ttyUSB0
 ```
 
-### 串口通讯
+## 串口通讯
 
 1. **进入 ~/IMU_Library/IMU_Library目录，运行IMU_Serial_Library.py文件**
 
@@ -67,7 +67,7 @@ cd ~/imu_ros2/src/IMU_ROS2/IMU_Library/IMU_Library
 python3 IMU_Serial_Library.py
 ```
 
-### I2C通讯
+## I2C通讯
 
 1. **进入 ~/IMU_Library/IMU_Library目录，运行IMU_I2C_Library.py文件**
 
@@ -78,7 +78,7 @@ cd ~/IMU_Library/IMU_Library
 python3 IMU_I2C_Library.py
 ```
 
-### imu校准
+## imu校准
 
 1. **进入 ~/IMU_Library/IMU_Library目录，运行imu_calibration_tool.py文件**
 

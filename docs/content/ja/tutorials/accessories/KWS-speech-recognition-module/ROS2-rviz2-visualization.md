@@ -10,13 +10,13 @@ description: "KWS 音声認識モジュールの ROS2 可視化チュートリ�
 
 ## 1、環境準備
 
-#### システム要件
+### システム要件
 
 - **オペレーティングシステム**：Ubuntu 22.04
 
 - **ROS2 バージョン**：Humble
 
-#### 依存ライブラリのインストール
+### 依存ライブラリのインストール
 
 ターミナルを開き、以下のコマンドを順に実行します：
 
@@ -37,7 +37,7 @@ pip3 install pyserial
 
 ## 2、ワークスペースとディレクトリ構造の作成
 
-#### ディレクトリの作成
+### ディレクトリの作成
 
 ターミナルで実行：
 
@@ -47,14 +47,14 @@ mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### ROS2 機能パッケージの作成
+### ROS2 機能パッケージの作成
 
 ```PowerShell
 # Create a Python package named juxi_voice
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### 最終的なディレクトリ構造
+### 最終的なディレクトリ構造
 
 完了後、ディレクトリツリーは以下のようになります（この構造どおりにファイルを配置してください）：
 
@@ -81,7 +81,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 `~/juxi_speech_ws/src/juxi_voice/juxi_voice/` ディレクトリに入り、以下の2つのPythonファイルをダウンロードしてこのディレクトリに配置してください。
 
-#### ファイル1: `voice_node.py`（音声制御ノード）
+### ファイル1: `voice_node.py`（音声制御ノード）
 
 **場所**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -196,7 +196,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### ファイル2: `rviz_control.py`（RViz制御ノード）
+### ファイル2: `rviz_control.py`（RViz制御ノード）
 
 **場所**：`~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -283,7 +283,7 @@ def main(args=None):
 if __name__ == '__main__': main()
 ```
 
-#### ファイル3: `setup.py` の変更
+### ファイル3: `setup.py` の変更
 
 **場所**：`~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -302,14 +302,14 @@ entry_points={
 
 ## 4、コンパイルと実行
 
-#### コンパイル
+### コンパイル
 
 ```Python
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### 環境変数の更新
+### 環境変数の更新
 
 **新しいターミナルを開くたびにこの手順を実行する必要があります**。または `~/.bashrc` に追加してください：
 
@@ -320,7 +320,7 @@ source install/setup.bash
 source ~/juxi_speech_ws/install/setup.bash
 ```
 
-#### ノードの実行（3つのターミナルが必要）
+### ノードの実行（3つのターミナルが必要）
 
 ターミナル1：音声ノードを実行
 

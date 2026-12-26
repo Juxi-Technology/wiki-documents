@@ -29,7 +29,7 @@ Wenn Sie sich das Vergnügen des Schraubenanziehens lieber ersparen möchten, k�
 
 ## 1. Servos konfigurieren
 
-||Anzahl|Servo-ID|Verwendungszweck|
+| Element | Anzahl | Servo-ID | Verwendungszweck |
 |---|---|---|---|
 |Feetech STS3215-C018-Servo|3|7、8、9|Omnidirektionalrad-Fahrgestell|
 |Feetech STS3215-C018-Servo|2|7、8|Oberkörper-Kit-Kamera-Turm|

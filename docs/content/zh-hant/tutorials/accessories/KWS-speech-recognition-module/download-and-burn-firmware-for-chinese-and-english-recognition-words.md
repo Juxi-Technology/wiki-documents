@@ -14,33 +14,33 @@ description: "模塊出廠已經燒錄語音識別功能固件，資料附件裏
 
 ## 進入[啓英泰倫語音AI平臺](https://aiplatform.chipintelli.com/home/index.html)
 
-#### 註冊啓英泰倫官網賬號
+### 註冊啓英泰倫官網賬號
 
-#### 點擊頂部菜單“平臺功能”，選擇“產品固件及SDK深度開發”
+### 點擊頂部菜單“平臺功能”，選擇“產品固件及SDK深度開發”
 
 ![點擊頂部菜單“平臺功能”，選擇“產品固件及SDK深度開發” – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/1.png)
 
 ---
 
-#### 點擊“離線語音識別大模型應用”
+### 點擊“離線語音識別大模型應用”
 
 ![點擊頂部菜單“平臺功能”，選擇“產品固件及SDK深度開發” – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/2.png)
 
 ---
 
-#### 點擊“語音識別固件及SDK開發”
+### 點擊“語音識別固件及SDK開發”
 
 ![點擊“語音識別固件及SDK開發” – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/3.png)
 
 ---
 
-#### 新建項目
+### 新建項目
 
 ![點擊“語音識別固件及SDK開發” – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/4.png)
 
 ---
 
-#### 產品信息填寫
+### 產品信息填寫
 
 1. **產品名稱：**按自己名稱規則來即可
 
@@ -60,7 +60,7 @@ description: "模塊出廠已經燒錄語音識別功能固件，資料附件裏
 
 ---
 
-#### 固件信息選擇
+### 固件信息選擇
 
 > 在這裏可以選擇中文或者英文
 > 
@@ -82,13 +82,13 @@ description: "模塊出廠已經燒錄語音識別功能固件，資料附件裏
 
 ---
 
-#### 固件配置
+### 固件配置
 
 ![固件配置 – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/7.png)
 
 ---
 
-#### 下載喚醒詞固件
+### 下載喚醒詞固件
 
 1. 上傳-選擇對應語言的喚醒詞表格
 
@@ -110,7 +110,7 @@ description: "模塊出廠已經燒錄語音識別功能固件，資料附件裏
 
 ## 語音模塊燒錄固件
 
-#### 下載語音模塊燒錄軟件壓縮包
+### 下載語音模塊燒錄軟件壓縮包
 
 語音模塊固件燒錄軟件.7z
 
@@ -138,9 +138,9 @@ description: "模塊出廠已經燒錄語音識別功能固件，資料附件裏
 
 ![下載語音模塊燒錄軟件壓縮包 – 5](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/14.png)
 
-#### 完成後可移步到左側對應的其他教程
+### 完成後可移步到左側對應的其他教程
 
-#### 這裏有準備好的固件資料，可直接燒錄
+### 這裏有準備好的固件資料，可直接燒錄
 
 CI1302_中文_單麥_V00681_UART0_115200_2M.bin
 

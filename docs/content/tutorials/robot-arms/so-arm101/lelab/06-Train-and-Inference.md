@@ -25,7 +25,7 @@ The tab streams the training log and shows checkpoints as they are written.
 
 ### Local or cloud
 
-| | Local | Hugging Face cloud job |
+| Item | Local | Hugging Face cloud job |
 |---|---|---|
 | Needs | A GPU on this machine | A Hugging Face account with access |
 | Speed | Depends on your GPU | Fixed machine, chosen per job |

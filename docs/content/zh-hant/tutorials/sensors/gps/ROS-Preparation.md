@@ -5,7 +5,7 @@ description: "（1）建立好工作空間後，把資料夾gpssrc資料夾裏�
 
 # ROS:使用前準備
 
-#### 1、GPS模組編譯説明
+## 1、GPS模組編譯説明
 
 （1）建立好工作空間後，把資料夾gps_src資料夾裏的內容複製到工作空間的src裏邊，然後利用colcon build編譯，沒有出現錯誤表示編譯通過；
 
@@ -28,7 +28,7 @@ source install/setup.bash
 - imu_gps_localization：IMU與GPS數據融合功能
 - gps_goal：轉換經緯度數據成Nav2目標導航數據
 
-#### 2、綁定GPS連接埠
+## 2、綁定GPS連接埠
 
 GPS模組通過串口與電腦或者主控連接，因此我們需要給GPS綁定好連接埠，以免連接埠號的問題導致GPS模組不能被電腦或者主控識別出來。
 

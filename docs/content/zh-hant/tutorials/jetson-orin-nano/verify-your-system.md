@@ -130,7 +130,7 @@ sudo /usr/sbin/nvpmodel -q
 
 要切換模式，請使用查詢顯示的 ID（`sudo /usr/sbin/nvpmodel -m <mode_id>`）。如何分辨 Super 與非 Super：
 
-| | Super 配置 | 非 Super 配置 |
+| 項目 | Super 配置 | 非 Super 配置 |
 |---|---|---|
 | 可用模式 | 15W、25W、**MAXN SUPER** | 僅 7W、15W |
 | 模式 ID（社群觀察） | 0 = 15W、1 = 25W、2 = MAXN_SUPER；預設 25W | 0 = 15W、1 = 7W |

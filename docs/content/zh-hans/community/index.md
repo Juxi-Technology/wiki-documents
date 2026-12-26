@@ -77,7 +77,7 @@ description: "加入钜犀科技贡献者社区——Hugging Face、B站、邮�
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <h3><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h3>
     <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">在 GitHub 查看最新名单</a></p>
   </div>
 </div>
@@ -136,7 +136,7 @@ description: "加入钜犀科技贡献者社区——Hugging Face、B站、邮�
   margin-bottom: 12px;
 }
 
-.contributor-card h4 {
+.contributor-card h3 {
   margin: 0 0 8px 0;
 }
 

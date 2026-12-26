@@ -5,7 +5,7 @@ description: "Preparação do ambiente ROS2 para o módulo GPS: compilação dos
 
 # ROS: preparação
 
-#### 1. Instruções de compilação do módulo GPS
+## 1. Instruções de compilação do módulo GPS
 
 (1) Depois de criar o espaço de trabalho, copie o conteúdo da pasta gps_src para dentro do src do espaço de trabalho e compile com colcon build; se não aparecerem erros, a compilação foi bem-sucedida;
 
@@ -28,7 +28,7 @@ source install/setup.bash
 - imu_gps_localization: função de fusão de dados de IMU e GPS
 - gps_goal: converte dados de latitude e longitude em dados de navegação de destino do Nav2
 
-#### 2. Associar a porta do GPS
+## 2. Associar a porta do GPS
 
 O módulo GPS liga-se ao computador ou ao controlador principal através da porta série; por isso, temos de associar bem a porta do GPS, para evitar que problemas com o número da porta impeçam o computador ou o controlador principal de reconhecer o módulo GPS.
 

@@ -23,7 +23,7 @@ review_owner: cheny
 
 NVIDIA 提供三種官方方式,用於在開發者套件上安裝或更新 BSP。依你的情況選擇:
 
-| | 💾 從 eMMC 開始 | 🛠️ SDK Manager | 📜 刷機腳本 |
+| 項目 | 💾 從 eMMC 開始 | 🛠️ SDK Manager | 📜 刷機腳本 |
 |---|---|---|---|
 | 簡要說明 | 從預先燒錄的 eMMC 開機,用 Jetson ISO 更新 | 主機 PC 上的 GUI 工具;可刷寫 BSP,並可安裝 JetPack 組件 | 主機 PC 上的 `flash.sh` 腳本 |
 | Ubuntu 主機 PC | **不需要** | 需要 | 需要 |

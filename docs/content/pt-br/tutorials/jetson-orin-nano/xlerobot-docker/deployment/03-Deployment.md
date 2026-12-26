@@ -21,7 +21,7 @@ Existe exatamente uma imagem:
 docker pull chenyang310/xlerobot:jetson
 ```
 
-| | |
+| Item | Valor |
 |---|---|
 | Arquitetura | `arm64` |
 | Roda em | Jetson + JetPack 7.2 |

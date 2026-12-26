@@ -7,13 +7,13 @@ description: "ROS1 voice interaction node for the AI Voice Interaction Module on
 
 ## 1、Environment Preparation
 
-#### System Requirements
+### System Requirements
 
 - **Operating System**: Ubuntu 20.04 or 18.04
 
 - **ROS1 Version**: Noetic (recommended) or Melodic
 
-#### Install Dependencies
+### Install Dependencies
 
 ```Bash
 # 1. Update sources
@@ -42,7 +42,7 @@ sudo apt install python3-smbus2 -y
 
 The AI voice interaction module supports the following three wiring methods:
 
-#### Automatic Detection Mechanism
+### Automatic Detection Mechanism
 
 When the ROS1 node starts, it automatically detects the wiring method in the following order:
 
@@ -58,19 +58,19 @@ Once any one method is detected, detection stops and that method is locked in fo
 
 ## 3、IIC Protocol Description
 
-#### IIC Slave Configuration
+### IIC Slave Configuration
 
-#### Register Definitions
+### Register Definitions
 
 ---
 
 ## 4、Serial Port Protocol Description (Type-C / UART)
 
-#### Frame Format
+### Frame Format
 
 Each frame is fixed at **5 bytes**:
 
-#### Baud Rate
+### Baud Rate
 
 Fixed at **115200** bps.
 
@@ -78,20 +78,20 @@ Fixed at **115200** bps.
 
 ## 5、Create the Workspace and Directory Structure
 
-#### Create the catkin Workspace
+### Create the catkin Workspace
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Create the ROS Package
+### Create the ROS Package
 
 ```Bash
 catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 ```
 
-#### Final Directory Structure
+### Final Directory Structure
 
 Place the files provided with this project into the corresponding locations:
 
@@ -115,7 +115,7 @@ Place the files provided with this project into the corresponding locations:
 
 ## 6、File Contents and Placement
 
-#### File 1: `voice_node.py` (Voice Control Node)
+### File 1: `voice_node.py` (Voice Control Node)
 
 **Location**: `~/juxi_speech_ws/src/juxi_voice/scripts/voice_node.py`
 
@@ -148,7 +148,7 @@ def detect_connection():
 
 (For the complete code, see the `voice_node.py` file provided with the project)
 
-#### File 2: `rviz_control.py` (RViz Control Node)
+### File 2: `rviz_control.py` (RViz Control Node)
 
 **Location**: `~/juxi_speech_ws/src/juxi_voice/scripts/rviz_control.py`
 
@@ -156,7 +156,7 @@ Subscribes to the `/juxi_voice_cmd` topic to receive command text and updates th
 
 (For the complete code, see the `rviz_control.py` file provided with the project)
 
-#### File 3: `CMakeLists.txt` and `package.xml`
+### File 3: `CMakeLists.txt` and `package.xml`
 
 These are already provided in this project; simply replace the default files generated automatically by `catkin_create_pkg`.
 
@@ -164,14 +164,14 @@ These are already provided in this project; simply replace the default files gen
 
 ## 7、Build and Run
 
-#### Build
+### Build
 
 ```Bash
 cd ~/juxi_speech_ws
 catkin_make
 ```
 
-#### Environment Variables
+### Environment Variables
 
 ```Bash
 source ~/juxi_speech_ws/devel/setup.bash
@@ -179,7 +179,7 @@ source ~/juxi_speech_ws/devel/setup.bash
 echo "source ~/juxi_speech_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-#### Permission Setup
+### Permission Setup
 
 ```Bash
 # I2C permissions
@@ -194,7 +194,7 @@ sudo usermod -aG i2c $USER
 # Log in again for the setting to take effect
 ```
 
-#### Run the Nodes
+### Run the Nodes
 
 **Method 1: One-click Startup (Recommended)**
 
@@ -282,11 +282,11 @@ rviz
 
 ## 9、Usage
 
-#### Wake-up
+### Wake-up
 
 Say **"你好小犀"** to the module → the module replies "我在"
 
-#### Issuing Commands
+### Issuing Commands
 
 - "小车前进" → the cube moves forward
 
@@ -298,7 +298,7 @@ Say **"你好小犀"** to the module → the module replies "我在"
 
 - "显示电量" → battery level text
 
-#### Host-triggered Playback
+### Host-triggered Playback
 
 ```Bash
 # Passive playback (I2C → write 0xD1, serial → send FE EF FF XX EE)

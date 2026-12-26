@@ -60,7 +60,7 @@ ocurrencia tardía.
 
 La decisión que realmente importa es qué **distribución de ROS 2** adopta:
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| Elemento | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | Publicación | 2026-08-18 | 2026-09-21 |
 | Distribución de ROS 2 | **Jazzy** — la versión estándar de Ubuntu 24.04 | **Lyrical Luth** — NVIDIA compila por su cuenta los paquetes de ROS 2 para Noble y los sirve desde el CDN de su buildfarm |

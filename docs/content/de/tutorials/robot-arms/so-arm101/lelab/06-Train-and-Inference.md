@@ -25,7 +25,7 @@ Der Tab streamt das Trainingslog und zeigt Checkpoints, während sie geschrieben
 
 ### Lokal oder Cloud
 
-| | Lokal | Hugging-Face-Cloud-Job |
+| Element | Lokal | Hugging-Face-Cloud-Job |
 |---|---|---|
 | Benötigt | Eine GPU auf diesem Rechner | Ein Hugging-Face-Konto mit Zugriff |
 | Geschwindigkeit | Hängt von Ihrer GPU ab | Feste Maschine, je Job gewählt |

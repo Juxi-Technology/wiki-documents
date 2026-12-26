@@ -23,7 +23,7 @@ review_owner: cheny
 
 NVIDIA는 개발자 키트에 BSP를 설치하거나 업데이트하는 세 가지 공식 방식을 지원합니다. 상황에 따라 선택하십시오:
 
-| | 💾 eMMC로 시작 | 🛠️ SDK Manager | 📜 플래시 스크립트 |
+| 항목 | 💾 eMMC로 시작 | 🛠️ SDK Manager | 📜 플래시 스크립트 |
 |---|---|---|---|
 | 간단 요약 | 사전 플래싱된 eMMC로 부팅하고 Jetson ISO로 업데이트 | 호스트 PC의 GUI 도구; BSP를 플래싱하고 JetPack 패키지를 설치할 수 있음 | 호스트 PC의 `flash.sh` 스크립트 |
 | Ubuntu 호스트 PC | **불필요** | 필요 | 필요 |

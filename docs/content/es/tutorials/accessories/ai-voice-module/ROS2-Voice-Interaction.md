@@ -7,13 +7,13 @@ description: "Módulo de voz IA en ROS2: entorno Ubuntu 22.04 con ROS2 Humble, d
 
 ## 1、Preparación del entorno
 
-#### Requisitos del sistema
+### Requisitos del sistema
 
 - **Sistema operativo**: Ubuntu 22.04
 
 - **Versión de ROS2**: Humble
 
-#### Instalar bibliotecas de dependencias
+### Instalar bibliotecas de dependencias
 
 ```Bash
 # 1. Actualizar las fuentes
@@ -37,7 +37,7 @@ sudo apt install python3-smbus2 i2c-tools -y
 
 El módulo de interacción por voz de IA admite los siguientes tres métodos de cableado:
 
-#### Mecanismo de detección automática
+### Mecanismo de detección automática
 
 Cuando se inicia el nodo de ROS2, detecta automáticamente el método de cableado en el siguiente orden:
 
@@ -53,19 +53,19 @@ Una vez detectado cualquiera de los métodos, la detección se detiene y se fija
 
 ## 3、Descripción del protocolo IIC
 
-#### Configuración del esclavo IIC
+### Configuración del esclavo IIC
 
-#### Definición de registros
+### Definición de registros
 
 ---
 
 ## 4、Descripción del protocolo de puerto serie (Type-C / UART)
 
-#### Formato de trama
+### Formato de trama
 
 Cada trama es fija de **5 bytes**:
 
-#### Velocidad en baudios
+### Velocidad en baudios
 
 Fija de **115200** bps.
 
@@ -73,20 +73,20 @@ Fija de **115200** bps.
 
 ## 5、Crear el espacio de trabajo y la estructura de directorios
 
-#### Crear el directorio
+### Crear el directorio
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Crear el paquete de ROS2
+### Crear el paquete de ROS2
 
 ```Bash
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### Estructura de directorios final
+### Estructura de directorios final
 
 ```Bash
 ~/juxi_speech_ws/
@@ -110,7 +110,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 ## 6、Contenido y ubicación de los archivos
 
-#### Archivo 1: `voice_node.py` (Nodo de control por voz)
+### Archivo 1: `voice_node.py` (Nodo de control por voz)
 
 **Ubicación**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -143,7 +143,7 @@ def detect_connection(logger):
 
 (Para ver el código completo, consulte el archivo `voice_node.py` proporcionado con el proyecto)
 
-#### Archivo 2: `rviz_control.py` (Nodo de control de RViz)
+### Archivo 2: `rviz_control.py` (Nodo de control de RViz)
 
 **Ubicación**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -151,7 +151,7 @@ Se suscribe al tema `/juxi_voice_cmd` para recibir el texto del comando y actual
 
 (Para ver el código completo, consulte el archivo `rviz_control.py` proporcionado con el proyecto)
 
-#### Archivo 3: Modificar `setup.py`
+### Archivo 3: Modificar `setup.py`
 
 **Ubicación**: `~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -168,14 +168,14 @@ entry_points={
 
 ## 7、Compilar y ejecutar
 
-#### Compilar
+### Compilar
 
 ```Bash
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### Variables de entorno
+### Variables de entorno
 
 ```Bash
 source ~/juxi_speech_ws/install/setup.bash
@@ -183,7 +183,7 @@ source ~/juxi_speech_ws/install/setup.bash
 echo "source ~/juxi_speech_ws/install/setup.bash" >> ~/.bashrc
 ```
 
-#### Configuración de permisos
+### Configuración de permisos
 
 ```Bash
 # Permisos de I2C
@@ -197,7 +197,7 @@ sudo usermod -aG dialout $USER
 sudo usermod -aG i2c $USER
 ```
 
-#### Ejecutar los nodos (3 terminales)
+### Ejecutar los nodos (3 terminales)
 
 **Terminal 1**: nodo de voz
 
@@ -260,11 +260,11 @@ rviz2
 
 ## 9、Método de uso
 
-#### Activación
+### Activación
 
 Diga **"你好小犀"** al módulo → el módulo responde "我在"
 
-#### Enviar comandos
+### Enviar comandos
 
 - "小车前进" → el cubo avanza
 
@@ -276,7 +276,7 @@ Diga **"你好小犀"** al módulo → el módulo responde "我在"
 
 - "显示电量" → texto del nivel de batería
 
-#### Reproducción activada por el anfitrión
+### Reproducción activada por el anfitrión
 
 ```Bash
 # Reproducción pasiva

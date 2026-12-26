@@ -320,7 +320,7 @@ Se uma placa de som USB sem driver pode ser usada **depende, em última análise
 
 Desde que o kernel ofereça suporte, basta instalar as ferramentas básicas de áudio para usá-la normalmente; se o kernel tiver sido reduzido, é necessário recompilar o kernel para habilitar o driver. 
 
-**Etapa 1: verificar se o kernel suporta snd_usb_audio **
+**Etapa 1: verificar se o kernel suporta snd_usb_audio**
 
 ```Plain Text
 # Method 1: Check whether the driver module has been loaded
@@ -344,7 +344,7 @@ CONFIG_SND_USB_CAIAQ=y
 sudo modprobe snd_usb_audio
 ```
 
-##### Etapa 2: instalar as ferramentas básicas de áudio (não incluídas por padrão na versão Lite) 
+### Etapa 2: instalar as ferramentas básicas de áudio (não incluídas por padrão na versão Lite) 
 
 O sistema reduzido geralmente não possui `alsa-utils` e ferramentas semelhantes, que precisam ser instaladas manualmente: 
 
@@ -355,7 +355,7 @@ sudo apt update && sudo apt install -y alsa-utils usbutils
 # Offline environment: Download the alsa-utils offline package and install it with dpkg -i
 ```
 
-##### Etapa 3: verificar o reconhecimento e o funcionamento da placa de som USB
+### Etapa 3: verificar o reconhecimento e o funcionamento da placa de som USB
 
 1. Insira a placa de som USB e execute o comando para confirmar o reconhecimento do dispositivo:
 
@@ -376,7 +376,7 @@ O aparecimento de entradas `card X` relacionadas a `USB Audio` na saída indica 
 speaker-test -c 2 -D plughw:X,0
 ```
 
-##### Etapa 4: (Opcional) instalar o serviço de áudio (para necessidades de reprodução em desktop/segundo plano) 
+### Etapa 4: (Opcional) instalar o serviço de áudio (para necessidades de reprodução em desktop/segundo plano) 
 
 Se você precisar reproduzir áudio em segundo plano ou usá-lo com um ambiente de desktop, a versão Lite requer a instalação adicional de serviços de áudio: 
 
@@ -388,7 +388,7 @@ sudo apt install -y pulseaudio
 sudo apt install -y pipewire pipewire-alsa
 ```
 
-#### Armadilhas comuns e soluções do sistema da versão Lite
+### Armadilhas comuns e soluções do sistema da versão Lite
 
 **1. Permissões insuficientes: usuários comuns não podem acessar a placa de som**
 

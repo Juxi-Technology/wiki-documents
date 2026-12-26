@@ -7,13 +7,13 @@ description: "Interação por voz em ROS1 com o módulo de voz AI: preparação 
 
 ## 1、Preparação do ambiente
 
-#### Requisitos do sistema
+### Requisitos do sistema
 
 - **Sistema operativo**: Ubuntu 20.04 ou 18.04
 
 - **Versão do ROS1**: Noetic (recomendado) ou Melodic
 
-#### Instalar as bibliotecas de dependências
+### Instalar as bibliotecas de dependências
 
 ```Bash
 # 1. Atualizar as fontes
@@ -42,7 +42,7 @@ sudo apt install python3-smbus2 -y
 
 O módulo de interação por voz AI suporta os seguintes três modos de cablagem:
 
-#### Mecanismo de deteção automática
+### Mecanismo de deteção automática
 
 Quando o nó ROS1 é iniciado, deteta automaticamente o modo de cablagem pela seguinte ordem:
 
@@ -58,19 +58,19 @@ Depois de detetar qualquer um dos modos, a deteção para e fica bloqueado o uso
 
 ## 3、Descrição do protocolo IIC
 
-#### Configuração do escravo IIC
+### Configuração do escravo IIC
 
-#### Definição dos registos
+### Definição dos registos
 
 ---
 
 ## 4、Descrição do protocolo de porta série (Type-C / UART)
 
-#### Formato da trama
+### Formato da trama
 
 Cada trama tem um tamanho fixo de **5 bytes**:
 
-#### Débito em bauds
+### Débito em bauds
 
 Fixo em **115200** bps.
 
@@ -78,20 +78,20 @@ Fixo em **115200** bps.
 
 ## 5、Criação do espaço de trabalho e da estrutura de diretórios
 
-#### Criar o espaço de trabalho catkin
+### Criar o espaço de trabalho catkin
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### Criar o pacote ROS
+### Criar o pacote ROS
 
 ```Bash
 catkin_create_pkg juxi_voice rospy std_msgs visualization_msgs
 ```
 
-#### Estrutura final de diretórios
+### Estrutura final de diretórios
 
 Coloque os ficheiros fornecidos com este projeto nos locais correspondentes:
 
@@ -115,7 +115,7 @@ Coloque os ficheiros fornecidos com este projeto nos locais correspondentes:
 
 ## 6、Conteúdo e colocação dos ficheiros
 
-#### Ficheiro 1: `voice_node.py` (nó de controlo de voz)
+### Ficheiro 1: `voice_node.py` (nó de controlo de voz)
 
 **Localização**: `~/juxi_speech_ws/src/juxi_voice/scripts/voice_node.py`
 
@@ -148,7 +148,7 @@ def detect_connection():
 
 (Para o código completo, consulte o ficheiro `voice_node.py` fornecido com o projeto)
 
-#### Ficheiro 2: `rviz_control.py` (nó de controlo do RViz)
+### Ficheiro 2: `rviz_control.py` (nó de controlo do RViz)
 
 **Localização**: `~/juxi_speech_ws/src/juxi_voice/scripts/rviz_control.py`
 
@@ -156,7 +156,7 @@ Subscreve o tópico `/juxi_voice_cmd` para receber o texto do comando e atualiza
 
 (Para o código completo, consulte o ficheiro `rviz_control.py` fornecido com o projeto)
 
-#### Ficheiro 3: `CMakeLists.txt` e `package.xml`
+### Ficheiro 3: `CMakeLists.txt` e `package.xml`
 
 Já são fornecidos neste projeto; basta substituir os ficheiros predefinidos gerados automaticamente pelo `catkin_create_pkg`.
 
@@ -164,14 +164,14 @@ Já são fornecidos neste projeto; basta substituir os ficheiros predefinidos ge
 
 ## 7、Compilação e execução
 
-#### Compilação
+### Compilação
 
 ```Bash
 cd ~/juxi_speech_ws
 catkin_make
 ```
 
-#### Variáveis de ambiente
+### Variáveis de ambiente
 
 ```Bash
 source ~/juxi_speech_ws/devel/setup.bash
@@ -179,7 +179,7 @@ source ~/juxi_speech_ws/devel/setup.bash
 echo "source ~/juxi_speech_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-#### Configuração de permissões
+### Configuração de permissões
 
 ```Bash
 # Permissões I2C
@@ -194,7 +194,7 @@ sudo usermod -aG i2c $USER
 # Depois de configurar, é necessário iniciar sessão novamente para ter efeito
 ```
 
-#### Executar os nós
+### Executar os nós
 
 **Modo 1: arranque com um clique (recomendado)**
 
@@ -282,11 +282,11 @@ rviz
 
 ## 9、Modo de utilização
 
-#### Ativação
+### Ativação
 
 Diga **"你好小犀"** ao módulo → o módulo responde "我在"
 
-#### Enviar comandos
+### Enviar comandos
 
 - "小车前进" → o cubo avança
 
@@ -298,7 +298,7 @@ Diga **"你好小犀"** ao módulo → o módulo responde "我在"
 
 - "显示电量" → texto da bateria
 
-#### Reprodução acionada pelo controlador anfitrião
+### Reprodução acionada pelo controlador anfitrião
 
 ```Bash
 # Reprodução passiva (I2C → escrever 0xD1, porta série → enviar FE EF FF XX EE)

@@ -5,13 +5,13 @@ description: "Fotocamera IMX219 su Raspberry Pi: verificare il nodo del disposit
 
 # IMX219 su Raspberry Pi
 
-##### 1. Innanzitutto, utilizzare il comando "ls" per verificare se esiste il nodo di dispositivo vchiq: digitare ls /dev
+## 1. Innanzitutto, utilizzare il comando "ls" per verificare se esiste il nodo di dispositivo vchiq: digitare ls /dev
 
 ![Immagine 1](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/1.png)
 
 Se non esiste, potrebbe trattarsi di un problema del kernel o dell'hardware del dispositivo; è possibile provare a riscrivere il sistema o a sostituire l'hardware.
 
-##### 2. Eseguire il comando "sudo raspi-config" per abilitare la fotocamera CSI del Raspberry Pi
+## 2. Eseguire il comando "sudo raspi-config" per abilitare la fotocamera CSI del Raspberry Pi
 
 ![Immagine 2](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/2.png)
 
@@ -23,7 +23,7 @@ Se non esiste, potrebbe trattarsi di un problema del kernel o dell'hardware del 
 
 Quindi uscire e digitare il comando sudo reboot per riavviare il Raspberry Pi
 
-##### 3. Digitare "vcgencmd get_camera" per verificare se la fotocamera attuale e la sua abilitazione sono disponibili
+## 3. Digitare "vcgencmd get_camera" per verificare se la fotocamera attuale e la sua abilitazione sono disponibili
 
 ![Immagine 6](../../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/6.png)
 

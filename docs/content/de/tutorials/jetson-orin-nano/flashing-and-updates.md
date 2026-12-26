@@ -43,7 +43,7 @@ keine SSD), und JetPack 7.2 hat die **SD-Karten-Images entfernt** — das
 vereinheitlichte ISO auf einem USB-Stick ersetzt sie, während die microSD-Karte selbst ein
 gültiges Installationsziel bleibt.
 
-| | Jetson ISO (empfohlen) | NVIDIA SDK Manager | Linux_for_Tegra Flash-Skript |
+| Element | Jetson ISO (empfohlen) | NVIDIA SDK Manager | Linux_for_Tegra Flash-Skript |
 |---|---|---|---|
 | Kurzbeschreibung | Das Kit von einem auf einem beliebigen PC erstellten USB-Installer booten; den Zielspeicher am Kit auswählen | GUI-Tool auf einem Host-PC; flasht das BSP über USB-C auf den gewählten Speicher | Kommandozeilen-Flash-Werkzeuge auf einem Host-PC; direkte Kontrolle über das Ziel |
 | Ubuntu-Host-PC | Nicht erforderlich | Erforderlich (x86_64) | Erforderlich (x86_64) |
@@ -151,7 +151,7 @@ Jetson Linux Developer Guide.
 Der Installer bietet nur Speicher an, der beim Booten **bereits angeschlossen** ist. Entscheiden Sie zuerst,
 installieren Sie den Speicher und starten Sie dann den Installer.
 
-| | microSD-Karte | NVMe-SSD |
+| Element | microSD-Karte | NVMe-SSD |
 |---|---|---|
 | Spezifikation | 64 GB UHS-1 oder größer, empfohlen | Ein PCIe-NVMe-Laufwerk in einem M.2-Key-M-Steckplatz |
 | Einsatzort | Steckplatz auf der **Unterseite des Moduls** | M.2-Key-M-Steckplatz 2280 (PCIe 3.0 x4) oder 2230 (PCIe 3.0 x2) |

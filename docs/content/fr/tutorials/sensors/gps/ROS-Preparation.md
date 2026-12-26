@@ -5,7 +5,7 @@ description: "Préparer l'environnement ROS2 du module GPS BeiDou : compiler les
 
 # ROS : préparation
 
-#### 1. Remarques sur la compilation du module GPS
+## 1. Remarques sur la compilation du module GPS
 
 (1) Après avoir créé l'espace de travail, copiez le contenu du dossier gps_src dans le dossier src de l'espace de travail, puis compilez avec colcon build ; si aucune erreur n'apparaît, la compilation est réussie ;
 
@@ -28,7 +28,7 @@ source install/setup.bash
 - imu_gps_localization : fonction de fusion des données IMU et GPS
 - gps_goal : convertit les données de latitude et de longitude en données de navigation cible Nav2
 
-#### 2. Lier le port GPS
+## 2. Lier le port GPS
 
 Le module GPS se connecte à l'ordinateur ou à l'unité de commande principale via un port série ; nous devons donc lier correctement le port du GPS, afin qu'un problème de numéro de port n'empêche pas l'ordinateur ou l'unité de commande principale de reconnaître le module GPS.
 

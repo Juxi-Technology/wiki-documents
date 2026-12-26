@@ -28,7 +28,7 @@ review_owner: cheny
 NVIDIA admite tres formas oficiales de instalar o actualizar el BSP en el kit
 de desarrollo. Elija según su situación:
 
-| | 💾 Comenzar con la eMMC | 🛠️ SDK Manager | 📜 Script de flasheo |
+| Elemento | 💾 Comenzar con la eMMC | 🛠️ SDK Manager | 📜 Script de flasheo |
 |---|---|---|---|
 | Resumen breve | Arrancar desde la eMMC flasheada de fábrica y actualizar con Jetson ISO | Herramienta con GUI en un PC host; flashea el BSP y puede instalar paquetes de JetPack | Script `flash.sh` en un PC host |
 | PC host con Ubuntu | **No requerido** | Requerido | Requerido |

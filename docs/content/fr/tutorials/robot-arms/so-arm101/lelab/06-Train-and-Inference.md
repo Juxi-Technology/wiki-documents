@@ -25,7 +25,7 @@ L'onglet diffuse le journal d'entraînement et affiche les checkpoints au fur et
 
 ### Local ou cloud
 
-| | Local | Tâche cloud Hugging Face |
+| Élément | Local | Tâche cloud Hugging Face |
 |---|---|---|
 | Nécessite | Un GPU sur cette machine | Un compte Hugging Face avec accès |
 | Vitesse | Dépend de votre GPU | Machine fixe, choisie par tâche |

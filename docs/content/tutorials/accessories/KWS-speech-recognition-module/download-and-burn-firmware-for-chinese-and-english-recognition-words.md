@@ -14,33 +14,33 @@ description: "The module has been pre-flashed with the voice recognition functio
 
 ## Enter [ Qiying Tairen Voice AI Platform ](https://aiplatform.chipintelli.com/home/index.html)
 
-#### Register an official website account with Qiying Tailun
+### Register an official website account with Qiying Tailun
 
-#### Click on the top menu "Platform Features", and select "In-depth Development of Product Firmware and SDK"
+### Click on the top menu "Platform Features", and select "In-depth Development of Product Firmware and SDK"
 
 ![Click on the top menu "Platform Features", and select "In-depth Development of Product Firmware and SDK" – 1](../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/1.png)
 
 ---
 
-#### Click "Offline Speech Recognition Large Model Application"
+### Click "Offline Speech Recognition Large Model Application"
 
 ![Click on the top menu "Platform Features", and select "In-depth Development of Product Firmware and SDK" – 2](../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/2.png)
 
 ---
 
-#### Click "Speech Recognition Firmware and SDK Development"
+### Click "Speech Recognition Firmware and SDK Development"
 
 ![Click "Speech Recognition Firmware and SDK Development" – 1](../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/3.png)
 
 ---
 
-#### New Project
+### New Project
 
 ![Click "Speech Recognition Firmware and SDK Development" – 2](../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/4.png)
 
 ---
 
-#### Product Information Completion
+### Product Information Completion
 
 1. **Product Name:**Follow your own naming rules
 
@@ -60,7 +60,7 @@ description: "The module has been pre-flashed with the voice recognition functio
 
 ---
 
-#### Firmware Information Selection 
+### Firmware Information Selection 
 
 > Here you can choose Chinese or English 
 > 
@@ -82,13 +82,13 @@ description: "The module has been pre-flashed with the voice recognition functio
 
 ---
 
-#### Firmware Configuration 
+### Firmware Configuration 
 
 ![Firmware Configuration – 1](../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/7.png)
 
 ---
 
-#### Download Wake Word Firmware 
+### Download Wake Word Firmware 
 
 1. Upload - Select the wake word table for the corresponding language
 
@@ -110,7 +110,7 @@ description: "The module has been pre-flashed with the voice recognition functio
 
 ## Voice Module Firmware Flashing
 
-#### Download the Compressed Packet of the Voice Module Flashing Software
+### Download the Compressed Packet of the Voice Module Flashing Software
 
 语音模块固件烧录软件.7z
 
@@ -138,9 +138,9 @@ description: "The module has been pre-flashed with the voice recognition functio
 
 ![Download the Compressed Packet of the Voice Module Flashing Software – 5](../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/14.png)
 
-#### After completion, you can move to the corresponding other tutorials on the left 
+### After completion, you can move to the corresponding other tutorials on the left 
 
-#### Here are the prepared firmware materials, which can be directly flashed
+### Here are the prepared firmware materials, which can be directly flashed
 
 CI1302_中文_单麦_V00681_UART0_115200_2M.bin
 

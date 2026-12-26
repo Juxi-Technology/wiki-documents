@@ -24,7 +24,7 @@ review_owner: cheny
 NVIDIA は、開発者キットに BSP をインストールまたは更新する 3 つの公式な方法を
 提供しています。状況に応じて選んでください:
 
-| | 💾 eMMC から始める | 🛠️ SDK Manager | 📜 書き込みスクリプト |
+| 項目 | 💾 eMMC から始める | 🛠️ SDK Manager | 📜 書き込みスクリプト |
 |---|---|---|---|
 | 概要 | 書き込み済みの eMMC から起動し、Jetson ISO で更新 | ホスト PC 上の GUI ツール。BSP を書き込み、JetPack パッケージもインストール可能 | ホスト PC 上の `flash.sh` スクリプト |
 | Ubuntu ホスト PC | **不要** | 必要 | 必要 |

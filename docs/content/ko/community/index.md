@@ -78,7 +78,7 @@ LeRobot을 포함한 관련 오픈소스 프로젝트에 코드를 기여하세�
 <div class="contributors-grid">
   <div class="contributor-card">
     <div class="avatar">👤</div>
-    <h4><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h4>
+    <h3><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub Contributors</a></h3>
     <p><a href="https://github.com/Juxi-Technology/wiki-documents/graphs/contributors">GitHub에서 최신 목록 보기</a></p>
   </div>
 </div>
@@ -137,7 +137,7 @@ LeRobot을 포함한 관련 오픈소스 프로젝트에 코드를 기여하세�
   margin-bottom: 12px;
 }
 
-.contributor-card h4 {
+.contributor-card h3 {
   margin: 0 0 8px 0;
 }
 

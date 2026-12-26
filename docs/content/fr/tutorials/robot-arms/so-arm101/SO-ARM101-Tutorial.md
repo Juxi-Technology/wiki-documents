@@ -783,19 +783,19 @@ Entraînement comme Pi0, type de politique `gr00t`.
 
 ## F. Entraînement sur serveur cloud, déploiement et export de modèle
 
-#### **1. Cliquer sur « Marché de calcul », choisir le GPU – si possible multi-cœurs**
+### **1. Cliquer sur « Marché de calcul », choisir le GPU – si possible multi-cœurs**
 ![1. Cliquer sur « Marché de calcul », choisir le GPU – si possible multi-cœurs – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/8.png)
 
 
-#### **2. Choisir « Facturation à la consommation », image de base « Miniconda/conda3/3.8(ubuntu20.04)/11.8 », puis « Créer immédiatement »**
+### **2. Choisir « Facturation à la consommation », image de base « Miniconda/conda3/3.8(ubuntu20.04)/11.8 », puis « Créer immédiatement »**
 ![2. Choisir « Facturation à la consommation », image de base « Miniconda/conda3/3.8ubuntu20.04/11.8 », puis « Créer immédiatement » – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/9.png)
 
 
-#### **3. Cliquer sur « JupyterLab », ouvrir un terminal**
+### **3. Cliquer sur « JupyterLab », ouvrir un terminal**
 ![3. Cliquer sur « JupyterLab », ouvrir un terminal – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/10.png)
 
 
-#### **4. Initialiser l'environnement conda**
+### **4. Initialiser l'environnement conda**
 
 ```Plain Text
 conda env list
@@ -811,7 +811,7 @@ conda init
 ![4. Initialiser l'environnement conda – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/11.png)
 
 
-#### **5. Fermer ce terminal, en ouvrir un nouveau**
+### **5. Fermer ce terminal, en ouvrir un nouveau**
 
 Voir https://www.autodl.com/docs/network_turbo/
 
@@ -823,7 +823,7 @@ source /etc/network_turbo
 
 
 
-#### **6. Créer l'environnement lerobot**
+### **6. Créer l'environnement lerobot**
 
 ```PowerShell
 conda create -y -n lerobot python=3.10
@@ -845,13 +845,13 @@ conda install ffmpeg -c conda-forge
 ![6. Créer l'environnement lerobot – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/13.png)
 
 
-#### **7. Entrer dans lerobot sous src, installer LeRobot avec feetech :**
+### **7. Entrer dans lerobot sous src, installer LeRobot avec feetech :**
 
 ```PowerShell
 cd ~/lerobot && pip install -e ".[feetech]"
 ```
 
-#### **8. Importer le dataset sur le serveur cloud**
+### **8. Importer le dataset sur le serveur cloud**
 
 Deux cas : **dataset déjà uploadé dans la base Huggingface lors de la collecte** ou non.
 
@@ -935,11 +935,11 @@ Glisser le dossier de dataset vers la droite et attendre le transfert
 
 
 
-#### 9. Entraînement du dataset
+### 9. Entraînement du dataset
 
 Voir [E. Entraînement et évaluation du dataset] de ce tutoriel, exécuter la commande d'entraînement
 
-#### 10. Export du modèle
+### 10. Export du modèle
 
 Après l'entraînement, exporter le modèle depuis le répertoire train
 ![10. Export du modèle – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/24.png)

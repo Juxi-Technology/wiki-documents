@@ -21,7 +21,7 @@ description: "Jetson Orin Nano 用の XLeRobot Docker イメージを取得し�
 docker pull chenyang310/xlerobot:jetson
 ```
 
-| | |
+| 項目 | 値 |
 |---|---|
 | アーキテクチャ | `arm64` |
 | 動作環境 | Jetson + JetPack 7.2 |

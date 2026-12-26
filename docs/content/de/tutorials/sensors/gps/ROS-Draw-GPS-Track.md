@@ -7,11 +7,11 @@ description: "ROS: GPS-Spur in Echtzeit zeichnen und mit RViz2 anzeigen, mit Imp
 
 **Diese Funktion zeichnet die Echtzeit-GPS-Dateninformationen und zeigt sie in rviz2 an.**
 
-#### 1. Implementierungsprinzip
+## 1. Implementierungsprinzip
 
 Eine direkte Visualisierung der GPS-Informationen ist nicht möglich; wir müssen das Koordinatensystem umrechnen und die GPS-Spur vom WGS-84-Koordinatensystem (Längen- und Breitengrad) in das reale xyz-Koordinatensystem umwandeln. Mit den realen xyz-Koordinaten können wir den Pfad über rviz2 anzeigen und so die GPS-Spur simulieren. Die Spur ergibt sich, indem die Position jeder gps-Koordinate relativ zur ersten Koordinate kumuliert und dann aufsummiert wird.
 
-#### 2. Startschritte
+## 2. Startschritte
 
 Geben Sie im Terminal ein,
 
@@ -25,7 +25,7 @@ In der von rviz2 angezeigten Oberfläche können wir sehen, dass sich die grüne
 
 ![Abb. 2](../../../../../public/images/tutorials/sensors/gps/ROS-Draw-GPS-Track/2.png)
 
-#### 3. Analyse des launch-Codes
+## 3. Analyse des launch-Codes
 
 ```python
 from launch import LaunchDescription

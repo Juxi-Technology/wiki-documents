@@ -25,7 +25,7 @@ description: "训练与推理:选择数据集与策略类型(通常先试 ACT),�
 
 ### 本地还是云端
 
-| | 本地 | Hugging Face 云端任务 |
+| 项目 | 本地 | Hugging Face 云端任务 |
 |---|---|---|
 | 需要 | 本机有 GPU | 可用的 Hugging Face 账号 |
 | 速度 | 看你的 GPU | 按任务选固定机型 |

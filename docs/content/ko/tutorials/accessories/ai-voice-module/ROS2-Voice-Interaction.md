@@ -7,13 +7,13 @@ description: "AI 음성 인터랙션 모듈 ROS2 음성 인터랙션 — Ubuntu 
 
 ## 1、환경 준비
 
-#### 시스템 요구 사항
+### 시스템 요구 사항
 
 - **운영 체제**: Ubuntu 22.04
 
 - **ROS2 버전**: Humble
 
-#### 의존성 라이브러리 설치
+### 의존성 라이브러리 설치
 
 ```Bash
 # 1. 소스 업데이트
@@ -37,7 +37,7 @@ sudo apt install python3-smbus2 i2c-tools -y
 
 AI 음성 인터랙션 모듈은 다음 세 가지 배선 방식을 지원합니다.
 
-#### 자동 감지 메커니즘
+### 자동 감지 메커니즘
 
 ROS2 노드는 시작할 때 다음 순서에 따라 배선 방식을 자동 감지합니다.
 
@@ -53,19 +53,19 @@ ROS2 노드는 시작할 때 다음 순서에 따라 배선 방식을 자동 감
 
 ## 3、IIC 프로토콜 설명
 
-#### IIC 슬레이브 설정
+### IIC 슬레이브 설정
 
-#### 레지스터 정의
+### 레지스터 정의
 
 ---
 
 ## 4、시리얼 포트 프로토콜 설명 (Type-C / UART)
 
-#### 프레임 형식
+### 프레임 형식
 
 각 프레임은 **5바이트** 로 고정됩니다.
 
-#### 보드레이트
+### 보드레이트
 
 **115200** bps 로 고정됩니다.
 
@@ -73,20 +73,20 @@ ROS2 노드는 시작할 때 다음 순서에 따라 배선 방식을 자동 감
 
 ## 5、작업 공간 및 디렉터리 구조 생성
 
-#### 디렉터리 생성
+### 디렉터리 생성
 
 ```Bash
 mkdir -p ~/juxi_speech_ws/src
 cd ~/juxi_speech_ws/src
 ```
 
-#### ROS2 기능 패키지 생성
+### ROS2 기능 패키지 생성
 
 ```Bash
 ros2 pkg create --build-type ament_python juxi_voice --license MIT
 ```
 
-#### 최종 디렉터리 구조
+### 최종 디렉터리 구조
 
 ```Bash
 ~/juxi_speech_ws/
@@ -110,7 +110,7 @@ ros2 pkg create --build-type ament_python juxi_voice --license MIT
 
 ## 6、파일 내용 및 배치
 
-#### 파일 1: `voice_node.py` (음성 제어 노드)
+### 파일 1: `voice_node.py` (음성 제어 노드)
 
 **위치**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/voice_node.py`
 
@@ -143,7 +143,7 @@ def detect_connection(logger):
 
 (전체 코드는 프로젝트에서 제공하는 `voice_node.py` 파일을 참조하십시오)
 
-#### 파일 2: `rviz_control.py` (RViz 제어 노드)
+### 파일 2: `rviz_control.py` (RViz 제어 노드)
 
 **위치**: `~/juxi_speech_ws/src/juxi_voice/juxi_voice/rviz_control.py`
 
@@ -151,7 +151,7 @@ def detect_connection(logger):
 
 (전체 코드는 프로젝트에서 제공하는 `rviz_control.py` 파일을 참조하십시오)
 
-#### 파일 3: `setup.py` 수정
+### 파일 3: `setup.py` 수정
 
 **위치**: `~/juxi_speech_ws/src/juxi_voice/setup.py`
 
@@ -168,14 +168,14 @@ entry_points={
 
 ## 7、빌드 및 실행
 
-#### 빌드
+### 빌드
 
 ```Bash
 cd ~/juxi_speech_ws
 colcon build --symlink-install
 ```
 
-#### 환경 변수
+### 환경 변수
 
 ```Bash
 source ~/juxi_speech_ws/install/setup.bash
@@ -183,7 +183,7 @@ source ~/juxi_speech_ws/install/setup.bash
 echo "source ~/juxi_speech_ws/install/setup.bash" >> ~/.bashrc
 ```
 
-#### 권한 설정
+### 권한 설정
 
 ```Bash
 # I2C 권한
@@ -197,7 +197,7 @@ sudo usermod -aG dialout $USER
 sudo usermod -aG i2c $USER
 ```
 
-#### 노드 실행 (터미널 3개)
+### 노드 실행 (터미널 3개)
 
 **터미널 1**: 음성 노드
 
@@ -260,11 +260,11 @@ rviz2
 
 ## 9、사용 방법
 
-#### 웨이크
+### 웨이크
 
 모듈을 향해 **"你好小犀"** 라고 말합니다 → 모듈이 "我在" 라고 응답합니다
 
-#### 명령 전송
+### 명령 전송
 
 - "小车前进" → 사각형 전진
 
@@ -276,7 +276,7 @@ rviz2
 
 - "显示电量" → 배터리 텍스트
 
-#### 호스트에서 재생 트리거
+### 호스트에서 재생 트리거
 
 ```Bash
 # 수동 재생

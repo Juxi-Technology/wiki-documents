@@ -14,9 +14,8 @@ El sensor de actitud IMU de alta precisión integra un **procesador 32 bits de a
 
 ## 1. Descripción general de versiones
 
-| Comparación de rendimiento |                                                     |                                                              |                                                              |
+| Comparación de rendimiento | 6 ejes | 9 ejes | 10 ejes |
 | -------------------------- | --------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-|                            | 6 ejes                                              | 9 ejes                                                       | 10 ejes                                                      |
 | Procesador 32 bits de alto rendimiento | √                                            | √                                                            | √                                                            |
 | Giroscopio 3 ejes          | √                                                    | √                                                            | √                                                            |
 | Acelerómetro 3 ejes        | √                                                    | √                                                            | √                                                            |
@@ -42,9 +41,8 @@ El sensor de actitud IMU de alta precisión integra un **procesador 32 bits de a
 
 ## 2. Parámetros del producto
 
-| Parámetros del producto    |                                                              |
+| Parámetros del producto | Notas |
 | -------------------------- | ------------------------------------------------------------ |
-|                            | Notas                                                        |
 | Velocidad de baudios serie | 115200bps                                                    |
 | Frecuencia de salida serie | 25Hz por defecto, ajustable de 10Hz a 100Hz                  |
 | Frecuencia de reloj IIC    | 100KHz                                                       |
@@ -74,7 +72,7 @@ Parámetros de rendimiento de datos IMU
 
 Parámetros de rendimiento de datos de navegación
 
-| Parámetro                          | Valor típico |                 |
+| Parámetro | Valor típico | Valor |
 | ---------------------------------- | ------------ | --------------- |
 | Ángulo de cabeceo/alabeo (colocación horizontal) | Rango | X:±180°, Y:±90° |
 | Precisión                          | 0.0055°      |                 |

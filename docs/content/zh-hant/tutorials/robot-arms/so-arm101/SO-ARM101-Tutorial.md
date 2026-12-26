@@ -822,19 +822,19 @@ lerobot-rollout \
 
 以 AutoDL算力雲 爲例， www.autodl.com ，註冊登錄充值餘額
 
-#### **1.點擊“算力市場”，選擇需要的顯卡，儘量選多核心**
+### **1.點擊“算力市場”，選擇需要的顯卡，儘量選多核心**
 
 ![1.點擊“算力市場”，選擇需要的顯卡，儘量選多核心 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/8.png)
 
-#### **2.選擇“按量計費”，基礎鏡像選擇“Miniconda/conda3/3.8(ubuntu20.04)/11.8”，點擊“立即創建”**
+### **2.選擇“按量計費”，基礎鏡像選擇“Miniconda/conda3/3.8(ubuntu20.04)/11.8”，點擊“立即創建”**
 
 ![2.選擇“按量計費”，基礎鏡像選擇“Miniconda/conda3/3.8ubuntu20.04/11.8”，點擊“立即創建” – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/9.png)
 
-#### **3.點擊“JupyterLab”進入控制界面，打開終端**
+### **3.點擊“JupyterLab”進入控制界面，打開終端**
 
 ![3.點擊“JupyterLab”進入控制界面，打開終端 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/10.png)
 
-#### **4.初始化conda環境**
+### **4.初始化conda環境**
 
 ```Plain Text
 conda env list
@@ -850,7 +850,7 @@ conda init
 
 ![4.初始化conda環境 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/11.png)
 
-#### **5.關閉此終端，打開新的終端**
+### **5.關閉此終端，打開新的終端**
 
 參考 https://www.autodl.com/docs/network_turbo/
 
@@ -860,7 +860,7 @@ source /etc/network_turbo
 
 ![5.關閉此終端，打開新的終端 – 1](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/12.png)
 
-#### **6.創建lerobot環境**
+### **6.創建lerobot環境**
 
 ```PowerShell
 conda create -y -n lerobot python=3.10
@@ -882,13 +882,13 @@ git clone https://github.com/Juxi-Technology/lerobot.git
 conda install ffmpeg -c conda-forge
 ```
 
-#### **7.進入src目錄下的lerobot，安裝帶有 feetech 電機依賴的 LeRobot：**
+### **7.進入src目錄下的lerobot，安裝帶有 feetech 電機依賴的 LeRobot：**
 
 ```PowerShell
 cd ~/lerobot && pip install -e ".[feetech]"
 ```
 
-#### **8.數據集導入到雲服務器裏**
+### **8.數據集導入到雲服務器裏**
 
 分爲兩種情況，一種是**數據採集 時已上傳數據集到huggingface數據庫裏，一種是**
 
@@ -952,11 +952,11 @@ filezilla
 
 ![8.數據集導入到雲服務器裏 – 11](../../../../../public/images/tutorials/robot-arms/so-arm101/SO-ARM101-Tutorial/23.png)
 
-#### 9.數據集訓練
+### 9.數據集訓練
 
 參考本教程的 [E.數據集訓練及評估](https://juxitech.feishu.cn/docx/QdDydq66zoqeHWxRSk8cAKHynue#doxcnxPAaGMZNAXH0fIR5OFkgRf)，在雲服務器中運行訓練命令
 
-#### 10.模型文件導出
+### 10.模型文件導出
 
 訓練完成後，將對應train目錄下的訓練模型導出
 

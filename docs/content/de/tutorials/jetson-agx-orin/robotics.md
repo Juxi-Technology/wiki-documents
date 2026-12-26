@@ -61,7 +61,7 @@ Nebensache.
 Die Entscheidung, auf die es wirklich ankommt, ist die Wahl der
 **ROS-2-Distribution**:
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| Element | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | Veröffentlicht | 2026-08-18 | 2026-09-21 |
 | ROS-2-Distribution | **Jazzy** — das Standard-Release von Ubuntu 24.04 | **Lyrical Luth** — NVIDIA baut die ROS-2-Noble-Pakete selbst und stellt sie über sein Buildfarm-CDN bereit |

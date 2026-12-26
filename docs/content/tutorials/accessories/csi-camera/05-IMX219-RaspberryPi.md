@@ -5,13 +5,13 @@ description: "IMX219 CSI camera on Raspberry Pi: enable the camera with raspi-co
 
 # IMX219 on Raspberry Pi
 
-##### 1. First, use the "ls" command to check whether the vchiq device node exists: enter ls /dev
+## 1. First, use the "ls" command to check whether the vchiq device node exists: enter ls /dev
 
 ![Image 1](../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/1.png)
 
 If it does not exist, there may be a problem with the kernel or the device hardware; you can try reflashing the system or replacing the hardware.
 
-##### 2. Run the "sudo raspi-config" command to enable the Raspberry Pi CSI camera
+## 2. Run the "sudo raspi-config" command to enable the Raspberry Pi CSI camera
 
 ![Image 2](../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/2.png)
 
@@ -23,7 +23,7 @@ If it does not exist, there may be a problem with the kernel or the device hardw
 
 Then exit and enter the command sudo reboot to restart the Raspberry Pi
 
-##### 3. Enter "vcgencmd get_camera" to check whether the current camera and enablement are available
+## 3. Enter "vcgencmd get_camera" to check whether the current camera and enablement are available
 
 ![Image 6](../../../../public/images/tutorials/accessories/csi-camera/05-IMX219-RaspberryPi/6.png)
 

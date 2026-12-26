@@ -9,7 +9,7 @@ description: "I²C で本モジュールを MicroDuck の胴体 IMU として使
 
 ## 状態
 
-| | |
+| 項目 | 値 |
 |---|---|
 | IMU データ経路：サンプリング・デコード・観測スロット | **実機で検証済み** |
 | MicroDuck ランタイム（`robotd`）への組み込み | **統合フェーズで対応予定** |
@@ -22,7 +22,7 @@ description: "I²C で本モジュールを MicroDuck の胴体 IMU として使
 
 ## 配線
 
-| | |
+| 項目 | 値 |
 |---|---|
 | モジュール | ICM-42670-P、I²C スレーブ **0x23** |
 | ピン | GND / 3V3 / SDA / SCL |
@@ -46,7 +46,7 @@ cargo run -p duck-control --example imu_probe -- /dev/i2c-7 20
 cargo run -p duck-control --example imu_to_observation -- /dev/i2c-7 20
 ```
 
-| 期待値 | |
+| 期待値 | 値 |
 |---|---|
 | サンプルレート | 約 100 Hz、読み取り失敗ゼロ |
 | 2 つ目のコマンド | `obs[0..3]`（ジャイロ）、`obs[3..6]`（重力）、関節ブロックの**不一致ゼロ** |

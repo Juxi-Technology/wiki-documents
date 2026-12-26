@@ -7,7 +7,6 @@ description: "Erro de localização no mapa — entender os sistemas de coordena
 
 # Erro de localização no mapa
 
-[toc]
 
 ## Introdução
 
@@ -15,14 +14,17 @@ As coordenadas usadas pelo 腾讯 e pelo 高德地图 são diferentes das coorde
 
 ## Introdução aos sistemas de coordenadas comuns
 
-    WGS-84(GPS)
-    Padrão internacional; geralmente, as coordenadas obtidas de dispositivos GPS do padrão internacional são WGS-84, e é o sistema de coordenadas usado por provedores de mapas internacionais.
-    
-    GCJ-02
-    Padrão chinês, sistema de coordenadas publicado em 2002 pelo Serviço Nacional de Cartografia da China. Também é chamado de “coordenadas de Marte”. Na China, é obrigatório usar pelo menos o “GCJ-02” para a primeira criptografia da localização geográfica. Por exemplo, 谷歌中国, 高德 e 腾讯 usam este sistema de coordenadas.
-    
-    BD-09
-    Padrão 百度, realiza uma segunda criptografia com base no “GCJ-02”.
+**WGS-84(GPS)**
+
+Padrão internacional; geralmente, as coordenadas obtidas de dispositivos GPS do padrão internacional são WGS-84, e é o sistema de coordenadas usado por provedores de mapas internacionais.
+
+**GCJ-02**
+
+Padrão chinês, sistema de coordenadas publicado em 2002 pelo Serviço Nacional de Cartografia da China. Também é chamado de “coordenadas de Marte”. Na China, é obrigatório usar pelo menos o “GCJ-02” para a primeira criptografia da localização geográfica. Por exemplo, 谷歌中国, 高德 e 腾讯 usam este sistema de coordenadas.
+
+**BD-09**
+
+Padrão 百度, realiza uma segunda criptografia com base no “GCJ-02”.
 
 ![Imagem 1](../../../../../public/images/tutorials/sensors/gps/Map-Location-Error/1.png)
 

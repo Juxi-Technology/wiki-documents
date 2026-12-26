@@ -12,7 +12,7 @@ description: "高精度 IMU 姿勢センサーの ROS1 応用チュートリア�
 
 **ROS1バージョン：noetic**
 
-### ROS1環境設定
+## ROS1環境設定
 
 1. **ROS1インストールソースの設定**
 
@@ -49,7 +49,7 @@ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### デバイスを仮想マシンに接続
+## デバイスを仮想マシンに接続
 
 1. **デバイスの確認**
 
@@ -93,7 +93,7 @@ ll /dev/imu-serial
 sudo usermod -aG dialout ash
 ```
 
-### 準備済みの圧縮パッケージのインポート
+## 準備済みの圧縮パッケージのインポート
 
 1. **飞书の同级ディレクトリにあります**[IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb)
 
@@ -111,7 +111,7 @@ pip install -e .
 python setup.py install
 ```
 
-### python関連ライブラリのインストール
+## python関連ライブラリのインストール
 
 ```PowerShell
 sudo pip3 install pyserial
@@ -125,7 +125,7 @@ sudo apt-get install ros-noetic-imu-filter-madgwick
 sudo apt-get install ros-noetic-rviz-imu-plugin
 ```
 
-### ROS1プロジェクトの構築
+## ROS1プロジェクトの構築
 
 1. **/homeディレクトリで新しいターミナルを開き、ros1ワークスペースを作成**
 
@@ -156,7 +156,7 @@ source ~/imu_ros1/devel/setup.bash
 source ~/.bashrc
 ```
 
-### ROS1ノードの起動
+## ROS1ノードの起動
 
 1. **ターミナルを開き、roscoreを入力してノードを起動**
 
@@ -188,7 +188,7 @@ cd ~/imu_ros1
 rosrun IMU_ROS1 imu_driver.py
 ```
 
-### IMUデータの出力
+## IMUデータの出力
 
 1. **新しいターミナルを開き、imuトピックを確認**
 
@@ -206,7 +206,7 @@ rostopic echo /imu/data_raw
 rostopic echo /imu/mag
 ```
 
-### RViz可視化
+## RViz可視化
 
 1. **コマンドを実行してrvizを起動**
 
@@ -214,7 +214,7 @@ rostopic echo /imu/mag
 roslaunch IMU_ROS1 imu_display.launch
 ```
 
-### よくある質問
+## よくある質問
 
 1. ノード起動時に失敗する場合は、以下のコマンドを試してください
 

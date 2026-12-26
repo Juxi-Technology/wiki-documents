@@ -80,7 +80,7 @@ Drag the extracted files onto Jetson via MobaXterm software.
 
 ## 4. View IMU data
 
-**Enter the ~/IMU_Library directory and run the IMU_Serial_Library.py file **
+**Enter the ~/IMU_Library directory and run the IMU_Serial_Library.py file**
 
 ```PowerShell
 cd ~/IMU_ROS2/IMU_Library
@@ -95,7 +95,7 @@ Note: The above is the data reading for a 10-axis IMU. The 6-axis has no Magneto
 
 ## **5. IMU Calibration**
 
-**Enter the ~/IMU_Library directory and run the imu_calibration_tool.py file **
+**Enter the ~/IMU_Library directory and run the imu_calibration_tool.py file**
 
 ```PowerShell
 cd ~/IMU_Library

@@ -7,7 +7,6 @@ description: "Kartenpositionsfehler verstehen: Koordinatensysteme von BeiDou, Te
 
 # Kartenpositionsfehler
 
-[toc]
 
 ## Vorwort
 
@@ -15,14 +14,17 @@ Die von Tencent und Amap verwendeten Koordinaten unterscheiden sich von den Koor
 
 ## Vorstellung der gebräuchlichen Koordinatensysteme
 
-    WGS-84(GPS)
-    Internationaler Standard. Die von international standardisierten GPS-Geräten ermittelten Koordinaten sind in der Regel WGS-84; ebenso das von internationalen Kartenanbietern verwendete Koordinatensystem.
-    
-    GCJ-02
-    Chinesischer Standard, ein von der nationalen Vermessungsbehörde im Jahr 2002 veröffentlichtes Koordinatensystem. Auch „Mars-Koordinaten“ genannt. In China muss die geografische Position mindestens einmal mit „GCJ-02“ verschlüsselt werden. Zum Beispiel verwenden Google China, Amap und Tencent dieses Koordinatensystem.
-    
-    BD-09
-    Baidu-Standard, eine sekundäre Verschlüsselung auf Basis von „GCJ-02“.
+**WGS-84(GPS)**
+
+Internationaler Standard. Die von international standardisierten GPS-Geräten ermittelten Koordinaten sind in der Regel WGS-84; ebenso das von internationalen Kartenanbietern verwendete Koordinatensystem.
+
+**GCJ-02**
+
+Chinesischer Standard, ein von der nationalen Vermessungsbehörde im Jahr 2002 veröffentlichtes Koordinatensystem. Auch „Mars-Koordinaten“ genannt. In China muss die geografische Position mindestens einmal mit „GCJ-02“ verschlüsselt werden. Zum Beispiel verwenden Google China, Amap und Tencent dieses Koordinatensystem.
+
+**BD-09**
+
+Baidu-Standard, eine sekundäre Verschlüsselung auf Basis von „GCJ-02“.
 
 ![Abb. 1](../../../../../public/images/tutorials/sensors/gps/Map-Location-Error/1.png)
 

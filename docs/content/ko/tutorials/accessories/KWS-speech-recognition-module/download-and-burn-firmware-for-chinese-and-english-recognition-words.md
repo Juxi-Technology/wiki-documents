@@ -13,33 +13,33 @@ description: "중문·영문 인식어 펌웨어 다운로드 및 굽기 가이�
 
 ## [启英泰伦 음성 AI 플랫폼](https://aiplatform.chipintelli.com/home/index.html) 진입
 
-#### 启英泰伦 공식 사이트 계정 등록
+### 启英泰伦 공식 사이트 계정 등록
 
-#### 상단 메뉴 "平台功能" 클릭, "产品固件及SDK深度开发" 선택
+### 상단 메뉴 "平台功能" 클릭, "产品固件及SDK深度开发" 선택
 
 ![상단 메뉴 "平台功能" 클릭, "产品固件及SDK深度开发" 선택 – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/1.png)
 
 ---
 
-#### "离线语音识别大模型应用" 클릭
+### "离线语音识别大模型应用" 클릭
 
 ![상단 메뉴 "平台功能" 클릭, "产品固件及SDK深度开发" 선택 – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/2.png)
 
 ---
 
-#### "语音识别固件及SDK开发" 클릭
+### "语音识别固件及SDK开发" 클릭
 
 !["语音识别固件及SDK开发" 클릭 – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/3.png)
 
 ---
 
-#### 새 프로젝트 생성
+### 새 프로젝트 생성
 
 !["语音识别固件及SDK开发" 클릭 – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/4.png)
 
 ---
 
-#### 제품 정보 입력
+### 제품 정보 입력
 
 1. **제품 이름:** 자신의 이름 규칙대로 하면 됩니다
 
@@ -59,7 +59,7 @@ description: "중문·영문 인식어 펌웨어 다운로드 및 굽기 가이�
 
 ---
 
-#### 펌웨어 정보 선택
+### 펌웨어 정보 선택
 
 > 여기서 중국어 또는 영어를 선택할 수 있습니다
 >
@@ -80,13 +80,13 @@ description: "중문·영문 인식어 펌웨어 다운로드 및 굽기 가이�
 
 ---
 
-#### 펌웨어 구성
+### 펌웨어 구성
 
 ![펌웨어 구성 – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/7.png)
 
 ---
 
-#### 웨이크워드 펌웨어 다운로드
+### 웨이크워드 펌웨어 다운로드
 
 1. 업로드 - 해당 언어의 웨이크워드 표 선택
 
@@ -108,7 +108,7 @@ description: "중문·영문 인식어 펌웨어 다운로드 및 굽기 가이�
 
 ## 음성 모듈 펌웨어 굽기
 
-#### 음성 모듈 굽기 소프트웨어 압축 패키지 다운로드
+### 음성 모듈 굽기 소프트웨어 압축 패키지 다운로드
 
 음성 모듈 펌웨어 굽기 소프트웨어.7z
 
@@ -134,9 +134,9 @@ description: "중문·영문 인식어 펌웨어 다운로드 및 굽기 가이�
 
 ![음성 모듈 굽기 소프트웨어 압축 패키지 다운로드 – 5](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/14.png)
 
-#### 완료 후 왼쪽의 다른 튜토리얼로 이동할 수 있습니다
+### 완료 후 왼쪽의 다른 튜토리얼로 이동할 수 있습니다
 
-#### 여기에 준비된 펌웨어 자료가 있어 바로 굽기 가능합니다
+### 여기에 준비된 펌웨어 자료가 있어 바로 굽기 가능합니다
 
 CI1302_中文_单麦_V00681_UART0_115200_2M.bin
 

@@ -5,7 +5,7 @@ description: "（1）建立好工作空间后，把文件夹gpssrc文件夹里�
 
 # ROS:使用前准备
 
-#### 1、GPS模块编译说明
+## 1、GPS模块编译说明
 
 （1）建立好工作空间后，把文件夹gps_src文件夹里的内容复制到工作空间的src里边，然后利用colcon build编译，没有出现错误表示编译通过；
 
@@ -28,7 +28,7 @@ source install/setup.bash
 - imu_gps_localization：IMU与GPS数据融合功能
 - gps_goal：转换经纬度数据成Nav2目标导航数据
 
-#### 2、绑定GPS端口
+## 2、绑定GPS端口
 
 GPS模块通过串口与电脑或者主控连接，因此我们需要给GPS绑定好端口，以免端口号的问题导致GPS模块不能被电脑或者主控识别出来。
 

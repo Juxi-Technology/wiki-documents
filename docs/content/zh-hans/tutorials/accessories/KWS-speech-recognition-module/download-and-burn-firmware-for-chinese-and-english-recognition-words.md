@@ -14,33 +14,33 @@ description: "模块出厂已经烧录语音识别功能固件，资料附件里
 
 ## 进入[启英泰伦语音AI平台](https://aiplatform.chipintelli.com/home/index.html)
 
-#### 注册启英泰伦官网账号
+### 注册启英泰伦官网账号
 
-#### 点击顶部菜单“平台功能”，选择“产品固件及SDK深度开发”
+### 点击顶部菜单“平台功能”，选择“产品固件及SDK深度开发”
 
 ![点击顶部菜单“平台功能”，选择“产品固件及SDK深度开发” – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/1.png)
 
 ---
 
-#### 点击“离线语音识别大模型应用”
+### 点击“离线语音识别大模型应用”
 
 ![点击顶部菜单“平台功能”，选择“产品固件及SDK深度开发” – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/2.png)
 
 ---
 
-#### 点击“语音识别固件及SDK开发”
+### 点击“语音识别固件及SDK开发”
 
 ![点击“语音识别固件及SDK开发” – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/3.png)
 
 ---
 
-#### 新建项目
+### 新建项目
 
 ![点击“语音识别固件及SDK开发” – 2](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/4.png)
 
 ---
 
-#### 产品信息填写
+### 产品信息填写
 
 1. **产品名称：**按自己名称规则来即可
 
@@ -60,7 +60,7 @@ description: "模块出厂已经烧录语音识别功能固件，资料附件里
 
 ---
 
-#### 固件信息选择
+### 固件信息选择
 
 > 在这里可以选择中文或者英文
 > 
@@ -82,13 +82,13 @@ description: "模块出厂已经烧录语音识别功能固件，资料附件里
 
 ---
 
-#### 固件配置
+### 固件配置
 
 ![固件配置 – 1](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/7.png)
 
 ---
 
-#### 下载唤醒词固件
+### 下载唤醒词固件
 
 1. 上传-选择对应语言的唤醒词表格
 
@@ -110,7 +110,7 @@ description: "模块出厂已经烧录语音识别功能固件，资料附件里
 
 ## 语音模块烧录固件
 
-#### 下载语音模块烧录软件压缩包
+### 下载语音模块烧录软件压缩包
 
 语音模块固件烧录软件.7z
 
@@ -138,9 +138,9 @@ description: "模块出厂已经烧录语音识别功能固件，资料附件里
 
 ![下载语音模块烧录软件压缩包 – 5](../../../../../public/images/tutorials/accessories/KWS-speech-recognition-module/download-and-burn-firmware-for-chinese-and-english-recognition-words/14.png)
 
-#### 完成后可移步到左侧对应的其他教程
+### 完成后可移步到左侧对应的其他教程
 
-#### 这里有准备好的固件资料，可直接烧录
+### 这里有准备好的固件资料，可直接烧录
 
 CI1302_中文_单麦_V00681_UART0_115200_2M.bin
 

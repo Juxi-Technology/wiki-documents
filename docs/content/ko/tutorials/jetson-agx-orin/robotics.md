@@ -57,7 +57,7 @@ Orin*을 *JetPack 7.2*(128+ GB NVMe SSD)와 함께 표시합니다. NVIDIA는 �
 
 실제로 중요한 결정은 어떤 **ROS 2 배포판**을 채택하느냐입니다:
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| 항목 | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | 릴리스 | 2026-08-18 | 2026-09-21 |
 | ROS 2 배포판 | **Jazzy** — Ubuntu 24.04의 표준 릴리스 | **Lyrical Luth** — NVIDIA가 ROS 2 Noble 패키지를 직접 빌드해 자체 buildfarm CDN에서 제공 |

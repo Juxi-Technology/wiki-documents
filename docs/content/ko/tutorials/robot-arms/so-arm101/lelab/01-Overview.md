@@ -30,7 +30,7 @@ LeRobot은 라이브러리입니다 — 로봇 드라이버, 데이터셋 형식
 
 ## 요구 사항
 
-| | |
+| 항목 | 값 |
 |---|---|
 | Robot | **SO-101 leader + follower arms** — 유일하게 지원되는 구성 |
 | Computer | Linux, macOS 또는 Windows |

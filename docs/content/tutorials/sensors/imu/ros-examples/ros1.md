@@ -12,7 +12,7 @@ description: "IMU ROS1 application tutorial: set up ROS Noetic on Ubuntu 20.04 a
 
 **ROS1 version: noetic**
 
-### ROS1 environment setup
+## ROS1 environment setup
 
 1. **Set up the ROS1 installation source**
 
@@ -49,7 +49,7 @@ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### Connect the device to the VM
+## Connect the device to the VM
 
 1. **Check the device**
 
@@ -93,7 +93,7 @@ ll /dev/imu-serial
 sudo usermod -aG dialout ash
 ```
 
-### Import the prepared archive
+## Import the prepared archive
 
 1. **Available in the same Feishu directory**: [IMU_ROS1.zip](https://juxitech.feishu.cn/wiki/BcWGwW2yDiXex9k6qjTcleTvnPb)
 
@@ -111,7 +111,7 @@ pip install -e .
 python setup.py install
 ```
 
-### Install Python libraries
+## Install Python libraries
 
 ```PowerShell
 sudo pip3 install pyserial
@@ -125,7 +125,7 @@ sudo apt-get install ros-noetic-imu-filter-madgwick
 sudo apt-get install ros-noetic-rviz-imu-plugin
 ```
 
-### Build the ROS1 project
+## Build the ROS1 project
 
 1. **Open a new terminal in /home and create a ros1 workspace**
 
@@ -158,7 +158,7 @@ source ~/imu_ros1/devel/setup.bash
 source ~/.bashrc
 ```
 
-### Start the ROS1 nodes
+## Start the ROS1 nodes
 
 1. **Open a terminal and enter roscore to start the node**
 
@@ -193,7 +193,7 @@ cd ~/imu_ros1
 rosrun IMU_ROS1 imu_driver.py
 ```
 
-### IMU data output
+## IMU data output
 
 1. **Open a new terminal and list the imu topics**
 
@@ -212,7 +212,7 @@ rostopic echo /imu/data_raw
 rostopic echo /imu/mag
 ```
 
-### RViz visualization
+## RViz visualization
 
 1. **Run the command to start rviz**
 
@@ -220,7 +220,7 @@ rostopic echo /imu/mag
 roslaunch IMU_ROS1 imu_display.launch
 ```
 
-### FAQ
+## FAQ
 
 1. If the node fails to start, try the following commands
 

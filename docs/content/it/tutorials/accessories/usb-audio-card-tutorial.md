@@ -324,7 +324,7 @@ CONFIG_SND_USB_CAIAQ=y
 sudo modprobe snd_usb_audio
 ```
 
-##### Passo 2: installare gli strumenti audio di base (assenti di default nella versione ridotta)
+### Passo 2: installare gli strumenti audio di base (assenti di default nella versione ridotta)
 
 I sistemi ridotti di solito non hanno `alsa-utils`; vanno installati manualmente:
 
@@ -335,7 +335,7 @@ sudo apt update && sudo apt install -y alsa-utils usbutils
 # Senza rete: scaricare il pacchetto offline di alsa-utils e installarlo con dpkg -i
 ```
 
-##### Passo 3: verificare il riconoscimento e il funzionamento della scheda audio USB
+### Passo 3: verificare il riconoscimento e il funzionamento della scheda audio USB
 
 1. Inserire la scheda audio USB e verificare il riconoscimento:
 
@@ -356,7 +356,7 @@ Se nell'output compare una voce `card X` relativa a `USB Audio`, il riconoscimen
 speaker-test -c 2 -D plughw:X,0
 ```
 
-##### Passo 4: (facoltativo) installare un servizio audio (per desktop / riproduzione in background)
+### Passo 4: (facoltativo) installare un servizio audio (per desktop / riproduzione in background)
 
 Per riprodurre in background o con ambiente desktop, nelle versioni ridotte serve un servizio audio aggiuntivo:
 
@@ -368,7 +368,7 @@ sudo apt install -y pulseaudio
 sudo apt install -y pipewire pipewire-alsa
 ```
 
-#### Problemi comuni dei sistemi ridotti e soluzioni
+### Problemi comuni dei sistemi ridotti e soluzioni
 
 **1. Permessi insufficienti: l'utente normale non può accedere alla scheda audio**
 

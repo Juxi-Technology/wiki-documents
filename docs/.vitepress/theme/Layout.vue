@@ -21,11 +21,30 @@ const showPurchase = computed(() => !page.value.relativePath.endsWith('index.md'
 const is404 = computed(() => page.value.isNotFound === true || /404/.test(page.value.relativePath))
 
 let stopCtaTracking
+let stopFooterFix
 onMounted(() => {
   stopCtaTracking = installCtaTracking()
+  // VitePress 的文档页脚是 <footer> 且位于 <main> 外，会与全站 <footer> 构成两个 contentinfo。
+  // 将其标为 presentation，并把编辑/更新时间信息包进带名称的 region；prev/next 本身是 nav。
+  // 全站 Layout 持久存在，SPA 换页后文档页脚会重建，故用 MutationObserver 维持该语义。
+  const fixDocFooter = () => {
+    document.querySelectorAll('footer.VPDocFooter').forEach((f) => {
+      if (f.getAttribute('role') !== 'presentation') f.setAttribute('role', 'presentation')
+      const edit = f.querySelector('.edit-info')
+      if (edit && edit.getAttribute('role') !== 'region') {
+        edit.setAttribute('role', 'region')
+        edit.setAttribute('aria-label', 'Page footer')
+      }
+    })
+  }
+  fixDocFooter()
+  const observer = new MutationObserver(fixDocFooter)
+  observer.observe(document.body, { childList: true, subtree: true })
+  stopFooterFix = () => observer.disconnect()
 })
 onUnmounted(() => {
   stopCtaTracking?.()
+  stopFooterFix?.()
 })
 </script>
 

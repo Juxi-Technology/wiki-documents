@@ -38,14 +38,14 @@ const pref = computed(() => {
         <p class="sf-tagline">{{ t.tagline }}</p>
       </div>
       <div class="sf-col">
-        <h4>{{ t.docs }}</h4>
+        <p class="sf-title">{{ t.docs }}</p>
         <a :href="withBase(pref + 'tutorials/')">{{ t.tut }}</a>
         <a :href="withBase(pref + 'products/')">{{ t.prod }}</a>
         <a :href="withBase(pref + 'topics/')">{{ t.topic }}</a>
         <a :href="withBase(pref + 'downloads/')">{{ t.dl }}</a>
       </div>
       <div class="sf-col">
-        <h4>{{ t.community }}</h4>
+        <p class="sf-title">{{ t.community }}</p>
         <a :href="withBase(pref + 'community/')">{{ t.communityItem }}</a>
         <a :href="withBase(pref + 'about/')">{{ t.aboutItem }}</a>
         <a href="https://github.com/Juxi-Technology/" target="_blank" rel="noopener">GitHub</a>
@@ -53,7 +53,7 @@ const pref = computed(() => {
         <a href="https://space.bilibili.com/3546906737248821" target="_blank" rel="noopener">Bilibili</a>
       </div>
       <div class="sf-col">
-        <h4>{{ t.support }}</h4>
+        <p class="sf-title">{{ t.support }}</p>
         <a :href="withBase(pref + 'tutorials/faq')">{{ t.faq }}</a>
         <a :href="withBase(pref + 'community/contributing')">{{ t.contributing }}</a>
         <a href="mailto:support@juxitech.com">support@juxitech.com</a>
@@ -96,7 +96,7 @@ const pref = computed(() => {
   max-width: 40ch;
 }
 
-.sf-col h4 {
+.sf-col .sf-title {
   margin: 0 0 10px;
   font-size: 13px;
   font-weight: 700;
@@ -122,7 +122,7 @@ const pref = computed(() => {
   padding: 16px 24px;
   text-align: center;
   font-size: 12px;
-  color: var(--vp-c-text-3);
+  color: var(--vp-c-text-2);
   border-top: 1px solid var(--vp-c-gutter);
 }
 </style>

@@ -9,7 +9,7 @@ This module can replace MicroDuck's trunk IMU — the `imu_to_dxl` board that ri
 
 ## Status
 
-| | |
+| Item | Value |
 |---|---|
 | IMU data path: sampling, decoding, observation slots | **verified on hardware** |
 | MicroDuck runtime (`robotd`) wiring | **planned for the integration phase** |
@@ -22,7 +22,7 @@ That repository is the authoritative version of this page. It carries the exact 
 
 ## Wiring
 
-| | |
+| Item | Value |
 |---|---|
 | Module | ICM-42670-P, I²C slave **0x23** |
 | Pins | GND / 3V3 / SDA / SCL |
@@ -46,7 +46,7 @@ cargo run -p duck-control --example imu_probe -- /dev/i2c-7 20
 cargo run -p duck-control --example imu_to_observation -- /dev/i2c-7 20
 ```
 
-| Expected | |
+| Expected | Value |
 |---|---|
 | Sample rate | ~100 Hz, zero read failures |
 | Second command | zero mismatches in `obs[0..3]` (gyro), `obs[3..6]` (gravity) and the joint blocks |

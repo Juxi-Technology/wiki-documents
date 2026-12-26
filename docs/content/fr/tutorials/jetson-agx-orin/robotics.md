@@ -63,7 +63,7 @@ ordre, et non un ajout après coup.
 La décision qui compte vraiment est celle de la **distribution ROS 2** à
 adopter :
 
-| | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
+| Élément | Isaac ROS **4.6.x** | Isaac ROS **5.0** |
 |---|---|---|
 | Sortie | 2026-08-18 | 2026-09-21 |
 | Distribution ROS 2 | **Jazzy** — l'édition standard d'Ubuntu 24.04 | **Lyrical Luth** — NVIDIA construit elle-même les paquets ROS 2 Noble et les distribue depuis le CDN de sa buildfarm |
