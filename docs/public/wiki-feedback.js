@@ -57,14 +57,35 @@ function mdPath() {
   return rel.endsWith('/') ? rel + 'index.md' : rel + '.md'
 }
 
+// Feedback is only useful on documentation articles. Home pages, section
+// hubs/index pages, product/store pages, community, about and downloads are
+// intentionally excluded.
+function feedbackEligible() {
+  const seg = location.pathname.split('/')[1]
+  let p = location.pathname
+  if (seg && Object.prototype.hasOwnProperty.call(TEXT, seg)) p = p.slice(seg.length + 1) || '/'
+  if (p.endsWith('/')) return false
+  return /^\/(?:tutorials|topics|tech)\/.+/.test(p)
+}
+
 function addFeedback() {
   const doc = document.querySelector('.vp-doc')
-  if (!doc || doc.querySelector('[data-wiki-feedback]') || document.querySelector('.nf-code')) return
+  if (!doc || document.querySelector('.nf-code')) return
+  const existing = document.querySelector('[data-wiki-feedback]')
+  if (!feedbackEligible()) {
+    if (existing) existing.remove()
+    return
+  }
+  if (existing) {
+    if (existing.getAttribute('data-wiki-feedback-for') === location.pathname) return
+    existing.remove()
+  }
   const t = TEXT[localeKey()] || TEXT.en
   addStyle()
   const aside = document.createElement('aside')
   aside.className = 'wiki-feedback'
   aside.setAttribute('data-wiki-feedback', '')
+  aside.setAttribute('data-wiki-feedback-for', location.pathname)
   aside.setAttribute('aria-label', t.q)
   const top = document.createElement('div')
   top.className = 'wiki-feedback__top'
