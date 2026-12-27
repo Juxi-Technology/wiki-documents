@@ -75,3 +75,19 @@
 /it/tutorials/robot-arms/so-arm101/SO-ARM101-7DOF-LeRobot /it/products/so-arm101-7dof 301
 /pt-br/tutorials/robot-arms/so-arm101/SO-ARM101-7DOF-LeRobot /pt-br/products/so-arm101-7dof 301
 /pt-pt/tutorials/robot-arms/so-arm101/SO-ARM101-7DOF-LeRobot /pt-pt/products/so-arm101-7dof 301
+# Legacy flat paths from confirmed 404 events (2026-12-27); route them to the canonical localized pages.
+/de/tutorials/robot-arms/02-environment /de/tutorials/robot-arms/sr-support/02-environment 301
+/es/dev-guide /es/tech/dev-guide 301
+/fr/tutorials/accessories/Jetson-serial-communication /fr/tutorials/accessories/KWS-speech-recognition-module/Jetson-serial-communication 301
+/fr/tutorials/accessories/PC-serial-communication /fr/tutorials/accessories/KWS-speech-recognition-module/PC-serial-communication 301
+/ko/tutorials/accessories/Jetson-Nano-serial-communication /ko/tutorials/accessories/KWS-speech-recognition-module/Jetson-Nano-serial-communication 301
+/ko/tutorials/accessories/Jetson-serial-communication /ko/tutorials/accessories/KWS-speech-recognition-module/Jetson-serial-communication 301
+/pt-pt/tutorials/so-arm101/SO-ARM101-Overhead-Camera-Mount-Installation /pt-pt/tutorials/robot-arms/so-arm101/SO-ARM101-Overhead-Camera-Mount-Installation 301
+/pt-pt/tutorials/so-arm101/lelab/04-Teleoperation /pt-pt/tutorials/robot-arms/so-arm101/lelab/04-Teleoperation 301
+/zh-hans/tutorials/accessories/Jetson-Nano-serial-communication /zh-hans/tutorials/accessories/KWS-speech-recognition-module/Jetson-Nano-serial-communication 301
+/zh-hans/tutorials/ai-voice-module/Custom-Protocol-Entries /zh-hans/tutorials/accessories/ai-voice-module/Custom-Protocol-Entries 301
+/zh-hans/tutorials/esp32-nanocam/Ch01-Environment-Setup /zh-hans/tutorials/accessories/esp32-nanocam/Ch01-Environment-Setup 301
+/zh-hans/tutorials/kvm-switch/07-FAQ-and-Precautions /zh-hans/tutorials/accessories/kvm-switch/07-FAQ-and-Precautions 301
+/zh-hans/tutorials/robot-arms/01-basics /zh-hans/tutorials/robot-arms/sr-support/01-basics 301
+/zh-hans/tutorials/robot-arms/04-assembly /zh-hans/tutorials/robot-arms/sr-support/04-assembly 301
+/zh-hans/tutorials/usb-audio-card-tutorial /zh-hans/tutorials/accessories/usb-audio-card-tutorial 301
