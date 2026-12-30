@@ -46,7 +46,8 @@ npm run check:descriptions  # verify every content page has a non-empty descript
 npm run docs:build    # production build + Pagefind search index (docs/.vitepress/dist)
 npm run docs:preview  # preview production build
 npm run search:index  # rebuild Pagefind index only (normally run by docs:build)
-npm run gen:llms     # regenerate llms-full.txt
+npm run check:dist   # guard dist file count and single-file size before deploy
+npm run gen:llms     # regenerate llms-full-<locale>.txt + the llms-full.txt index
 ```
 
 Homepage category and latest-docs images have pre-generated responsive WebP variants (`*-400.webp` and full-width `.webp`) next to the PNG originals. When replacing a PNG under `docs/public/images/categories/` or `docs/public/images/home-cards/`, regenerate its two WebP files and the small nav logos (`logo-black-96.png`, `logo-white-96.png`, `apple-touch-icon.png`) with Pillow before building.
@@ -58,7 +59,7 @@ VitePress 2.0 alpha clears the remaining Vite/esbuild audit findings and removes
 - **Page views**: Cloudflare Web Analytics site `wiki.juxitech.com` uses the official manual beacon (site token `5e8e…`). `functions/_middleware.js` injects it into HTML responses with `HTMLRewriter` (instead of changing all 4,785 HTML files). Do not also enable the Pages one-click Web Analytics auto-inject, which would double-count.
 - **Custom events**: `docs/.vitepress/theme/analytics.ts` posts `wiki_search` and `wiki_cta`; `docs/public/wiki-feedback.js` (injected into HTML by `functions/_middleware.js`) posts `wiki_feedback` and confirmed `wiki_404` events to `/api/track` (`functions/api/track.js`), a Pages Function that writes to the `juxi_wiki_events` Workers Analytics Engine dataset via the `ANALYTICS_ENGINE` binding in `wrangler.jsonc`. `wiki_404` is accepted only with `label=confirmed` and `value=1`; the script waits 800ms and requires a same-origin HEAD request to return 404 first.
 - **Event fields**: `index1=event`, `blob1=event`, `blob2=page path`, `blob3=search query / CTA target / feedback vote (helpful|not_helpful) / confirmed for 404`, `double1=search result count`, feedback score (+1/-1), or 1 for a confirmed 404 (0 otherwise). Example query: `SELECT blob1 AS event, blob2 AS path, blob3 AS label, count() AS events FROM juxi_wiki_events WHERE timestamp > NOW() - INTERVAL '7' DAY GROUP BY event, path, label ORDER BY events DESC LIMIT 50`.
-- **Pagefind file cap**: `npm run search:index` passes `--max-fragments 100` to keep the deployment under Cloudflare Pages Free's 20,000-file limit (17,265 files for the 4,785-page build; small fragments are bundled).
+- **Pagefind file cap**: `npm run search:index` passes `--max-fragments 100` to keep the deployment under Cloudflare Pages Free's 20,000-file limit (17,368 files for the 4,785-page build on 2026-12-30; small fragments are bundled). `npm run check:dist` enforces the file budget before every deploy.
 - **Page feedback**: `docs/public/wiki-feedback.js` adds a localized helpful/not-helpful bar and "Edit this page" / "Report a doc issue" links to documentation article pages under `/tutorials/`, `/topics/` and `/tech/` (not home/hub, product, community, about or downloads pages), including after SPA navigation. The edit/issue links prefill the page URL and title.
 - No tracking cookies, IP storage, or Baidu analytics are used. The only cookie is the functional `wiki-lang` language preference, set by the language switcher (and mirrored to localStorage). `functions/_middleware.js` reads it (then `Accept-Language`) and 302-redirects the root `/` to the matching locale before HTML is sent; bot user agents and all locale-prefixed routes are never redirected. The old client-side redirect remains as a static-preview fallback.
 
@@ -70,10 +71,33 @@ The production site `wiki.juxitech.com` is hosted on **Cloudflare Pages** (proje
 npm run deploy
 ```
 
-This runs `gen:llms`, builds the site with VitePress and Pagefind, deploys `docs/.vitepress/dist` to Cloudflare Pages, and submits URLs through IndexNow. Sign in to Wrangler first (`npx wrangler login` or set `CLOUDFLARE_API_TOKEN`).
+This runs `gen:llms`, builds the site with VitePress and Pagefind, runs `check:dist`, deploys `docs/.vitepress/dist` to Cloudflare Pages, and submits URLs through IndexNow. Sign in to Wrangler first (`npx wrangler login` or set `CLOUDFLARE_API_TOKEN`).
 
 - **Pushing to `main` does not deploy**: the site has no automatic deployment on push. Run `npm run deploy` manually.
 - **CI checks**: `.github/workflows/ci.yml` runs `npm ci` + `npm run check` on push, pull requests, and manual dispatch. It does not deploy.
+
+## File budget and adding new products
+
+Cloudflare Pages limits (checked 2026-12-30): **20,000 files per site on the Free plan**; paid plans allow **100,000 files** after setting `PAGES_WRANGLER_MAJOR_VERSION=4` in the Pages project ([changelog](https://developers.cloudflare.com/changelog/post/2026-01-23-pages-file-limit-increase/)); the **maximum file size is 25 MiB** ([limits](https://developers.cloudflare.com/pages/platform/limits/)). `_headers`, `_redirects` and `_routes.json` are not counted — the same as the wrangler upload log.
+
+**Current budget** (2026-12-30 build, 4,785 pages, 11 locales): **17,368 files** — assets 10,161 (9,575 JS), Pagefind 1,371, images 1,002, HTML 4,786, downloads 30, plus root files and the 12 `llms-full` files. That leaves **2,632 files** under the Free limit. The HTML is 435 pages × 11 locales plus `404.html`. `llms-full.txt` is now an index linking the 11 `llms-full-<locale>.txt` dumps (1.84–2.41 MiB each); the old all-language dump was 23.4 MiB, close to the 25 MiB per-file limit.
+
+**Marginal cost of new content** (all 11 locales):
+
+- **One page**: 11 HTML + 22 JS (normal and lean page chunk per locale) + Pagefind growth (fragments are bundled in groups; about 3 files) ≈ **36 files**.
+- **One product** with an overview plus five tutorial pages: 66 page instances ≈ **220 files**, plus one file per image (the products hub additionally uses `-400.webp` / `.webp` variants). The current headroom fits roughly **10–12 products** of that size.
+- **A new locale** repeats all 435 pages for that locale: about **1,400 files**. Budget for it separately.
+
+`npm run check:dist` runs inside `npm run deploy` before wrangler. It **fails** when the build exceeds **19,900 files** (100 below the Free limit) or any file exceeds **25 MiB**, and warns at 19,000 files / 20 MiB. After upgrading to a paid plan (and enabling `PAGES_WRANGLER_MAJOR_VERSION=4`), raise the thresholds with `WIKI_MAX_FILES=99900 WIKI_WARN_FILES=95000 npm run deploy` or update the defaults in `scripts/check-dist-budget.mjs`. Do not bypass a failure: the deployment would be rejected or upload would fail.
+
+When the guard trips:
+
+1. Remove or merge placeholder or thin pages. As of 2026-12-30, the 22 `tech/api-reference.md` and `tech/dev-guide.md` pages across 11 locales still say the content is being written.
+2. Upgrade the Pages plan (100,000 files) and raise the guard thresholds.
+3. Move large binaries (`downloads/`, oversized tutorial images) to an R2 public bucket or external host — this solves the **25 MiB per-file** limit and bandwidth, not the file count.
+4. Only as a last resort: split languages or product lines across separate Pages projects/subdomains; that complicates hreflang, search and internal links.
+
+To add a product: write the pages under `docs/content/` (English root plus the 10 locale directories), put shared images under `docs/public/images/`, add the product to `docs/.vitepress/products-data.mjs` (`shop: null` while it is not on sale), then regenerate the hub pages with `node scripts/gen-products-index.mjs`. Run `npm run check` and `npm run deploy`.
 
 ## Contributing
 
