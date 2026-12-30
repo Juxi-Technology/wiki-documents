@@ -72,7 +72,7 @@ precisa de fornecer, consulte o
 
 - **[Início Rápido](/pt-pt/tutorials/jetson-agx-orin/quick-start)** — da caixa a um sistema JetPack 7.2.1 funcional
 - **[Interfaces e Layout de Hardware](/pt-pt/tutorials/jetson-agx-orin/interfaces)** — todas as portas e conectores
-- **[Downloads](/pt-pt/tutorials/jetson-agx-orin/downloads)** — imagens oficiais, ferramentas e ligações de documentação *(página em preparação)*
+- **[Downloads](/pt-pt/tutorials/jetson-agx-orin/downloads)** — imagens oficiais, ferramentas e ligações de documentação
 
 ## Fontes
 

@@ -48,7 +48,7 @@ Jetson AGX Orin 模块与参考载板、Wi-Fi 模块、USB Type-C 电源适配�
 
 - **[快速开始](/zh-hans/tutorials/jetson-agx-orin/quick-start)**——从开箱到跑通 JetPack 7.2.1 系统
 - **[接口与硬件布局](/zh-hans/tutorials/jetson-agx-orin/interfaces)**——每一个端口与连接器
-- **[下载](/zh-hans/tutorials/jetson-agx-orin/downloads)**——官方镜像、工具与文档链接 *(页面整理中)*
+- **[下载](/zh-hans/tutorials/jetson-agx-orin/downloads)**——官方镜像、工具与文档链接
 
 ## 资料来源
 

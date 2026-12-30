@@ -70,7 +70,7 @@ erfahren Sie im **[Schnellstart](/de/tutorials/jetson-agx-orin/quick-start)**.
 
 - **[Schnellstart](/de/tutorials/jetson-agx-orin/quick-start)** — vom Auspacken bis zum lauffähigen JetPack 7.2.1 System
 - **[Schnittstellen & Hardware-Layout](/de/tutorials/jetson-agx-orin/interfaces)** — jeder Port und Steckverbinder
-- **[Downloads](/de/tutorials/jetson-agx-orin/downloads)** — offizielle Images, Tools und Dokumentationslinks *(Seite in Arbeit)*
+- **[Downloads](/de/tutorials/jetson-agx-orin/downloads)** — offizielle Images, Tools und Dokumentationslinks
 
 ## Quellen
 

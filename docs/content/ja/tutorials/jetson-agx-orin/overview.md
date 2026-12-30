@@ -48,7 +48,7 @@ Jetson AGX Orin モジュールとリファレンスキャリアボード、Wi-F
 
 - **[クイックスタート](/ja/tutorials/jetson-agx-orin/quick-start)**——箱を開けてから、JetPack 7.2.1 が動作するシステムを構築するまで
 - **[インターフェースとハードウェアレイアウト](/ja/tutorials/jetson-agx-orin/interfaces)**——すべてのポートとコネクタ
-- **[ダウンロード](/ja/tutorials/jetson-agx-orin/downloads)**——公式イメージ、ツール、ドキュメントへのリンク *(ページ準備中)*
+- **[ダウンロード](/ja/tutorials/jetson-agx-orin/downloads)**——公式イメージ、ツール、ドキュメントへのリンク
 
 ## 参考資料
 

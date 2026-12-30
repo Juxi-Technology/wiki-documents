@@ -67,7 +67,7 @@ yourself, see **[Quick Start](/tutorials/jetson-agx-orin/quick-start)**.
 
 - **[Quick Start](/tutorials/jetson-agx-orin/quick-start)** — from the box to a working JetPack 7.2.1 system
 - **[Interfaces & Hardware Layout](/tutorials/jetson-agx-orin/interfaces)** — every port and connector
-- **[Downloads](/tutorials/jetson-agx-orin/downloads)** — official images, tools, and documentation links *(page in progress)*
+- **[Downloads](/tutorials/jetson-agx-orin/downloads)** — official images, tools, and documentation links
 
 ## Sources
 

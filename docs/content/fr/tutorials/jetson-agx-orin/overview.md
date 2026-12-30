@@ -73,7 +73,7 @@ rapide](/fr/tutorials/jetson-agx-orin/quick-start)**.
 
 - **[Démarrage rapide](/fr/tutorials/jetson-agx-orin/quick-start)** — de la boîte à un système JetPack 7.2.1 fonctionnel
 - **[Interfaces et disposition du matériel](/fr/tutorials/jetson-agx-orin/interfaces)** — chaque port et connecteur
-- **[Téléchargements](/fr/tutorials/jetson-agx-orin/downloads)** — images officielles, outils et liens vers la documentation *(page en cours de rédaction)*
+- **[Téléchargements](/fr/tutorials/jetson-agx-orin/downloads)** — images officielles, outils et liens vers la documentation
 
 ## Sources
 

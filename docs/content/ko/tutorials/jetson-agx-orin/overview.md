@@ -63,7 +63,7 @@ USB Type-C to USB Type-A 케이블이 포함되어 있습니다. 직접 준비�
 
 - **[빠른 시작](/ko/tutorials/jetson-agx-orin/quick-start)** — 개봉부터 JetPack 7.2.1이 동작하는 시스템 구축까지
 - **[인터페이스 및 하드웨어 레이아웃](/ko/tutorials/jetson-agx-orin/interfaces)** — 모든 포트와 커넥터
-- **[다운로드](/ko/tutorials/jetson-agx-orin/downloads)** — 공식 이미지, 도구, 문서 링크 *(페이지 준비 중)*
+- **[다운로드](/ko/tutorials/jetson-agx-orin/downloads)** — 공식 이미지, 도구, 문서 링크
 
 ## 출처
 

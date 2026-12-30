@@ -63,7 +63,7 @@ USB Type-C 轉 USB Type-A 連接線。需要自行準備的物品請見
 
 - **[快速開始](/zh-hant/tutorials/jetson-agx-orin/quick-start)**——從開箱到建立可正常運作的 JetPack 7.2.1 系統
 - **[介面與硬體佈局](/zh-hant/tutorials/jetson-agx-orin/interfaces)**——每一個連接埠與連接器
-- **[下載](/zh-hant/tutorials/jetson-agx-orin/downloads)**——官方映像檔、工具與文件連結 *(頁面整理中)*
+- **[下載](/zh-hant/tutorials/jetson-agx-orin/downloads)**——官方映像檔、工具與文件連結
 
 ## 資料來源
 

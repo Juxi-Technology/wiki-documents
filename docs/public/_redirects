@@ -92,3 +92,7 @@
 /zh-hans/tutorials/robot-arms/04-assembly /zh-hans/tutorials/robot-arms/sr-support/04-assembly 301
 /zh-hans/tutorials/usb-audio-card-tutorial /zh-hans/tutorials/accessories/usb-audio-card-tutorial 301
 /es/tutorials/sensors/eflesh /es/tutorials/sensors/eflesh/eFlesh_User_Guide 301
+
+# Legacy /docs/downloads paths from confirmed 404 events (2026-12-29); route to the canonical downloads page.
+/docs/downloads /downloads/ 301
+/docs/downloads/ /downloads/ 301
