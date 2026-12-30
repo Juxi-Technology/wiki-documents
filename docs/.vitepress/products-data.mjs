@@ -60,6 +60,7 @@ export const PRODUCTS = [
   { slug: "robot-vision-kit", category: "robot", img: "Robot-Vision-Kit.png", shop: "so-arm101-wrist-camera-mount" },
   { slug: "overhead-camera-mount", category: "robot", img: "Overhead-Camera-Mount.png", shop: "overhead-camera-mount-for-so-arm100-so-arm101-realsense-compatible" },
   { slug: "servo-driver-board", category: "robot", img: "Servo-Driver-Board.png", shop: "bus-servo-driver-board" },
+  // AGX Orin is out of stock (2026-12-30): docs are free to browse; no store CTA.
   { slug: "jetson-agx-orin-devkit", category: "compute-vision", img: "Jetson-AGX-Orin.png", shop: null },
   { slug: "jetson-orin-nano-devkit", category: "compute-vision", img: "Jetson-Orin-Nano.png", shop: "nvidia-jetson-orin-nano-super-development-kit" },
   { slug: "jetson-orin-nx-super-kit", category: "compute-vision", img: "Jetson-Orin-NX.png", shop: "nvidia-jetson-orin-nx-super-developer-kit" },

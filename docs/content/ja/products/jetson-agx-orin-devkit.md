@@ -7,8 +7,6 @@ keywords: [jetson, agx orin, edge ai, jetpack, nvidia, robotics]
 
 # Jetson AGX Orin 開発キット(64GB)
 
-> **[ストアで購入](https://www.juxitech.com)** <!-- TODO: 商品上架后替换为商品页 URL -->
-
 ## 製品概要
 
 NVIDIA® Jetson AGX Orin™ 開発キットは、Jetson Orin ファミリーのフラッグシップ開発キットです——エッジにおいてロボティクス、コンピュータビジョン、生成 AI アプリケーションを開発するためのコンパクトな AI コンピュータです。**Juxi Technology は NVIDIA 公式キットを取り扱っており**、完全かつ検証済みのドキュメントを提供します。

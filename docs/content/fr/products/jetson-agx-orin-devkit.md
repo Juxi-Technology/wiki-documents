@@ -7,8 +7,6 @@ keywords: [jetson, agx orin, edge ai, jetpack, nvidia, robotics]
 
 # Kit de développement Jetson AGX Orin (64GB)
 
-> **[Acheter en boutique](https://www.juxitech.com)** <!-- TODO: 商品上架后替换为商品页 URL -->
-
 ## Présentation
 
 Le kit de développement NVIDIA® Jetson AGX Orin™ est le fleuron de la famille

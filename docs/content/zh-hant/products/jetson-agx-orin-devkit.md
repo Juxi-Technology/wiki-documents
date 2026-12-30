@@ -7,8 +7,6 @@ keywords: [jetson, agx orin, edge ai, jetpack, nvidia, robotics]
 
 # Jetson AGX Orin 開發者套件(64GB)
 
-> **[前往商店購買](https://www.juxitech.com)** <!-- TODO: 商品上架后替换为商品页 URL -->
-
 ## 產品概述
 
 NVIDIA® Jetson AGX Orin™ 開發者套件是 Jetson Orin 家族的旗艦級開發者套件——一台精巧的 AI 電腦,用於在邊緣端開發機器人、電腦視覺與生成式 AI 應用。**鉅犀科技供應的原廠 NVIDIA 套件**,隨附完整、經驗證的文檔。
