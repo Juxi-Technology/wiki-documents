@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onMounted } from 'vue'
 import SearchModal from './SearchModal.vue'
 
 // 9 语文案(未命中语言回退英文)
@@ -41,6 +41,12 @@ const t = computed(() => {
 })
 
 const base = computed(() => (match ? '/' + match[1] + '/' : '/'))
+
+// The edge middleware provides an immediate static fallback for direct 404
+// responses; once this component mounts, the full interactive page replaces it.
+onMounted(() => {
+  document.getElementById('static-404')?.remove()
+})
 
 </script>
 

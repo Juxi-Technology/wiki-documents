@@ -1,0 +1,4 @@
+# VitePress emits content-hashed filenames under /assets; they can be cached forever.
+# HTML and unhashed files keep Cloudflare Pages' default revalidation.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
